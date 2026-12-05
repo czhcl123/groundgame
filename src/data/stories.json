@@ -1,79 +1,79 @@
 {
  "items": [
   {
-   "id": "mlb-atlanta-2",
-   "story": "Taylor, Texas, was the hometown of Mean’ Joe Greene, who was drafted by the Pittsburgh Steelers in 1969 and went on to win two NFL Defensive Player of the Year awards.",
-   "storyZh": "德州泰勒是“-mean乔”格林的家乡；他于1969年被匹兹堡钢人队选中，后来两次荣膺NFL最佳防守球员。"
+   "id": "nfl-denton-joe-greene",
+   "story": "Charles \"Mean\" Joe Greene was born in Temple, Texas, and played college football at North Texas State University in Denton before the Pittsburgh Steelers drafted him in 1969. He won two NFL Defensive Player of the Year awards.",
+   "storyZh": "查尔斯·“Mean Joe”·格林出生于德州坦普尔，在丹顿的北德克萨斯州立大学打大学橄榄球，1969 年被匹兹堡钢人队选中，曾两次荣膺 NFL 年度最佳防守球员。"
   },
   {
-   "id": "nba-baltimore-1",
-   "story": "Baltimore Ravens safety Kyle Hamilton was born on February 17, 2000, in Saint James Parish, Jamaica, before moving to the United States and becoming an NFL star.",
-   "storyZh": "巴尔的摩 ravens 后卫凯尔·汉密尔顿于2000年2月17日出生在牙买加圣詹姆斯教区，后来移居美国并成为NFL明星。"
+   "id": "nfl-heraklion-kyle-hamilton",
+   "story": "Kyle Hamilton, a safety for the Baltimore Ravens, was born on March 16, 2001, in Heraklion, the capital of the Greek island of Crete, where his father Derrick Hamilton played professional basketball.",
+   "storyZh": "巴尔的摩乌鸦队安全卫凯尔·汉密尔顿于2001年3月16日出生在希腊克里特岛首府伊拉克利翁；他的父亲德里克·汉密尔顿曾在此打职业篮球。"
   },
   {
-   "id": "nba-boston-5",
-   "story": "After his 63-day jail sentence, Randy Moss was selected by the Minnesota Vikings with the 13th pick in the 1997 NFL Draft and began an eight-year tenure in Minneapolis.",
-   "storyZh": "兰迪·莫斯服刑63天后，在1997年NFL选秀中以第13顺位被明尼苏达维京人队选中，并在明尼阿波利斯效力八个赛季。"
+   "id": "nfl-minneapolis-randy-moss",
+   "story": "Randy Moss served three days in jail in Charleston, West Virginia, in 1995 and another 60 days in 1996 for a probation violation before reviving his career at Marshall. The Minnesota Vikings, based in Minneapolis, drafted him 21st overall in 1998.",
+   "storyZh": "兰迪·莫斯1995年在西弗吉尼亚州查尔斯顿服刑3天，1996年因违反缓刑又服刑60天，之后在 Marshall 大学重振职业生涯，并在1998年选秀中以第21顺位被明尼苏达维京人队选中。"
   },
   {
-   "id": "nba-cle-2",
-   "story": "Florida State won consecutive national championships in Tallahassee in 2013 and 2014, with Carson Wentz starring for the first title team and Trey Lance quarterbacking the second.",
-   "storyZh": "佛罗里达州立大学于2013年和2014年在塔拉哈西连续夺得全国冠军，卡森·温茨是首个冠军队的核心，四分卫特雷·兰斯则率领第二支球队夺冠。"
+   "id": "nfl-fargo-wentz-lance",
+   "story": "Carson Wentz and Trey Lance both played quarterback at North Dakota State in Fargo, winning FCS national championships — Wentz in 2014 and 2015, Lance in 2018 and 2019 — before becoming first-round NFL draft picks.",
+   "storyZh": "卡森·温茨和特雷·兰斯都曾在法戈的北达科他州立大学担任四分卫，分别赢得2014/2015和2018/2019年 FCS 全国冠军，之后都成为 NFL 首轮选秀球员。"
   },
   {
-   "id": "nba-cleveland-1",
-   "story": "Caleb Williams was born in Inglewood, California, on November 11, 2002, and grew up in the city before becoming the Chicago Bears’ quarterback.",
-   "storyZh": "卡莱布·威廉姆斯于2002年11月11日出生在加利福尼亚州英格伍德，并在当地长大，后来成为芝加哥熊队四分卫。"
+   "id": "nfl-washington-dc-caleb-williams",
+   "story": "Caleb Williams was born in Washington, D.C., on November 18, 2001, and later became the Chicago Bears' starting quarterback.",
+   "storyZh": "凯勒布·威廉姆斯2001年11月18日出生于华盛顿特区，后来成为芝加哥熊队的首发四分卫。"
   },
   {
-   "id": "nba-detroit-6",
+   "id": "nfl-new-york-draft",
    "story": "The NFL held its annual draft in New York City for nine consecutive years from 2006 through 2014 before moving the event to Chicago in 2015.",
    "storyZh": "NFL年度选秀自2006年至2014年连续九年在纽约市举行，随后于2015年移往芝加哥。"
   },
   {
-   "id": "nba-ohio-1",
-   "story": "On December 10, 2016, Lamar Jackson became the youngest Heisman Trophy winner in history at 21 years and 168 days while playing for Louisville.",
-   "storyZh": "2016年12月10日， Lamar Jackson以21岁168天成为史上最年轻的橄榄球海斯曼奖得主，当时效力于路易斯维尔大学。"
+   "id": "nfl-louisville-lamar-jackson",
+   "story": "On December 10, 2016, Lamar Jackson became the youngest Heisman Trophy winner in history at 19 years and 337 days, playing for Louisville.",
+   "storyZh": "2016年12月10日，路易斯维尔大学的拉马尔·杰克逊以19岁337天成为史上最年轻的海斯曼奖得主。"
   },
   {
-   "id": "nfl-army-1",
-   "story": "Fresno State alumnus Pat Tillman turned down a $3.6 million NFL contract in 2002 to enlist as an Army Ranger; he was killed on April 22, 2004.",
-   "storyZh": "Fresno State校友帕特·蒂尔曼在2002年拒绝了价值360万美元的NFL合同，志愿加入陆军并成为游骑兵；他于2004年4月22日阵亡。"
+   "id": "nfl-tempe-pat-tillman",
+   "story": "Pat Tillman starred at Arizona State in Tempe before a four-year NFL career with the Cardinals; he enlisted in 2002 and was killed in Afghanistan in 2004.",
+   "storyZh": "帕特·蒂尔曼在坦佩的亚利桑那州立大学成名，随后为红雀队效力四个赛季；2002 年入伍，2004 年在阿富汗阵亡。"
   },
   {
-   "id": "nfl-baltimore-1",
-   "story": "Baltimore’s Memorial Stadium hosted two or three games for the NFL’s Colts each year from 1933 through 1994, giving the league’s smallest-market club a stronger home presence.",
-   "storyZh": "从1933年到1994年，巴尔的摩的纪念体育场每年承办两三场哥伦特队比赛，让这支NFL市场规模最小的球队拥有了更稳定的主场氛围。"
+   "id": "nfl-milwaukee-packers",
+   "story": "The Green Bay Packers, the NFL's smallest-market team, played two or three home games a year in Milwaukee from 1933 to 1994, including at Milwaukee County Stadium from 1953, before returning to Green Bay full-time.",
+   "storyZh": "NFL 最小市场球队绿湾包装工队1933至1994年间每年在密尔沃基打2到3个主场（1953年起在密尔沃基县体育场），之后全部回到绿湾。"
   },
   {
-   "id": "nfl-baylor-1",
-   "story": "In 2004, Adrian Peterson rushed for 1,925 yards as a freshman at Baylor in Waco, launching a career that made him one of the NFL’s most accomplished runners.",
-   "storyZh": "2004年，阿德里安·皮特森在沃科的贝勒大学以新生身份冲球1,925码，由此开启了他后来成为NFL杰出跑卫的生涯。"
+   "id": "nfl-norman-adrian-peterson",
+   "story": "In 2004, Adrian Peterson rushed for 1,925 yards as a freshman at Oklahoma in Norman, launching a career that made him one of the NFL’s most accomplished runners.",
+   "storyZh": "2004年，阿德里安·皮特森在诺曼的俄克拉荷马大学以新生身份冲球1,925码，由此开启了他后来成为NFL杰出跑卫的生涯。"
   },
   {
-   "id": "nfl-boise-1",
+   "id": "nfl-boise-ashton-jeanty",
    "story": "In 2024, Ashton Jeanty rushed for 2,601 yards at Boise State and finished second in Heisman Trophy voting.",
    "storyZh": "2024年，阿什顿·金蒂在博伊西州立大学冲球2,601码，并获得海斯曼奖投票第二名。"
   },
   {
-   "id": "nfl-buffalo-1",
-   "story": "Before beginning a 17-season NFL career in 2003, Ryan Fitzpatrick was the quarterback at Cornell in Ithaca.",
-   "storyZh": "在2003年开启长达17个赛季的NFL生涯前，瑞安·菲茨帕特里克曾是伊萨卡的康奈尔大学四分卫。"
+   "id": "nfl-cambridge-fitzpatrick",
+   "story": "Before beginning a 17-season NFL career in 2005, Ryan Fitzpatrick was the quarterback at Harvard in Cambridge.",
+   "storyZh": "在2005年开启长达17个赛季的NFL生涯前，瑞安·菲茨帕特里克曾是剑桥的哈佛大学四分卫。"
   },
   {
-   "id": "nfl-chicago-1",
-   "story": "The football franchise now known as the Chicago Bears began in Decatur in 1919 as the Decatur Staleys.",
-   "storyZh": "如今以芝加哥熊队闻名的橄榄球俱乐部，1919年在伊利诺伊州迪凯特以“迪凯特史泰利队”的名字创立。"
+   "id": "nfl-decatur-bears-origin",
+   "story": "The franchise was founded in Decatur, Illinois, in 1919 as a company team of the A.E. Staley starch business, becoming the Decatur Staleys before moving to Chicago in 1921.",
+   "storyZh": "该球队1919年在伊利诺伊州迪凯特作为A.E.斯泰利淀粉公司的企业队成立，后称迪凯特斯泰利队，1921年迁至芝加哥。"
   },
   {
-   "id": "nfl-chicago-2",
-   "story": "In 1999, New Orleans Saints coach Mike Ditka traded eight draft picks to Baltimore for running back Ricky Williams, one of the franchise’s most consequential deals.",
-   "storyZh": "1999年，新奥尔良圣徒队主教练迈克·迪特卡用8个选秀权从巴尔的摩换来跑卫里基·威廉姆斯，这成为球队史上最重大的交易之一。"
+   "id": "nfl-new-orleans-ricky-williams",
+   "story": "In 1999, New Orleans Saints coach Mike Ditka traded eight draft picks to Washington for running back Ricky Williams, one of the franchise’s most consequential deals.",
+   "storyZh": "1999年，新奥尔良圣徒队主教练迈克·迪特卡用8个选秀权从华盛顿换来跑卫里基·威廉姆斯，这成为球队史上最重大的交易之一。"
   },
   {
-   "id": "nfl-cowboys-1",
-   "story": "The Irving-based Dallas Cowboys’ 1985 rap video featured the roster before its 46–10 Super Bowl XX victory and became a pop-culture hit.",
-   "storyZh": "以欧文为主场的达拉斯牛仔队在1985年与全体队员共同出演了一支说唱音乐录影带，内容出现在他们以46比10赢得第20届超级碗之前，后来成为流行文化热门作品。"
+   "id": "nfl-chicago-super-bowl-shuffle",
+   "story": "The Chicago Bears’ 1985 charity single “The Super Bowl Shuffle” was released before their 46–10 win over the Patriots in Super Bowl XX.",
+   "storyZh": "芝加哥熊队 1985 年的公益单曲《超级碗摇摆舞》在球队 46-10 击败爱国者赢得超级碗 XX 之前发行。"
   },
   {
    "id": "nfl-dallas-1",
@@ -81,84 +81,84 @@
    "storyZh": "埃米特·史密斯于1969年5月15日出生在萨凡纳，职业生涯累计冲球18,928码，至今仍保持着NFL纪录。"
   },
   {
-   "id": "nfl-dallas-2",
-   "story": "Emmitt Smith was born in Port St. Lucie on May 15, 1969, and finished his NFL career with a record 18,291 regular-season rushing yards.",
-   "storyZh": "埃米特·史密斯于1969年5月15日出生在圣露西港，并以常规赛18,291码的冲球纪录结束NFL生涯。"
+   "id": "nfl-pensacola-emmitt-smith",
+   "story": "Emmitt Smith was born in Pensacola, Florida, on May 15, 1969, and retired as the NFL's all-time leading rusher with 18,355 regular-season yards.",
+   "storyZh": "埃米特·史密斯1969年5月15日出生于佛罗里达州彭萨科拉，退役时以18355码保持 NFL 常规赛历史冲球纪录。"
   },
   {
-   "id": "nfl-denver-1",
-   "story": "On January 10, 1987, John Elway capped The Drive with a 98-yard touchdown pass as Denver defeated Cleveland 43–38 for the AFC championship.",
-   "storyZh": "1987年1月10日，约翰·埃尔韦伊用一记98码达阵结束了那次著名的 Drive，丹佛以43比38击败克利夫兰夺得AFC冠军。"
+   "id": "nfl-cleveland-the-drive",
+   "story": "On January 11, 1987, at Cleveland Municipal Stadium, Elway led a 98-yard touchdown drive to tie the AFC Championship against the Browns; Denver won 23–20 in overtime on a Rich Karlis field goal.",
+   "storyZh": "1987年1月11日，埃尔万在克利夫兰市政体育场率队打出98码达阵推进追平美联决赛；丹佛最终在加时靠里奇·卡利斯的射门以23比20获胜。"
   },
   {
-   "id": "nfl-detroit-1",
-   "story": "The Detroit Lions have hosted a Thanksgiving Day NFL game every year since 1934, making it one of the league’s longest-running holiday traditions.",
-   "storyZh": "底特律雄狮队自1934年起每年都参加感恩节NFL比赛，是联盟中最悠久的节日传统之一。"
+   "id": "nfl-detroit-thanksgiving",
+   "story": "The Detroit Lions first hosted a Thanksgiving Day game in 1934 and have played on the holiday in most years since, one of the NFL's longest-running traditions.",
+   "storyZh": "底特律雄狮队1934年首次主办感恩节橄榄球赛，此后多数年份都在节日当天比赛，是 NFL 历史最悠久的传统之一。"
   },
   {
-   "id": "nfl-detroit-2",
-   "story": "The Fail Mary occurred in New Orleans on November 4, 2012, when replacement officials awarded the Giants a field goal after a controversial ruling involving Jim Harbaugh.",
-   "storyZh": "著名的 Fail Mary 发生在2012年11月4日的新奥尔良，替补裁判在涉及吉姆·哈博的争议判罚后判给巨人队一记射门得分。"
+   "id": "nfl-seattle-fail-mary",
+   "story": "In Seattle, Washington, on September 24, 2012, the Seahawks’ 14–12 win over the Packers ended with a disputed replacement-officials ruling on the final play — the “Fail Mary” — which helped end the referee lockout two days later.",
+   "storyZh": "2012 年 9 月 24 日，海鹰队 14-12 战胜包装工队，最后一攻的替补裁判争议判罚被称为“失败玛丽”，两天后裁判停摆宣告结束。"
   },
   {
-   "id": "nfl-detroit-3",
-   "story": "Super Bowl XVI was played at the Silverdome in Pontiac on January 24, 1982, where Washington defeated Miami 27–17 in the NFL’s first cold-weather Super Bowl.",
-   "storyZh": "第16届超级碗于1982年1月24日在庞蒂亚克的银穹球场举行，华盛顿以27比17击败迈阿密，这届赛事成为首次在寒冷城市举行的超级碗。"
+   "id": "nfl-pontiac-super-bowl-xvi",
+   "story": "Super Bowl XVI was played at the Silverdome in Pontiac on January 24, 1982, where the San Francisco 49ers beat the Cincinnati Bengals 26–21 — the first Super Bowl held in a cold-weather city.",
+   "storyZh": "1982年1月24日，第十六届超级碗在庞蒂亚克银顶体育场举行，旧金山49人队以26比21击败辛辛那提孟加拉虎队——这是首次在寒冷天气城市举办的超级碗。"
   },
   {
-   "id": "nfl-detroit-5",
-   "story": "The NFL was founded in New York on August 27, 1920, when representatives of 10 clubs met at the New York YMCA to create the American Professional Football Association.",
-   "storyZh": "NFL于1920年8月27日在纽约成立，当时10支球队的代表齐聚纽约YMCA，创立了美国职业橄榄球协会。"
+   "id": "nfl-canton-apfa-founding",
+   "story": "The American Professional Football Association — the NFL’s forerunner — was organized in Canton, Ohio, in September 1920 at Ralph Hay’s automobile dealership.",
+   "storyZh": "NFL 的前身“美国职业橄榄球协会”1920 年 9 月在俄亥俄州坎顿的拉尔夫·海汽车经销店成立。"
   },
   {
-   "id": "nfl-houston-1",
-   "story": "Sioux City High School’s 1990 graduate Kurt Warner later quarterbacked the St. Louis Rams to victory in Super Bowl XXXIV.",
-   "storyZh": "1990年毕业于苏克斯城高中库的库尔特·沃纳后来率领圣路易斯公羊队赢得第34届超级碗。"
+   "id": "nfl-cedar-falls-kurt-warner",
+   "story": "Kurt Warner stocked shelves at a Hy-Vee in Cedar Falls, Iowa, for $5.50 an hour in 1994 before leading the St. Louis Rams to a Super Bowl XXXIV victory.",
+   "storyZh": "1994年，库尔特·华纳在爱荷华州锡达福尔斯的Hy-Vee超市以每小时5.5美元理货，后来率领圣路易斯公羊队赢得第34届超级碗。"
   },
   {
-   "id": "nfl-houston-2",
-   "story": "Robert Crippen was born in Vienna on April 21, 1956, and became the first NFL quarterback to pass for 3,000 yards in a season when he did so for New Orleans in 1980.",
-   "storyZh": "罗伯特·克里彭于1956年4月21日出生在弗吉尼亚州维也纳，并在1980年效力新奥尔良时成为首位单季传球码数达到3,000码的NFL四分卫。"
+   "id": "nfl-pittsburgh-dan-marino",
+   "story": "Dan Marino was born in Pittsburgh, Pennsylvania, on September 7, 1961. He played college football at the University of Pittsburgh and was the last of six quarterbacks taken in the first round of the famous 1983 NFL Draft.",
+   "storyZh": "丹·马里诺1961年9月7日出生于宾夕法尼亚州匹兹堡，在匹兹堡大学打大学橄榄球，是著名的1983年 NFL 选秀中首轮被选中的六名四分卫里的最后一位。"
   },
   {
-   "id": "nfl-jacksonville-1",
-   "story": "Since 2017, Jacksonville Jaguars fans have waved to children at Wolfson Children’s Hospital, which overlooks the stadium and has made their gestures a city tradition.",
-   "storyZh": "自2017年起，杰克逊维尔美洲虎队球迷一直向俯瞰球场的沃尔夫森儿童医院里的孩子挥手，这一举动已成为当地的一项传统。"
+   "id": "nfl-iowa-city-hawkeye-wave",
+   "story": "In Iowa City, Iowa, since 2017, Iowa Hawkeyes fans at Kinnick Stadium have waved toward the Stead Family Children’s Hospital at the end of the first quarter.",
+   "storyZh": "2017 年起，爱荷华鹰眼队球迷在 Kinnick 球场第一节结束时，向斯特德家族儿童医院挥手致意。"
   },
   {
-   "id": "nfl-london-1",
-   "story": "On October 2, 2022, the Green Bay Packers played their first regular-season game outside the United States at Twickenham Stadium, defeating the New York Giants 38–20.",
-   "storyZh": "2022年10月2日，绿湾包装工队在特威克纳姆体育场迎战纽约巨人队，以38比20获胜，这是他们首次在美国境外参加常规赛。"
+   "id": "nfl-london-packers-2022",
+   "story": "On October 9, 2022, the Green Bay Packers played their first regular-season game outside the United States, losing to the New York Giants 27–22 at London's Tottenham Hotspur Stadium.",
+   "storyZh": "2022年10月9日，绿湾包装工队在伦敦托特纳姆热刺球场进行了队史首场美国境外常规赛，以22比27负于纽约巨人队。"
   },
   {
-   "id": "nfl-london-2",
-   "story": "On November 13, 2022, the Tampa Bay Buccaneers faced the Seattle Seahawks at Munich’s Allianz Arena in the NFL’s first regular-season game in Germany, losing 21–16.",
-   "storyZh": "2022年11月13日，塔拉姆湾海盗队在慕尼黑安联球场迎战西雅图海鹰队，以16比21落败，这是NFL历史上首场在德国举行的常规赛。"
+   "id": "nfl-munich-nfl-germany-2022",
+   "story": "On November 13, 2022, the Tampa Bay Buccaneers beat the Seattle Seahawks 21–16 at Munich's Allianz Arena in the NFL's first regular-season game in Germany.",
+   "storyZh": "2022年11月13日，坦帕湾海盗队在慕尼黑安联球场以21比16击败西雅图海鹰队，这是NFL在德国的首场常规赛。"
   },
   {
-   "id": "nfl-marshall-1",
-   "story": "On October 10, 1970, Southern Airways Flight 242 crashed near Marshall, Texas, killing 75 people, including 37 Marshall University football players traveling home.",
-   "storyZh": "1970年10月10日，南方航空242号航班在得克萨斯州马歇尔附近坠毁，机上75人死亡，其中包括37名返乡的马歇尔大学橄榄球队员。"
+   "id": "nfl-huntington-marshall-crash",
+   "story": "Southern Airways Flight 932 crashed near Huntington, West Virginia, on November 14, 1970, killing all 75 aboard, including 37 Marshall University football players returning home.",
+   "storyZh": "1970年11月14日，南方航空932号航班在西弗吉尼亚州亨廷顿附近坠毁，机上75人全部遇难，其中包括37名返家的马歇尔大学橄榄球队员。"
   },
   {
-   "id": "nfl-miami-2",
-   "story": "Green Bay’s Packers have played at Lambeau Field since 1957 and remain the NFL’s only publicly owned team, with fans holding shares dating back to a 1923 stock sale.",
-   "storyZh": "绿湾包装工队自1957年起一直使用兰博球场，至今仍是NFL唯一由公众共同持有的球队，球迷持有的股份可追溯至1923年的股票发行。"
+   "id": "nfl-green-bay-lambeau",
+   "story": "Green Bay's Packers have been publicly owned since a 1923 stock sale and have played at Lambeau Field since 1957 — the oldest NFL stadium with a team in continuous residence.",
+   "storyZh": "绿湾包装工队自1923年发售股票起由公众持有，自1957年起以兰博球场为主场——它是NFL中球队连续驻留时间最长的球场。"
   },
   {
-   "id": "nfl-miami-3",
+   "id": "nfl-miami-super-bowl-iii",
    "story": "At Miami’s Orange Bowl on January 12, 1969, Joe Namath’s guaranteed victory was followed by the New York Jets’ 16–7 upset of the Baltimore Colts in Super Bowl III.",
-   "storyZh": "1969年1月12日，乔·纳马思保证纽约喷气机队获胜后，球队在迈阿密橙碗体育场以16比7击败巴尔的摩马队，赢得第3届超级碗。"
+   "storyZh": "1969年1月12日，乔·纳马思保证纽约喷气机队获胜后，球队在迈阿密橙碗体育场以16比7击败巴尔的摩小马队，赢得第3届超级碗。"
   },
   {
-   "id": "nfl-nfl-1",
-   "story": "Columbus is home to Ohio State University, founded in 1870, whose Buckeyes football program became one of the most storied in college sports.",
-   "storyZh": "哥伦布市是1870年创立的俄亥俄州立大学所在地，其Buckeyes橄榄球队后来成为大学体育中最负盛名的项目之一。"
+   "id": "nfl-mount-pleasant-watt-brown",
+   "story": "In Mount Pleasant, Michigan, Antonio Brown and J.J. Watt played together at Central Michigan University in 2007.",
+   "storyZh": "安东尼奥·布朗和J.J.瓦特2007赛季共同效力于中密歇根大学。"
   },
   {
-   "id": "nfl-oakland-1",
-   "story": "The 1967 Oakland Raiders finished the regular season 15–0, then defeated the Houston Oilers 14–10 in Super Bowl II, becoming the only NFL team to complete a perfect season.",
-   "storyZh": "1967年的奥克兰突袭者队以15胜0负完成常规赛，并在第2届超级碗中以14比10击败休斯敦油人队，成为唯一一支取得全胜赛季的NFL球队。"
+   "id": "nfl-miami-perfect-season",
+   "story": "The 1972 Miami Dolphins went 17–0 — the NFL's only perfect season — capping it with a 14–7 win over Washington in Super Bowl VII on January 14, 1973.",
+   "storyZh": "1972年的迈阿密海豚队取得17胜0负——NFL唯一的完美赛季——并于1973年1月14日在第7届超级碗中以14比7击败华盛顿队收官。"
   },
   {
    "id": "nfl-ohio-1",
@@ -171,44 +171,44 @@
    "storyZh": "汤姆·布雷迪在1995年至1997年担任宾州州立大学的替补四分卫，之后才开始他七次赢得超级碗的传奇生涯。"
   },
   {
-   "id": "nfl-philadelphia-3",
-   "story": "On January 15, 1939, the New York Giants defeated the Brooklyn Dodgers 23–20 in the first NFL Championship Game.",
-   "storyZh": "1939年1月15日，纽约巨人队以23比20击败布鲁克林道奇队，赢得首届NFL冠军赛。"
+   "id": "nfl-chicago-1933-championship",
+   "story": "On December 17, 1933, the Chicago Bears beat the New York Giants 23–21 in the first NFL Championship Game, played in Chicago.",
+   "storyZh": "1933年12月17日，芝加哥熊队在芝加哥举行的首届NFL冠军赛中以23比21击败纽约巨人队。"
   },
   {
-   "id": "nfl-phoenix-1",
-   "story": "Baker Mayfield threw for 4,948 yards at Arizona State in 2017 before being selected by the Cleveland Browns in the 2018 NFL Draft.",
-   "storyZh": "贝克·梅菲尔德在2017年为亚利桑那州立大学传出4,948码，随后在2018年NFL选秀中被克利夫兰布朗队选中。"
+   "id": "nfl-tempe-fiesta-bowl-1971",
+   "story": "The inaugural Fiesta Bowl was played at Sun Devil Stadium in Tempe on December 27, 1971, where Arizona State beat Florida State 45–38.",
+   "storyZh": "1971年12月27日，首届嘉年华碗在坦佩的太阳恶魔体育场举行，亚利桑那州立大学以45比38击败佛罗里达州立大学。"
   },
   {
-   "id": "nfl-pittsburgh-2",
+   "id": "nfl-pittsburgh-rocky-bleier",
    "story": "Pittsburgh Steelers running back Rocky Bleier received the Purple Heart after being wounded in Vietnam and later won four Super Bowls.",
    "storyZh": "匹兹堡钢人队跑卫洛基·布莱尔在越南受伤后获授紫心勋章，后来又随队四次赢得超级碗。"
   },
   {
-   "id": "nfl-probowl-1",
+   "id": "nfl-honolulu-pro-bowl",
    "story": "Honolulu hosted the NFL Pro Bowl for three decades, from 1980 through 2009.",
    "storyZh": "檀香山连续三十年承办NFL职业碗，时间从1980年一直到2009年。"
   },
   {
-   "id": "nfl-sfo-1",
-   "story": "Joe Montana won the first of his five Super Bowls with the San Francisco 49ers in the 38–16 victory over Miami at Super Bowl XIX in January 1984.",
-   "storyZh": "1984年1月的第19届超级碗中，乔·蒙塔纳率旧金山49人队以38比16击败迈阿密队，赢得个人五个超级碗中的第一个。"
+   "id": "nfl-san-francisco-joe-montana",
+   "story": "Joe Montana won the first of his four Super Bowls with the San Francisco 49ers in Super Bowl XVI, a 26–21 victory over the Cincinnati Bengals on January 24, 1982.",
+   "storyZh": "1982年1月24日，Joe Montana在第16届超级碗中率领旧金山49人队以26比21击败辛辛那提孟加拉虎队，这是他四座超级碗中的第一座。"
   },
   {
-   "id": "nfl-tennessee-1",
-   "story": "Peyton Manning played at Tennessee from 1993 to 1997, leading the Volunteers to the 1996 national championship after choosing the school over his father Archie’s alma mater, Ole Miss.",
-   "storyZh": "佩顿·曼宁在1993年至1997年效力田纳西大学，并率队赢得1996年全国冠军；他选择这所学校，而非父亲阿奇就读的密西西比大学。"
+   "id": "nfl-knoxville-peyton-manning",
+   "story": "Peyton Manning chose the University of Tennessee over Ole Miss, where his father Archie had played. In Knoxville, Manning played quarterback for the Volunteers and won the 1997 SEC Championship.",
+   "storyZh": "佩顿·曼宁选择田纳西大学而非父亲阿奇·曼宁的母校 Ole Miss。他在诺克斯维尔为田纳西志愿者队担任四分卫，并赢得1997年 SEC 冠军。"
   },
   {
-   "id": "nfl-tennessee-2",
-   "story": "Fayetteville is home to Fayetteville State University, an original member of the NCAA’s Alliance of American Football Conference when competition began in 2016; nearby Fort Bragg was renamed Fort Liberty in 2023 before restoring its historic name in 2025.",
-   "storyZh": "费耶特维尔是费耶特维尔州立大学的所在地，该校也是NCAA美国联盟足球队在2016年成立时的创始成员之一；附近的布拉格堡于2023年更名为自由堡，并在2025年恢复历史名称。"
+   "id": "nfl-fargo-ndsu-dynasty",
+   "story": "North Dakota State University in Fargo won five consecutive FCS national championships from 2011 to 2015 — an FCS record.",
+   "storyZh": "位于法戈的北达科他州立大学在2011至2015年间连续五次赢得 FCS 全国冠军，创下 FCS 纪录。"
   },
   {
-   "id": "nfl-texas-1",
-   "story": "Alvin was where Patrick Mahomes Jr. grew up and learned football from his father, former minor-league pitcher Pat Mahomes Sr.; the younger Mahomes later won Super Bowl LIV in February 2020.",
-   "storyZh": "阿尔文是帕特里克·马霍姆斯二世长大的地方，他的父亲、前小联盟投手帕特里克·马霍姆斯一世曾在那里指导他；小马霍姆斯随后在2020年2月赢得第54届超级碗。"
+   "id": "nfl-whitehouse-patrick-mahomes",
+   "story": "Mahomes was born in Tyler and attended Whitehouse High School in Whitehouse, where he grew up; his father, Pat Mahomes Sr., was a Major League Baseball pitcher.",
+   "storyZh": "马霍姆斯出生于德州泰勒，在怀特豪斯的 Whitehouse High School 就读并长大；他的父亲帕特·马霍姆斯一世是 MLB 投手。"
   },
   {
    "id": "nfl-texas-2",
@@ -1091,9 +1091,9 @@
    "storyZh": "比约恩·博格出生于斯德哥尔摩，并在1976年至1980年间连续五次夺得温网男子单打冠军，26岁时退役。"
   },
   {
-   "id": "nfl-pennsylvania-1",
-   "story": "Tom Brady was a backup quarterback at Penn State in State College before going on to win seven Super Bowls in the NFL.",
-   "storyZh": "汤姆·布雷迪在宾夕法尼亚州州立大学的州学院校区担任替补四分卫，后来在NFL赢得了7次超级碗冠军。"
+   "id": "nfl-ann-arbor-tom-brady",
+   "story": "Tom Brady was a backup quarterback at Michigan in Ann Arbor before going on to win seven Super Bowls in the NFL.",
+   "storyZh": "汤姆·布雷迪在密歇根大学所在的安娜堡担任替补四分卫，后来在NFL赢得了7次超级碗冠军。"
   },
   {
    "id": "nfl-boston-1",

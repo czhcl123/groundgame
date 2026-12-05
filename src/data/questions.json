@@ -1,6 +1,6 @@
 {
   "meta": {
-    "version": 7,
+    "version": 10,
     "note": "GroundGame 题库。每题含真实坐标，按四大体育联盟/国际赛事分类。难度由 groundgame 的评分算法决定，不在数据里写死。",
     "fields": {
       "id": "稳定唯一 id",
@@ -16,8 +16,8 @@
   },
   "questions": [
     {
-      "id": "mlb-atlanta-2",
-      "prompt": "Mean' Joe Greene was a 2x NFL DPOY, drafted in 1969 out of this Texas college town",
+      "id": "nfl-denton-joe-greene",
+      "prompt": "\"Mean\" Joe Greene was a 2x NFL DPOY, drafted in 1969 out of this Texas college town",
       "answer": "Denton, Texas",
       "lat": 33.21638889,
       "lng": -97.12916667,
@@ -41,7 +41,7 @@
       ]
     },
     {
-      "id": "nba-baltimore-1",
+      "id": "nfl-heraklion-kyle-hamilton",
       "prompt": "Because of his father's basketball career, Ravens safety Kyle Hamilton was born on this Mediterranean island's capital",
       "answer": "Heraklion, Greece",
       "lat": 35.3403,
@@ -64,8 +64,8 @@
       ]
     },
     {
-      "id": "nba-boston-5",
-      "prompt": "After jail time in 1995 and 1996, Randy Moss revived his career at Marshall and was drafted by the Vikings here in 1998",
+      "id": "nfl-minneapolis-randy-moss",
+      "prompt": "After jail time in 1995 and 1996, Randy Moss revived his career at Marshall and was drafted 21st overall in 1998 by the Vikings, who play here",
       "answer": "Minneapolis, Minnesota",
       "lat": 44.9778,
       "lng": -93.265,
@@ -78,8 +78,8 @@
       "viewLat": 56.4524,
       "viewLng": -95.6415,
       "promptZh": "兰迪·莫斯在1995和1996年两度服刑后，于 Marshall 重振生涯，并在1998年被这里的维京人队选中",
-      "story": "In Minneapolis, Minnesota, randy Moss served three days in jail in 1995 and another 60 days in 1996 for a probation violation before reviving his career at Marshall. The Minnesota Vikings drafted him 21st overall in 1998.",
-      "storyZh": "兰迪·莫斯1995年服刑3天，1996年因违反缓刑又服刑60天，之后在 Marshall 大学重振职业生涯，并在1998年选秀中以第21顺位被明尼苏达维京人队选中。",
+      "story": "Randy Moss served three days in jail in Charleston, West Virginia, in 1995 and another 60 days in 1996 for a probation violation before reviving his career at Marshall. The Minnesota Vikings, based in Minneapolis, drafted him 21st overall in 1998.",
+      "storyZh": "兰迪·莫斯1995年在西弗吉尼亚州查尔斯顿服刑3天，1996年因违反缓刑又服刑60天，之后在 Marshall 大学重振职业生涯，并在1998年选秀中以第21顺位被明尼苏达维京人队选中。",
       "sources": [
         {
           "title": "Wikipedia: Randy Moss",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "id": "nba-cle-2",
+      "id": "nfl-fargo-wentz-lance",
       "prompt": "Before becoming NFL quarterbacks, Carson Wentz and Trey Lance both won FCS national titles at this university",
       "answer": "Fargo, North Dakota",
       "lat": 46.87333333,
@@ -110,11 +110,16 @@
           "title": "Wikipedia: Carson Wentz",
           "url": "https://en.wikipedia.org/wiki/Carson_Wentz",
           "status": "verified"
+        },
+        {
+          "title": "Wikipedia: Trey Lance",
+          "url": "https://en.wikipedia.org/wiki/Trey_Lance",
+          "status": "verified"
         }
       ]
     },
     {
-      "id": "nba-cleveland-1",
+      "id": "nfl-washington-dc-caleb-williams",
       "prompt": "Bears QB Caleb Williams was born on November 18, 2001, in this US capital city",
       "answer": "Washington, District of Columbia",
       "lat": 38.9072,
@@ -139,7 +144,7 @@
       ]
     },
     {
-      "id": "nba-detroit-6",
+      "id": "nfl-new-york-draft",
       "prompt": "From 2006 to 2014, the NFL Draft spent 9 straight years here before it hit the road",
       "answer": "New York, New York",
       "lat": 40.7128,
@@ -157,14 +162,19 @@
       "storyZh": "NFL年度选秀自2006年至2014年连续九年在纽约市举行，随后于2015年移往芝加哥。",
       "sources": [
         {
-          "title": "Wikipedia: New York, New York",
-          "url": "https://en.wikipedia.org/w/index.php?search=New%20York%2C%20New%20York",
-          "status": "unverified"
+          "title": "Wikipedia: 2006 NFL draft",
+          "url": "https://en.wikipedia.org/wiki/2006_NFL_draft",
+          "status": "verified"
+        },
+        {
+          "title": "Wikipedia: 2015 NFL draft",
+          "url": "https://en.wikipedia.org/wiki/2015_NFL_draft",
+          "status": "verified"
         }
       ]
     },
     {
-      "id": "nba-ohio-1",
+      "id": "nfl-louisville-lamar-jackson",
       "prompt": "Lamar Jackson became the youngest player ever to win the Heisman Trophy at this school",
       "answer": "Louisville, Kentucky",
       "lat": 38.2527,
@@ -189,7 +199,7 @@
       ]
     },
     {
-      "id": "nfl-army-1",
+      "id": "nfl-tempe-pat-tillman",
       "prompt": "Pat Tillman, who left the NFL to become an Army Ranger after 9/11, played college football in this city.",
       "answer": "Tempe, Arizona",
       "lat": 33.4255,
@@ -214,7 +224,7 @@
       ]
     },
     {
-      "id": "nfl-baltimore-1",
+      "id": "nfl-milwaukee-packers",
       "prompt": "The NFL's smallest-market team played 2 to 3 home games a year from 1933 to 1994 in this nearby city to boost revenue",
       "answer": "Milwaukee, Wisconsin",
       "lat": 43.05,
@@ -223,13 +233,13 @@
       "sport": "american football",
       "tags": [
         "NFL",
-        "Colts"
+        "Packers"
       ],
       "viewLat": 40,
       "viewLng": -85,
       "promptZh": "这支 NFL 最小市场球队在1933至1994年间每年在这座邻近城市打2到3场主场比赛以增加收入",
-      "story": "The Green Bay Packers, the NFL's smallest-market team, played two or three home games a year at Milwaukee County Stadium from 1953 to 1994 before returning to Green Bay full-time.",
-      "storyZh": "NFL 最小市场球队绿湾包装工队1953至1994年间每年在密尔沃基县体育场打2到3个主场，之后全部回到绿湾。",
+      "story": "The Green Bay Packers, the NFL's smallest-market team, played two or three home games a year in Milwaukee from 1933 to 1994, including at Milwaukee County Stadium from 1953, before returning to Green Bay full-time.",
+      "storyZh": "NFL 最小市场球队绿湾包装工队1933至1994年间每年在密尔沃基打2到3个主场（1953年起在密尔沃基县体育场），之后全部回到绿湾。",
       "sources": [
         {
           "title": "Wikipedia: Green Bay Packers",
@@ -239,32 +249,37 @@
       ]
     },
     {
-      "id": "nfl-baylor-1",
+      "id": "nfl-norman-adrian-peterson",
       "prompt": "Adrian Peterson rushed for 1,925 yards as a 2004 freshman at this Big 12 school's town",
-      "answer": "Waco, Texas",
-      "lat": 31.5493,
-      "lng": -97.1467,
+      "answer": "Norman, Oklahoma",
+      "lat": 35.2226,
+      "lng": -97.4395,
       "scope": "city",
       "sport": "american football",
       "tags": [
         "NCAA",
-        "Baylor"
+        "Oklahoma"
       ],
-      "viewLat": 40.3316,
-      "viewLng": -92.7556,
-      "promptZh": "Adrian Peterson 在 2004 年大一赛季便 rushing 了 1,925 码，当时效力于这所 Big 12 联盟学校所在的城市",
-      "story": "In 2004, Adrian Peterson rushed for 1,925 yards as a freshman at Baylor in Waco, launching a career that made him one of the NFL’s most accomplished runners.",
-      "storyZh": "2004年，阿德里安·皮特森在沃科的贝勒大学以新生身份冲球1,925码，由此开启了他后来成为NFL杰出跑卫的生涯。",
+      "viewLat": 37.5,
+      "viewLng": -97.5,
+      "promptZh": "Adrian Peterson 在 2004 年大一赛季便冲球 1,925 码，当时效力于这所 Big 12 联盟学校所在的城市",
+      "story": "In 2004, Adrian Peterson rushed for 1,925 yards as a freshman at Oklahoma in Norman, launching a career that made him one of the NFL’s most accomplished runners.",
+      "storyZh": "2004年，阿德里安·皮特森在诺曼的俄克拉荷马大学以新生身份冲球1,925码，由此开启了他后来成为NFL杰出跑卫的生涯。",
       "sources": [
         {
-          "title": "Wikipedia: Waco, Texas",
-          "url": "https://en.wikipedia.org/w/index.php?search=Waco%2C%20Texas",
-          "status": "unverified"
+          "title": "Wikipedia: Adrian Peterson",
+          "url": "https://en.wikipedia.org/wiki/Adrian_Peterson",
+          "status": "verified"
+        },
+        {
+          "title": "Wikipedia: University of Oklahoma",
+          "url": "https://en.wikipedia.org/wiki/University_of_Oklahoma",
+          "status": "verified"
         }
       ]
     },
     {
-      "id": "nfl-boise-1",
+      "id": "nfl-boise-ashton-jeanty",
       "prompt": "Ashton Jeanty rushed for 2,601 yards and finished 2nd in Heisman voting while playing here",
       "answer": "Boise, Idaho",
       "lat": 43.615,
@@ -289,33 +304,38 @@
       ]
     },
     {
-      "id": "nfl-buffalo-1",
+      "id": "nfl-cambridge-fitzpatrick",
       "prompt": "Before a 17-year NFL career, Ryan Fitzpatrick played quarterback at an Ivy League school in this city",
-      "answer": "Ithaca, New York",
-      "lat": 42.443,
-      "lng": -76.5019,
+      "answer": "Cambridge, Massachusetts",
+      "lat": 42.3736,
+      "lng": -71.1097,
       "scope": "city",
       "sport": "american football",
       "tags": [
         "NCAA",
-        "Cornell"
+        "Harvard"
       ],
-      "viewLat": 26.783,
-      "viewLng": -76.5019,
+      "viewLat": 44.0,
+      "viewLng": -71.0,
       "promptZh": "开启 17 年 NFL 生涯前，Ryan Fitzpatrick 曾在这座城市的常春藤盟校担任四分卫",
-      "story": "Before beginning a 17-season NFL career in 2003, Ryan Fitzpatrick was the quarterback at Cornell in Ithaca.",
-      "storyZh": "在2003年开启长达17个赛季的NFL生涯前，瑞安·菲茨帕特里克曾是伊萨卡的康奈尔大学四分卫。",
+      "story": "Before beginning a 17-season NFL career in 2005, Ryan Fitzpatrick was the quarterback at Harvard in Cambridge.",
+      "storyZh": "在2005年开启长达17个赛季的NFL生涯前，瑞安·菲茨帕特里克曾是剑桥的哈佛大学四分卫。",
       "sources": [
         {
-          "title": "Wikipedia: Ithaca, New York",
-          "url": "https://en.wikipedia.org/w/index.php?search=Ithaca%2C%20New%20York",
-          "status": "unverified"
+          "title": "Wikipedia: Ryan Fitzpatrick",
+          "url": "https://en.wikipedia.org/wiki/Ryan_Fitzpatrick",
+          "status": "verified"
+        },
+        {
+          "title": "Wikipedia: Harvard University",
+          "url": "https://en.wikipedia.org/wiki/Harvard_University",
+          "status": "verified"
         }
       ]
     },
     {
-      "id": "nfl-chicago-1",
-      "prompt": "This Midwestern city was where an NFL franchise began in 1919 as a starch company's works team",
+      "id": "nfl-decatur-bears-origin",
+      "prompt": "This Midwestern city was where a football franchise began in 1919 as a starch company's works team",
       "answer": "Decatur, Illinois",
       "lat": 39.8403,
       "lng": -88.9548,
@@ -327,7 +347,7 @@
       ],
       "viewLat": 36.6528,
       "viewLng": -90.1852,
-      "promptZh": "1919年以迪凯特斯泰利队名义在这里成立的NFL球队，1921年迁往芝加哥",
+      "promptZh": "1919年以迪凯特斯泰利队名义在这里成立的球队，1921年迁往芝加哥",
       "story": "The franchise was founded in Decatur, Illinois, in 1919 as a company team of the A.E. Staley starch business, becoming the Decatur Staleys before moving to Chicago in 1921.",
       "storyZh": "该球队1919年在伊利诺伊州迪凯特作为A.E.斯泰利淀粉公司的企业队成立，后称迪凯特斯泰利队，1921年迁至芝加哥。",
       "sources": [
@@ -339,7 +359,7 @@
       ]
     },
     {
-      "id": "nfl-chicago-2",
+      "id": "nfl-new-orleans-ricky-williams",
       "prompt": "In 1999, Mike Ditka traded a historic 8-pick package to bring Ricky Williams to this city",
       "answer": "New Orleans, Louisiana",
       "lat": 29.9511,
@@ -352,19 +372,19 @@
       ],
       "viewLat": 41.0244,
       "viewLng": -95.6081,
-      "promptZh": "1999年，Mike Ditka 送出历史级的8号签位组合，将 Ricky Williams 带到这座城市",
-      "story": "In 1999, New Orleans Saints coach Mike Ditka traded eight draft picks to Baltimore for running back Ricky Williams, one of the franchise’s most consequential deals.",
-      "storyZh": "1999年，新奥尔良圣徒队主教练迈克·迪特卡用8个选秀权从巴尔的摩换来跑卫里基·威廉姆斯，这成为球队史上最重大的交易之一。",
+      "promptZh": "1999年，Mike Ditka 送出历史级的8个选秀权，将 Ricky Williams 带到这座城市",
+      "story": "In 1999, New Orleans Saints coach Mike Ditka traded eight draft picks to Washington for running back Ricky Williams, one of the franchise’s most consequential deals.",
+      "storyZh": "1999年，新奥尔良圣徒队主教练迈克·迪特卡用8个选秀权从华盛顿换来跑卫里基·威廉姆斯，这成为球队史上最重大的交易之一。",
       "sources": [
         {
-          "title": "Wikipedia: New Orleans, Louisiana",
-          "url": "https://en.wikipedia.org/w/index.php?search=New%20Orleans%2C%20Louisiana",
-          "status": "unverified"
+          "title": "Wikipedia: Ricky Williams trade",
+          "url": "https://en.wikipedia.org/wiki/Ricky_Williams_trade",
+          "status": "verified"
         }
       ]
     },
     {
-      "id": "nfl-cowboys-1",
+      "id": "nfl-chicago-super-bowl-shuffle",
       "prompt": "This city’s 1985 Bears recorded “The Super Bowl Shuffle” before winning Super Bowl XX.",
       "answer": "Chicago, Illinois",
       "lat": 41.8781,
@@ -373,7 +393,7 @@
       "sport": "american football",
       "tags": [
         "NFL",
-        "Cowboys"
+        "Bears"
       ],
       "viewLat": 18.346,
       "viewLng": -93.9525,
@@ -394,7 +414,7 @@
       ]
     },
     {
-      "id": "nfl-dallas-2",
+      "id": "nfl-pensacola-emmitt-smith",
       "prompt": "Emmitt Smith, the NFL's all-time rushing leader, was born in this Florida city",
       "answer": "Pensacola, Florida",
       "lat": 30.40738889,
@@ -408,8 +428,8 @@
       "viewLat": 27,
       "viewLng": -83,
       "promptZh": "NFL 历史冲球码王埃米特·史密斯出生在这座佛罗里达州城市",
-      "story": "Emmitt Smith was born in Pensacola, Florida, on May 15, 1969, and retired as the NFL's all-time leading rusher with 18,291 regular-season yards.",
-      "storyZh": "埃米特·史密斯1969年5月15日出生于佛罗里达州彭萨科拉，退役时以18291码保持 NFL 常规赛历史冲球纪录。",
+      "story": "Emmitt Smith was born in Pensacola, Florida, on May 15, 1969, and retired as the NFL's all-time leading rusher with 18,355 regular-season yards.",
+      "storyZh": "埃米特·史密斯1969年5月15日出生于佛罗里达州彭萨科拉，退役时以18355码保持 NFL 常规赛历史冲球纪录。",
       "sources": [
         {
           "title": "Wikipedia: Emmitt Smith",
@@ -419,23 +439,28 @@
       ]
     },
     {
-      "id": "nfl-denver-1",
-      "prompt": "John Elway's 'The Drive' carried his team 98 yards to tie the 1987 AFC Championship in this city",
-      "answer": "Denver, Colorado",
-      "lat": 39.7392,
-      "lng": -104.9903,
+      "id": "nfl-cleveland-the-drive",
+      "prompt": "John Elway's 'The Drive' carried his team 98 yards to tie the 1986 AFC Championship in this city",
+      "answer": "Cleveland, Ohio",
+      "lat": 41.4993,
+      "lng": -81.6944,
       "scope": "city",
       "sport": "american football",
       "tags": [
         "NFL",
         "Broncos"
       ],
-      "viewLat": 51.2138,
-      "viewLng": -102.6138,
-      "promptZh": "约翰·埃尔万的“The Drive”在这里带领丹佛推进98码追平1987年美联决赛",
-      "story": "On January 11, 1987, Elway led a 98-yard touchdown drive to tie the AFC Championship against Cleveland; Denver won 23–20 in overtime on a Rich Karlis field goal.",
-      "storyZh": "1987年1月11日，埃尔万率队打出98码达阵推进追平美联决赛；丹佛最终在加时靠里奇·卡利斯的射门以23比20获胜。",
+      "viewLat": 43.5,
+      "viewLng": -81.7,
+      "promptZh": "约翰·埃尔万的“The Drive”在这里带领球队推进98码追平1986赛季美联决赛",
+      "story": "On January 11, 1987, at Cleveland Municipal Stadium, Elway led a 98-yard touchdown drive to tie the AFC Championship against the Browns; Denver won 23–20 in overtime on a Rich Karlis field goal.",
+      "storyZh": "1987年1月11日，埃尔万在克利夫兰市政体育场率队打出98码达阵推进追平美联决赛；丹佛最终在加时靠里奇·卡利斯的射门以23比20获胜。",
       "sources": [
+        {
+          "title": "Wikipedia: The Drive (American football)",
+          "url": "https://en.wikipedia.org/wiki/The_Drive_(American_football)",
+          "status": "verified"
+        },
         {
           "title": "Wikipedia: John Elway",
           "url": "https://en.wikipedia.org/wiki/John_Elway",
@@ -444,7 +469,7 @@
       ]
     },
     {
-      "id": "nfl-detroit-1",
+      "id": "nfl-detroit-thanksgiving",
       "prompt": "A Thanksgiving football game has been a long-running tradition for the franchise in this city since 1934",
       "answer": "Detroit, Michigan",
       "lat": 42.3314,
@@ -469,7 +494,7 @@
       ]
     },
     {
-      "id": "nfl-detroit-2",
+      "id": "nfl-seattle-fail-mary",
       "prompt": "The “Fail Mary”, a replacement-ref call on the final play, decided a 2012 Monday Night game in this city.",
       "answer": "Seattle, Washington",
       "lat": 47.6062,
@@ -478,7 +503,7 @@
       "sport": "american football",
       "tags": [
         "NFL",
-        "Saints"
+        "Seahawks"
       ],
       "viewLat": 34.0841,
       "viewLng": -95.0604,
@@ -494,8 +519,8 @@
       ]
     },
     {
-      "id": "nfl-detroit-3",
-      "prompt": "Super Bowl XVI, the first ever held in a cold-weather city, was played here at the Silverdome here in 1982",
+      "id": "nfl-pontiac-super-bowl-xvi",
+      "prompt": "Super Bowl XVI, the first ever held in a cold-weather city, was played at the Silverdome here in 1982",
       "answer": "Pontiac, Michigan",
       "lat": 42.6389,
       "lng": -83.1948,
@@ -519,7 +544,7 @@
       ]
     },
     {
-      "id": "nfl-detroit-5",
+      "id": "nfl-canton-apfa-founding",
       "prompt": "The NFL’s forerunner was founded in 1920 in this Ohio city, at a car dealership.",
       "answer": "Canton, Ohio",
       "lat": 40.7989,
@@ -530,8 +555,8 @@
         "NFL",
         "history"
       ],
-      "viewLat": 33.076,
-      "viewLng": -77.8244,
+      "viewLat": 42.8,
+      "viewLng": -81.38,
       "promptZh": "NFL 的前身 1920 年在这座俄亥俄城市的汽车经销店成立。",
       "story": "The American Professional Football Association — the NFL’s forerunner — was organized in Canton, Ohio, in September 1920 at Ralph Hay’s automobile dealership.",
       "storyZh": "NFL 的前身“美国职业橄榄球协会”1920 年 9 月在俄亥俄州坎顿的拉尔夫·海汽车经销店成立。",
@@ -540,23 +565,28 @@
           "title": "Wikipedia: National Football League",
           "url": "https://en.wikipedia.org/wiki/National_Football_League",
           "status": "verified"
+        },
+        {
+          "title": "Wikipedia: Ralph Hay",
+          "url": "https://en.wikipedia.org/wiki/Ralph_Hay",
+          "status": "verified"
         }
       ]
     },
     {
-      "id": "nfl-houston-1",
+      "id": "nfl-cedar-falls-kurt-warner",
       "prompt": "Kurt Warner stocked grocery shelves for $5.50 an hour in this Iowa city before winning Super Bowl XXXIV",
       "answer": "Cedar Falls, Iowa",
-      "lat": 42.5247,
-      "lng": -92.4552,
+      "lat": 42.5189,
+      "lng": -92.4542,
       "scope": "city",
       "sport": "american football",
       "tags": [
         "NFL",
         "Rams"
       ],
-      "viewLat": 37.7434,
-      "viewLng": -102.1422,
+      "viewLat": 44.5,
+      "viewLng": -92.45,
       "promptZh": "库尔特·华纳曾在这座爱荷华城市以每小时5.5美元的报酬在超市理货，后来赢得第34届超级碗",
       "story": "Kurt Warner stocked shelves at a Hy-Vee in Cedar Falls, Iowa, for $5.50 an hour in 1994 before leading the St. Louis Rams to a Super Bowl XXXIV victory.",
       "storyZh": "1994年，库尔特·华纳在爱荷华州锡达福尔斯的Hy-Vee超市以每小时5.5美元理货，后来率领圣路易斯公羊队赢得第34届超级碗。",
@@ -569,7 +599,7 @@
       ]
     },
     {
-      "id": "nfl-houston-2",
+      "id": "nfl-pittsburgh-dan-marino",
       "prompt": "Dan Marino, the last quarterback taken in the first round of the 1983 draft, was born in this city",
       "answer": "Pittsburgh, Pennsylvania",
       "lat": 40.4406,
@@ -577,10 +607,11 @@
       "scope": "city",
       "sport": "american football",
       "tags": [
-        "NFL"
+        "NFL",
+        "Dolphins"
       ],
-      "viewLat": 35,
-      "viewLng": -85,
+      "viewLat": 42.4,
+      "viewLng": -79.9959,
       "promptZh": "1983年选秀中最后一位首轮被选中的四分卫丹·马里诺出生在这座城市",
       "story": "Dan Marino was born in Pittsburgh, Pennsylvania, on September 7, 1961. He played college football at the University of Pittsburgh and was the last of six quarterbacks taken in the first round of the famous 1983 NFL Draft.",
       "storyZh": "丹·马里诺1961年9月7日出生于宾夕法尼亚州匹兹堡，在匹兹堡大学打大学橄榄球，是著名的1983年 NFL 选秀中首轮被选中的六名四分卫里的最后一位。",
@@ -593,7 +624,7 @@
       ]
     },
     {
-      "id": "nfl-jacksonville-1",
+      "id": "nfl-iowa-city-hawkeye-wave",
       "prompt": "Since 2017, fans at this university’s stadium have waved to children watching from the hospital overlooking it.",
       "answer": "Iowa City, Iowa",
       "lat": 41.6611,
@@ -602,23 +633,28 @@
       "sport": "american football",
       "tags": [
         "NCAA",
-        "Florida"
+        "Iowa"
       ],
-      "viewLat": 14.6722,
-      "viewLng": -81.6557,
+      "viewLat": 43.6,
+      "viewLng": -91.53,
       "promptZh": "2017 年起，这所大学球场的球迷会向对面医院里观看比赛的孩子们挥手致意。",
-      "story": "In Iowa City, Iowa, since 2017, Iowa Hawkeyes fans at Kinnick Stadium have waved toward the Stead Family Children’s Hospital between the first and second quarters.",
-      "storyZh": "2017 年起，爱荷华鹰眼队球迷在 Kinnick 球场第一节与第二节之间，向斯特德家族儿童医院挥手致意。",
+      "story": "In Iowa City, Iowa, since 2017, Iowa Hawkeyes fans at Kinnick Stadium have waved toward the Stead Family Children’s Hospital at the end of the first quarter.",
+      "storyZh": "2017 年起，爱荷华鹰眼队球迷在 Kinnick 球场第一节结束时，向斯特德家族儿童医院挥手致意。",
       "sources": [
         {
           "title": "Wikipedia: Kinnick Stadium",
           "url": "https://en.wikipedia.org/wiki/Kinnick_Stadium",
           "status": "verified"
+        },
+        {
+          "title": "Wikipedia: Hawkeye Wave",
+          "url": "https://en.wikipedia.org/wiki/Hawkeye_Wave",
+          "status": "verified"
         }
       ]
     },
     {
-      "id": "nfl-london-1",
+      "id": "nfl-london-packers-2022",
       "prompt": "In 2022, the Packers played their first regular-season game abroad, in this city",
       "answer": "London, England",
       "lat": 51.5074,
@@ -637,11 +673,16 @@
           "title": "NFL Game Center: Giants at Packers, Oct 9, 2022",
           "url": "https://www.nfl.com/games/giants-at-packers-2022-reg-5",
           "status": "verified"
+        },
+        {
+          "title": "Wikipedia: 2022 Green Bay Packers season",
+          "url": "https://en.wikipedia.org/wiki/2022_Green_Bay_Packers_season",
+          "status": "verified"
         }
       ]
     },
     {
-      "id": "nfl-london-2",
+      "id": "nfl-munich-nfl-germany-2022",
       "prompt": "In 2022, the NFL played its first regular-season game in Germany in this city",
       "answer": "Munich, Germany",
       "lat": 48.1351,
@@ -660,11 +701,16 @@
           "title": "NFL Game Center: Seahawks at Buccaneers, Nov 13, 2022",
           "url": "https://www.nfl.com/games/seahawks-at-buccaneers-2022-reg-10",
           "status": "verified"
+        },
+        {
+          "title": "Wikipedia: 2022 Tampa Bay Buccaneers season",
+          "url": "https://en.wikipedia.org/wiki/2022_Tampa_Bay_Buccaneers_season",
+          "status": "verified"
         }
       ]
     },
     {
-      "id": "nfl-marshall-1",
+      "id": "nfl-huntington-marshall-crash",
       "prompt": "A 1970 plane crash near this West Virginia city killed 37 Marshall football players",
       "answer": "Huntington, West Virginia",
       "lat": 38.4192,
@@ -675,8 +721,8 @@
         "NCAA",
         "Marshall"
       ],
-      "viewLat": 19.2683,
-      "viewLng": -97.0569,
+      "viewLat": 40.4,
+      "viewLng": -82.45,
       "promptZh": "1970年在这座西弗吉尼亚城市附近发生的空难，夺走了37名马歇尔大学橄榄球队员的生命",
       "story": "Southern Airways Flight 932 crashed near Huntington, West Virginia, on November 14, 1970, killing all 75 aboard, including 37 Marshall University football players returning home.",
       "storyZh": "1970年11月14日，南方航空932号航班在西弗吉尼亚州亨廷顿附近坠毁，机上75人全部遇难，其中包括37名返家的马歇尔大学橄榄球队员。",
@@ -689,7 +735,7 @@
       ]
     },
     {
-      "id": "nfl-miami-2",
+      "id": "nfl-green-bay-lambeau",
       "prompt": "The NFL's only community-owned team has played here since 1957, at the league's oldest stadium in continuous use",
       "answer": "Green Bay, Wisconsin",
       "lat": 44.5133,
@@ -700,8 +746,8 @@
         "NFL",
         "Packers"
       ],
-      "viewLat": 31.542,
-      "viewLng": -85.3269,
+      "viewLat": 46.5,
+      "viewLng": -88.01,
       "promptZh": "NFL唯一由社区拥有的球队自1957年起在这座城市打球，使用联盟连续使用时间最长的球场",
       "story": "Green Bay's Packers have been publicly owned since a 1923 stock sale and have played at Lambeau Field since 1957 — the oldest NFL stadium with a team in continuous residence.",
       "storyZh": "绿湾包装工队自1923年发售股票起由公众持有，自1957年起以兰博球场为主场——它是NFL中球队连续驻留时间最长的球场。",
@@ -710,11 +756,21 @@
           "title": "Britannica: Green Bay Packers",
           "url": "https://www.britannica.com/topic/Green-Bay-Packers",
           "status": "verified"
+        },
+        {
+          "title": "Wikipedia: Green Bay Packers, Inc.",
+          "url": "https://en.wikipedia.org/wiki/Green_Bay_Packers,_Inc.",
+          "status": "verified"
+        },
+        {
+          "title": "Wikipedia: Lambeau Field",
+          "url": "https://en.wikipedia.org/wiki/Lambeau_Field",
+          "status": "verified"
         }
       ]
     },
     {
-      "id": "nfl-miami-3",
+      "id": "nfl-miami-super-bowl-iii",
       "prompt": "Joe Namath guaranteed a win, then upset the Colts in Super Bowl III in 1969 at the Orange Bowl in this city",
       "answer": "Miami, Florida",
       "lat": 25.7617,
@@ -725,46 +781,51 @@
         "NFL",
         "Jets"
       ],
-      "viewLat": 15.8339,
-      "viewLng": -75.2279,
+      "viewLat": 27.8,
+      "viewLng": -80.19,
       "promptZh": "1969年Super Bowl III在这座城市的Orange Bowl举行，Joe Namath赛前保证获胜，随后爆冷击败Colts",
       "story": "At Miami’s Orange Bowl on January 12, 1969, Joe Namath’s guaranteed victory was followed by the New York Jets’ 16–7 upset of the Baltimore Colts in Super Bowl III.",
       "storyZh": "1969年1月12日，乔·纳马思保证纽约喷气机队获胜后，球队在迈阿密橙碗体育场以16比7击败巴尔的摩小马队，赢得第3届超级碗。",
       "sources": [
         {
-          "title": "Wikipedia: Miami, Florida",
-          "url": "https://en.wikipedia.org/w/index.php?search=Miami%2C%20Florida",
-          "status": "unverified"
-        }
-      ]
-    },
-    {
-      "id": "nfl-nfl-1",
-      "prompt": "Antonio Brown and J.J. Watt were teammates at this Midwestern university",
-      "answer": "Mount Pleasant, Michigan",
-      "lat": 43.5892,
-      "lng": -84.6597,
-      "scope": "city",
-      "sport": "american football",
-      "tags": [
-        "NCAA",
-        "Ohio State"
-      ],
-      "viewLat": 33.9684,
-      "viewLng": -75.7648,
-      "promptZh": "安东尼奥·布朗和J.J.瓦特曾在这所中西部大学做队友",
-      "story": "In Mount Pleasant, Michigan, antonio Brown and J.J. Watt played together at Central Michigan University in 2007 and 2008.",
-      "storyZh": "安东尼奥·布朗和J.J.瓦特2007和2008赛季共同效力于中密歇根大学。",
-      "sources": [
-        {
-          "title": "Wikipedia: Antonio Brown",
-          "url": "https://en.wikipedia.org/wiki/Antonio_Brown",
+          "title": "Wikipedia: Super Bowl III",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_III",
           "status": "verified"
         }
       ]
     },
     {
-      "id": "nfl-oakland-1",
+      "id": "nfl-mount-pleasant-watt-brown",
+      "prompt": "Antonio Brown and J.J. Watt were teammates at this Midwestern university",
+      "answer": "Mount Pleasant, Michigan",
+      "lat": 43.5978,
+      "lng": -84.7675,
+      "scope": "city",
+      "sport": "american football",
+      "tags": [
+        "NCAA",
+        "Central Michigan"
+      ],
+      "viewLat": 45.6,
+      "viewLng": -84.77,
+      "promptZh": "安东尼奥·布朗和J.J.瓦特曾在这所中西部大学做队友",
+      "story": "In Mount Pleasant, Michigan, Antonio Brown and J.J. Watt played together at Central Michigan University in 2007.",
+      "storyZh": "安东尼奥·布朗和J.J.瓦特2007赛季共同效力于中密歇根大学。",
+      "sources": [
+        {
+          "title": "Wikipedia: Antonio Brown",
+          "url": "https://en.wikipedia.org/wiki/Antonio_Brown",
+          "status": "verified"
+        },
+        {
+          "title": "Wikipedia: J. J. Watt",
+          "url": "https://en.wikipedia.org/wiki/J._J._Watt",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "nfl-miami-perfect-season",
       "prompt": "The only perfect season in NFL history — 17–0 — was completed in 1972 by the team that plays in this city",
       "answer": "Miami, Florida",
       "lat": 25.7617,
@@ -775,8 +836,8 @@
         "NFL",
         "Dolphins"
       ],
-      "viewLat": 33.6714,
-      "viewLng": -117.2823,
+      "viewLat": 27.8,
+      "viewLng": -80.19,
       "promptZh": "NFL历史上唯一的完美赛季——17胜0负——由这座城市的球队在1972年完成",
       "story": "The 1972 Miami Dolphins went 17–0 — the NFL's only perfect season — capping it with a 14–7 win over Washington in Super Bowl VII on January 14, 1973.",
       "storyZh": "1972年的迈阿密海豚队取得17胜0负——NFL唯一的完美赛季——并于1973年1月14日在第7届超级碗中以14比7击败华盛顿队收官。",
@@ -785,36 +846,46 @@
           "title": "Britannica: Miami Dolphins",
           "url": "https://www.britannica.com/topic/Miami-Dolphins",
           "status": "verified"
+        },
+        {
+          "title": "Wikipedia: 1972 Miami Dolphins season",
+          "url": "https://en.wikipedia.org/wiki/1972_Miami_Dolphins_season",
+          "status": "verified"
         }
       ]
     },
     {
-      "id": "nfl-pennsylvania-1",
+      "id": "nfl-ann-arbor-tom-brady",
       "prompt": "Tom Brady won 7 Super Bowls, but was a backup in this college town",
-      "answer": "State College, Pennsylvania",
-      "lat": 40.7934,
-      "lng": -77.8601,
+      "answer": "Ann Arbor, Michigan",
+      "lat": 42.2814,
+      "lng": -83.7483,
       "scope": "city",
       "sport": "american football",
       "tags": [
         "NCAA",
-        "Penn State"
+        "Michigan"
       ],
-      "viewLat": 44.9264,
-      "viewLng": -82.849,
+      "viewLat": 44.3,
+      "viewLng": -83.75,
       "promptZh": "Tom Brady赢得了7届超级碗，但在这座大学城只是一名替补",
-      "story": "Tom Brady was a backup quarterback at Penn State in State College before going on to win seven Super Bowls in the NFL.",
-      "storyZh": "汤姆·布雷迪在宾夕法尼亚州州立大学的州学院校区担任替补四分卫，后来在NFL赢得了7次超级碗冠军。",
+      "story": "Tom Brady was a backup quarterback at Michigan in Ann Arbor before going on to win seven Super Bowls in the NFL.",
+      "storyZh": "汤姆·布雷迪在密歇根大学所在的安娜堡担任替补四分卫，后来在NFL赢得了7次超级碗冠军。",
       "sources": [
         {
-          "title": "Wikipedia: State College, Pennsylvania",
-          "url": "https://en.wikipedia.org/w/index.php?search=State%20College%2C%20Pennsylvania",
-          "status": "unverified"
+          "title": "Wikipedia: Tom Brady",
+          "url": "https://en.wikipedia.org/wiki/Tom_Brady",
+          "status": "verified"
+        },
+        {
+          "title": "Wikipedia: University of Michigan",
+          "url": "https://en.wikipedia.org/wiki/University_of_Michigan",
+          "status": "verified"
         }
       ]
     },
     {
-      "id": "nfl-philadelphia-3",
+      "id": "nfl-chicago-1933-championship",
       "prompt": "The first NFL Championship Game, played in this city in 1933, saw the Bears edge the Giants 23–21",
       "answer": "Chicago, Illinois",
       "lat": 41.8781,
@@ -825,8 +896,8 @@
         "NFL",
         "Bears"
       ],
-      "viewLat": 53.0982,
-      "viewLng": -73.9442,
+      "viewLat": 43.9,
+      "viewLng": -87.63,
       "promptZh": "1933年在这座城市举行的首届NFL冠军赛中，熊队以23比21险胜巨人队",
       "story": "On December 17, 1933, the Chicago Bears beat the New York Giants 23–21 in the first NFL Championship Game, played in Chicago.",
       "storyZh": "1933年12月17日，芝加哥熊队在芝加哥举行的首届NFL冠军赛中以23比21击败纽约巨人队。",
@@ -835,11 +906,16 @@
           "title": "StatMuse: Bears vs Giants, Dec 17, 1933",
           "url": "https://www.statmuse.com/nfl/ask?q=bears+vs+giants+december+17+1933",
           "status": "verified"
+        },
+        {
+          "title": "Wikipedia: 1933 NFL Championship Game",
+          "url": "https://en.wikipedia.org/wiki/1933_NFL_Championship_Game",
+          "status": "verified"
         }
       ]
     },
     {
-      "id": "nfl-phoenix-1",
+      "id": "nfl-tempe-fiesta-bowl-1971",
       "prompt": "The first Fiesta Bowl was played in 1971 at this city's Sun Devil Stadium",
       "answer": "Tempe, Arizona",
       "lat": 33.4255,
@@ -847,11 +923,11 @@
       "scope": "city",
       "sport": "american football",
       "tags": [
-        "NFL",
-        "draft"
+        "NCAA",
+        "Fiesta Bowl"
       ],
-      "viewLat": 24.6432,
-      "viewLng": -116.3311,
+      "viewLat": 35.4,
+      "viewLng": -111.94,
       "promptZh": "首届嘉年华碗（Fiesta Bowl）于1971年在这座城市的太阳恶魔体育场举行",
       "story": "The inaugural Fiesta Bowl was played at Sun Devil Stadium in Tempe on December 27, 1971, where Arizona State beat Florida State 45–38.",
       "storyZh": "1971年12月27日，首届嘉年华碗在坦佩的太阳恶魔体育场举行，亚利桑那州立大学以45比38击败佛罗里达州立大学。",
@@ -860,11 +936,16 @@
           "title": "Britannica: Fiesta Bowl",
           "url": "https://www.britannica.com/sports/Fiesta-Bowl",
           "status": "verified"
+        },
+        {
+          "title": "Wikipedia: 1971 Fiesta Bowl",
+          "url": "https://en.wikipedia.org/wiki/1971_Fiesta_Bowl",
+          "status": "verified"
         }
       ]
     },
     {
-      "id": "nfl-pittsburgh-2",
+      "id": "nfl-pittsburgh-rocky-bleier",
       "prompt": "After grenades ripped through his legs in Vietnam, Rocky Bleier was awarded a Purple Heart and won 4 Super Bowls for this city",
       "answer": "Pittsburgh, Pennsylvania",
       "lat": 40.4406,
@@ -875,7 +956,7 @@
         "NFL",
         "Steelers"
       ],
-      "viewLat": 54.4806,
+      "viewLat": 42.4,
       "viewLng": -79.9959,
       "promptZh": "在越南被手榴弹炸伤双腿后，Rocky Bleier 获授紫心勋章，并为这座城市赢得了 4 次超级碗",
       "story": "Pittsburgh Steelers running back Rocky Bleier received the Purple Heart after being wounded in Vietnam and later won four Super Bowls.",
@@ -889,7 +970,7 @@
       ]
     },
     {
-      "id": "nfl-probowl-1",
+      "id": "nfl-honolulu-pro-bowl",
       "prompt": "The NFL Pro Bowl was held in this capital city from 1980 to 2009",
       "answer": "Honolulu, Hawaii",
       "lat": 21.3069,
@@ -917,7 +998,7 @@
       ]
     },
     {
-      "id": "nfl-sfo-1",
+      "id": "nfl-san-francisco-joe-montana",
       "prompt": "Joe Montana's four Super Bowl wins started with this Bay Area city",
       "answer": "San Francisco, California",
       "lat": 37.7749,
@@ -928,8 +1009,8 @@
         "NFL",
         "49ers"
       ],
-      "viewLat": 41.9079,
-      "viewLng": -127.4083,
+      "viewLat": 39.8,
+      "viewLng": -122.42,
       "promptZh": "Joe Montana的四座超级碗冠军是从这座湾区城市起步的",
       "story": "Joe Montana won the first of his four Super Bowls with the San Francisco 49ers in Super Bowl XVI, a 26–21 victory over the Cincinnati Bengals on January 24, 1982.",
       "storyZh": "1982年1月24日，Joe Montana在第16届超级碗中率领旧金山49人队以26比21击败辛辛那提孟加拉虎队，这是他四座超级碗中的第一座。",
@@ -938,11 +1019,21 @@
           "title": "Britannica: Super Bowl XVI",
           "url": "https://www.britannica.com/topic/Super-Bowl-XVI",
           "status": "verified"
+        },
+        {
+          "title": "Wikipedia: Joe Montana",
+          "url": "https://en.wikipedia.org/wiki/Joe_Montana",
+          "status": "verified"
+        },
+        {
+          "title": "Wikipedia: Super Bowl XVI",
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XVI",
+          "status": "verified"
         }
       ]
     },
     {
-      "id": "nfl-tennessee-1",
+      "id": "nfl-knoxville-peyton-manning",
       "prompt": "Peyton Manning chose this SEC school over Ole Miss, his father Archie's alma mater",
       "answer": "Knoxville, Tennessee",
       "lat": 35.9606,
@@ -953,8 +1044,8 @@
         "NCAA",
         "Tennessee"
       ],
-      "viewLat": 31.2077,
-      "viewLng": -78.1834,
+      "viewLat": 38.0,
+      "viewLng": -83.92,
       "promptZh": "佩顿·曼宁选择了这所东南联盟学校，而非父亲阿奇·曼宁的母校 Ole Miss。",
       "story": "Peyton Manning chose the University of Tennessee over Ole Miss, where his father Archie had played. In Knoxville, Manning played quarterback for the Volunteers and won the 1997 SEC Championship.",
       "storyZh": "佩顿·曼宁选择田纳西大学而非父亲阿奇·曼宁的母校 Ole Miss。他在诺克斯维尔为田纳西志愿者队担任四分卫，并赢得1997年 SEC 冠军。",
@@ -967,50 +1058,66 @@
       ]
     },
     {
-      "id": "nfl-tennessee-2",
-      "prompt": "Wentz and Lance both won national titles at this university",
+      "id": "nfl-fargo-ndsu-dynasty",
+      "prompt": "This city's university won five consecutive FCS national championships from 2011 to 2015",
       "answer": "Fargo, North Dakota",
       "lat": 46.8772,
       "lng": -96.7898,
       "scope": "city",
       "sport": "american football",
       "tags": [
-        "NCAA"
+        "NCAA",
+        "North Dakota State"
       ],
-      "viewLat": 42,
-      "viewLng": -91,
-      "promptZh": "卡森·温茨和特雷·兰斯都曾在这所大学赢得 FCS 全国冠军。",
-      "story": "Carson Wentz and Trey Lance both played quarterback for North Dakota State University in Fargo, North Dakota. Wentz won FCS national titles in 2014 and 2015; Lance won in 2018 and 2019.",
-      "storyZh": "卡森·温茨和特雷·兰斯都曾在北达科他州法戈的北达科他州立大学担任四分卫。温茨于2014年和2015年夺得 FCS 全国冠军；兰斯则于2018年和2019年夺冠。",
+      "viewLat": 48.9,
+      "viewLng": -96.79,
+      "promptZh": "这座城市所在的大学在2011至2015年间连续五次赢得 FCS 全国冠军",
+      "story": "North Dakota State University in Fargo won five consecutive FCS national championships from 2011 to 2015 — an FCS record.",
+      "storyZh": "位于法戈的北达科他州立大学在2011至2015年间连续五次赢得 FCS 全国冠军，创下 FCS 纪录。",
       "sources": [
         {
           "title": "Wikipedia: North Dakota State Bison football",
           "url": "https://en.wikipedia.org/wiki/North_Dakota_State_Bison_football",
           "status": "verified"
+        },
+        {
+          "title": "Wikipedia: North Dakota State Bison",
+          "url": "https://en.wikipedia.org/wiki/North_Dakota_State_Bison",
+          "status": "verified"
         }
       ]
     },
     {
-      "id": "nfl-texas-1",
-      "prompt": "Patrick Mahomes grew up in this city where his father pitched in the minors",
-      "answer": "Alvin, Texas",
-      "lat": 29.3019,
-      "lng": -95.0561,
+      "id": "nfl-whitehouse-patrick-mahomes",
+      "prompt": "Patrick Mahomes grew up in this East Texas city southeast of Tyler",
+      "answer": "Whitehouse, Texas",
+      "lat": 32.2233,
+      "lng": -95.2378,
       "scope": "city",
       "sport": "american football",
       "tags": [
         "NFL",
         "Chiefs"
       ],
-      "viewLat": 43.3419,
-      "viewLng": -95.0561,
-      "promptZh": "Patrick Mahomes 在这座城市长大，他的父亲曾在这里效力于小联盟",
-      "story": "Alvin was where Patrick Mahomes Jr. grew up and learned football from his father, former minor-league pitcher Pat Mahomes Sr.; the younger Mahomes later won Super Bowl LIV in February 2020.",
-      "storyZh": "阿尔文是帕特里克·马霍姆斯二世长大的地方，他的父亲、前小联盟投手帕特里克·马霍姆斯一世曾在那里指导他；小马霍姆斯随后在2020年2月赢得第54届超级碗。",
+      "viewLat": 34.2,
+      "viewLng": -95.24,
+      "promptZh": "Patrick Mahomes 在这座位于泰勒东南方的东德州城市长大",
+      "story": "Mahomes was born in Tyler and attended Whitehouse High School in Whitehouse, where he grew up; his father, Pat Mahomes Sr., was a Major League Baseball pitcher.",
+      "storyZh": "马霍姆斯出生于德州泰勒，在怀特豪斯的 Whitehouse High School 就读并长大；他的父亲帕特·马霍姆斯一世是 MLB 投手。",
       "sources": [
         {
           "title": "Wikipedia: Patrick Mahomes",
           "url": "https://en.wikipedia.org/wiki/Patrick_Mahomes",
+          "status": "verified"
+        },
+        {
+          "title": "Wikipedia: Pat Mahomes",
+          "url": "https://en.wikipedia.org/wiki/Pat_Mahomes",
+          "status": "verified"
+        },
+        {
+          "title": "Wikipedia: Whitehouse, Texas",
+          "url": "https://en.wikipedia.org/wiki/Whitehouse,_Texas",
           "status": "verified"
         }
       ]
