@@ -9,6 +9,7 @@
 //   - the bilingual fields are present and non-trivial
 //   - the prompt contains a blank the player can fill ("this X" or "here")
 //   - the prompt does not leak the answer place
+//   - verified stories mention their answer location (warning for legacy gaps)
 //   - city-scope questions carry a view centre that is NOT the answer point
 //   - scope and sport are values the game engine understands
 
@@ -66,6 +67,12 @@ for (const [i, x] of q.entries()) {
   for (const k of ["prompt", "promptZh", "story", "storyZh"]) {
     if (typeof x[k] !== "string" || x[k].trim().length < 4)
       errors.push(`${at}: ${k} missing or too short`);
+  }
+
+  if (x.sources?.some((s) => s.status === "verified")) {
+    const answerPlace = String(x.answer ?? "").split(",")[0].trim();
+    if (answerPlace.length > 2 && !String(x.story ?? "").toLowerCase().includes(answerPlace.toLowerCase()))
+      warnings.push(`${at}: verified story does not name answer place "${answerPlace}"`);
   }
 
   const hasBlank = /\bthis\s+\w/i.test(x.prompt) || /\bhere\b/i.test(x.prompt);

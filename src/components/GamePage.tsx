@@ -38,7 +38,7 @@ export default function GamePage({ dateKey, lang, hero = true }: Props) {
           <a href={lang === 'zh' ? '/zh#stats' : '/#stats'}>
             {lang === 'zh' ? '题库' : 'Stats'}
           </a>
-          <a href="/questions" lang="en">
+          <a href={lang === 'zh' ? '/zh/questions' : '/questions'} lang={lang === 'zh' ? 'zh-CN' : 'en'}>
             {lang === 'zh' ? '已核验事实' : 'Facts'}
           </a>
           <a href="/about" lang="en">
@@ -186,7 +186,9 @@ export default function GamePage({ dateKey, lang, hero = true }: Props) {
         <nav aria-label="Footer">
           <a href={lang === 'zh' ? '/zh#how' : '/#how'}>How it works</a>
           <a href={lang === 'zh' ? '/zh#stats' : '/#stats'}>Question bank</a>
-          <a href="/questions" lang="en">Facts</a>
+          <a href={lang === 'zh' ? '/zh/questions' : '/questions'} lang={lang === 'zh' ? 'zh-CN' : 'en'}>
+            {lang === 'zh' ? '已核验事实' : 'Facts'}
+          </a>
           <a href="/about" lang="en">About</a>
           <a href="/sitemap.xml">Sitemap</a>
         </nav>

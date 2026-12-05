@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     canonical: 'https://groundquiz.com/questions',
     languages: {
       'en-US': 'https://groundquiz.com/questions',
+      'zh-CN': 'https://groundquiz.com/zh/questions',
       'x-default': 'https://groundquiz.com/questions',
     },
   },

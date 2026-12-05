@@ -1,6 +1,6 @@
 {
   "meta": {
-    "version": 6,
+    "version": 7,
     "note": "GroundGame 题库。每题含真实坐标，按四大体育联盟/国际赛事分类。难度由 groundgame 的评分算法决定，不在数据里写死。",
     "fields": {
       "id": "稳定唯一 id",
@@ -78,7 +78,7 @@
       "viewLat": 56.4524,
       "viewLng": -95.6415,
       "promptZh": "兰迪·莫斯在1995和1996年两度服刑后，于 Marshall 重振生涯，并在1998年被这里的维京人队选中",
-      "story": "Randy Moss served three days in jail in 1995 and another 60 days in 1996 for a probation violation before reviving his career at Marshall. The Minnesota Vikings drafted him 21st overall in 1998.",
+      "story": "In Minneapolis, Minnesota, randy Moss served three days in jail in 1995 and another 60 days in 1996 for a probation violation before reviving his career at Marshall. The Minnesota Vikings drafted him 21st overall in 1998.",
       "storyZh": "兰迪·莫斯1995年服刑3天，1996年因违反缓刑又服刑60天，之后在 Marshall 大学重振职业生涯，并在1998年选秀中以第21顺位被明尼苏达维京人队选中。",
       "sources": [
         {
@@ -483,7 +483,7 @@
       "viewLat": 34.0841,
       "viewLng": -95.0604,
       "promptZh": "2012 年一场周一橄榄球之夜比赛的最后一攻由替补裁判的争议判罚“失败玛丽”定格在这座城市。",
-      "story": "On September 24, 2012, the Seahawks’ 14–12 win over the Packers ended with a disputed replacement-officials ruling on the final play — the “Fail Mary” — which helped end the referee lockout two days later.",
+      "story": "In Seattle, Washington, on September 24, 2012, the Seahawks’ 14–12 win over the Packers ended with a disputed replacement-officials ruling on the final play — the “Fail Mary” — which helped end the referee lockout two days later.",
       "storyZh": "2012 年 9 月 24 日，海鹰队 14-12 战胜包装工队，最后一攻的替补裁判争议判罚被称为“失败玛丽”，两天后裁判停摆宣告结束。",
       "sources": [
         {
@@ -607,7 +607,7 @@
       "viewLat": 14.6722,
       "viewLng": -81.6557,
       "promptZh": "2017 年起，这所大学球场的球迷会向对面医院里观看比赛的孩子们挥手致意。",
-      "story": "Since 2017, Iowa Hawkeyes fans at Kinnick Stadium have waved toward the Stead Family Children’s Hospital between the first and second quarters.",
+      "story": "In Iowa City, Iowa, since 2017, Iowa Hawkeyes fans at Kinnick Stadium have waved toward the Stead Family Children’s Hospital between the first and second quarters.",
       "storyZh": "2017 年起，爱荷华鹰眼队球迷在 Kinnick 球场第一节与第二节之间，向斯特德家族儿童医院挥手致意。",
       "sources": [
         {
@@ -753,7 +753,7 @@
       "viewLat": 33.9684,
       "viewLng": -75.7648,
       "promptZh": "安东尼奥·布朗和J.J.瓦特曾在这所中西部大学做队友",
-      "story": "Antonio Brown and J.J. Watt played together at Central Michigan University in 2007 and 2008.",
+      "story": "In Mount Pleasant, Michigan, antonio Brown and J.J. Watt played together at Central Michigan University in 2007 and 2008.",
       "storyZh": "安东尼奥·布朗和J.J.瓦特2007和2008赛季共同效力于中密歇根大学。",
       "sources": [
         {
@@ -955,9 +955,9 @@
       ],
       "viewLat": 31.2077,
       "viewLng": -78.1834,
-      "promptZh": "Peyton Manning 选择了这所东南联盟学校，并率队赢得1996年全国冠军",
-      "story": "Peyton Manning played quarterback for the Tennessee Volunteers and won the 1997 SEC Championship before going first overall in the 1998 NFL draft.",
-      "storyZh": "佩顿·曼宁在田纳西志愿者队担任四分卫，1997 年夺得 SEC 冠军，随后在 1998 年 NFL 选秀中以状元身份被选中。",
+      "promptZh": "佩顿·曼宁选择了这所东南联盟学校，而非父亲阿奇·曼宁的母校 Ole Miss。",
+      "story": "Peyton Manning chose the University of Tennessee over Ole Miss, where his father Archie had played. In Knoxville, Manning played quarterback for the Volunteers and won the 1997 SEC Championship.",
+      "storyZh": "佩顿·曼宁选择田纳西大学而非父亲阿奇·曼宁的母校 Ole Miss。他在诺克斯维尔为田纳西志愿者队担任四分卫，并赢得1997年 SEC 冠军。",
       "sources": [
         {
           "title": "Wikipedia: Peyton Manning",
@@ -969,19 +969,19 @@
     {
       "id": "nfl-tennessee-2",
       "prompt": "Wentz and Lance both won national titles at this university",
-      "answer": "Fayetteville, North Carolina",
-      "lat": 35.0527,
-      "lng": -78.8784,
+      "answer": "Fargo, North Dakota",
+      "lat": 46.8772,
+      "lng": -96.7898,
       "scope": "city",
       "sport": "american football",
       "tags": [
         "NCAA"
       ],
-      "viewLat": 35.0527,
-      "viewLng": -71.8584,
-      "promptZh": "Wentz 和 Lance 都曾在这所大学赢得全国冠军",
-      "story": "Fayetteville is home to Fayetteville State University, an original member of the NCAA’s Alliance of American Football Conference when competition began in 2016; nearby Fort Bragg was renamed Fort Liberty in 2023 before restoring its historic name in 2025.",
-      "storyZh": "费耶特维尔是费耶特维尔州立大学的所在地，该校也是NCAA美国联盟足球队在2016年成立时的创始成员之一；附近的布拉格堡于2023年更名为自由堡，并在2025年恢复历史名称。",
+      "viewLat": 42,
+      "viewLng": -91,
+      "promptZh": "卡森·温茨和特雷·兰斯都曾在这所大学赢得 FCS 全国冠军。",
+      "story": "Carson Wentz and Trey Lance both played quarterback for North Dakota State University in Fargo, North Dakota. Wentz won FCS national titles in 2014 and 2015; Lance won in 2018 and 2019.",
+      "storyZh": "卡森·温茨和特雷·兰斯都曾在北达科他州法戈的北达科他州立大学担任四分卫。温茨于2014年和2015年夺得 FCS 全国冠军；兰斯则于2018年和2019年夺冠。",
       "sources": [
         {
           "title": "Wikipedia: North Dakota State Bison football",
@@ -1558,7 +1558,7 @@
       "viewLat": 29.1252,
       "viewLng": -86.5785,
       "promptZh": "2017 年世界大赛第 5 场在这座城市打出 25 分，是本世纪世界大赛单场得分之最。",
-      "story": "The Astros’ 13–12, ten-inning win over the Dodgers in 2017 World Series Game 5 produced 25 runs and ended on Alex Bregman’s walk-off single.",
+      "story": "In Houston, Texas, the Astros’ 13–12, ten-inning win over the Dodgers in 2017 World Series Game 5 produced 25 runs and ended on Alex Bregman’s walk-off single.",
       "storyZh": "2017 年世界大赛第 5 场，太空人队 13-12 十局再见打击败道奇队，全场共得 25 分，亚历克斯·布雷格曼打出再见安打。",
       "sources": [
         {
@@ -2462,7 +2462,7 @@
         "international"
       ],
       "promptZh": "掘金队2014年以第41顺位选中约基奇时，他正在塞尔维亚本土打球",
-      "story": "Nikola Jokić was playing for Mega Vizura in Serbia when the Denver Nuggets selected him 41st overall in the 2014 NBA draft — during a Taco Bell commercial shoot.",
+      "story": "In Belgrade, Serbia, nikola Jokić was playing for Mega Vizura in Serbia when the Denver Nuggets selected him 41st overall in the 2014 NBA draft — during a Taco Bell commercial shoot.",
       "storyZh": "2014年NBA选秀，掘金以第41顺位选中正在塞尔维亚梅加维祖拉队效力的约基奇——选秀当时正在进行一场塔可贝尔广告拍摄。",
       "sources": [
         {
@@ -2922,7 +2922,7 @@
       "viewLat": 29.3888,
       "viewLng": -68.3725,
       "promptZh": "1979年NBA新赛季揭幕之夜，凯尔特人队后卫Chris Ford在这座城市投中了NBA第一记正式三分球",
-      "story": "Celtics guard Chris Ford made the first official three-point shot in NBA history on October 12, 1979, when the NBA opened its first season with the three-point line.",
+      "story": "In Boston, Massachusetts, celtics guard Chris Ford made the first official three-point shot in NBA history on October 12, 1979, when the NBA opened its first season with the three-point line.",
       "storyZh": "1979年10月12日，NBA启用三分线的首个赛季揭幕，凯尔特人队后卫Chris Ford投中了NBA历史上第一记正式三分球。",
       "sources": [
         {
@@ -3244,7 +3244,7 @@
       "viewLat": 47.3843,
       "viewLng": -81.1956,
       "promptZh": "迈克·克日泽夫斯基1966至1969年在阿姆斯特朗服役期间为陆军球队打控卫，师从鲍比·奈特",
-      "story": "Mike Krzyzewski played point guard at Army from 1966 to 1969 under coach Bob Knight, captainting the Cadets in his senior season.",
+      "story": "In West Point, New York, mike Krzyzewski played point guard at Army from 1966 to 1969 under coach Bob Knight, captainting the Cadets in his senior season.",
       "storyZh": "迈克·克日泽夫斯基1966至1969年在陆军学院（西点）担任控卫，师从鲍比·奈特，并在大四赛季担任队长。",
       "sources": [
         {
@@ -3747,7 +3747,7 @@
       "viewLat": 28.8464,
       "viewLng": -78.8784,
       "promptZh": "1999年斯坦利杯决赛三加时赛中的争议“零进球”，至今仍让这座城市的蓝金球衣球迷心中刺痛",
-      "story": "The Dallas Stars took Game 6 of the 1999 Stanley Cup Final in triple overtime on Brett Hull's controversial goal — replays showed his skate in the crease — and Sabres fans still call it 'No Goal'.",
+      "story": "In Buffalo, New York, the Dallas Stars took Game 6 of the 1999 Stanley Cup Final in triple overtime on Brett Hull's controversial goal — replays showed his skate in the crease — and Sabres fans still call it 'No Goal'.",
       "storyZh": "1999 年斯坦利杯决赛第 6 场，达拉斯星队在第三个加时凭借布雷特·赫尔的争议进球取胜——慢镜显示他的冰刀在球门区内——水牛城球迷至今称之为“不存在的进球”。",
       "sources": [
         {
@@ -4798,7 +4798,7 @@
     },
     {
       "id": "soccer-italy-3",
-      "prompt": "This Italian club's 'Curva Nord' banners hung over this city's stands",
+      "prompt": "This city is home to Juventus and its Curva Nord supporters",
       "answer": "Turin, Italy",
       "lat": 45.0703,
       "lng": 7.6869,
@@ -4808,9 +4808,9 @@
         "football",
         "international"
       ],
-      "promptZh": "这家意大利俱乐部的“Curva Nord”横幅曾悬挂在这座城市的看台上",
-      "story": "Turin is home to Juventus and its famous Curva Nord supporters, whose choreographed banners have filled the northern stands for decades. The city’s identity is inseparable from the club’s black-and-white tradition.",
-      "storyZh": "都灵是尤文图斯的主场，著名的北看台球迷组织“Curva Nord”数十年来用编排有序的横幅装点看台。这座城市与俱乐部的黑白传统密不可分。",
+      "promptZh": "都灵是尤文图斯及其 Curva Nord 球迷组织的所在地。",
+      "story": "Turin, Italy, is home to Juventus and its Curva Nord supporters. Juventus plays its home matches at the Allianz Stadium in Turin.",
+      "storyZh": "意大利都灵是尤文图斯及其 Curva Nord 球迷组织的所在地。尤文图斯在都灵的安联球场进行主场比赛。",
       "sources": [
         {
           "title": "Wikipedia: Juventus F.C.",
@@ -5093,7 +5093,7 @@
         "1950"
       ],
       "promptZh": "1950年，史上观众人数最多的世界杯比赛在这座城市的马拉卡纳体育场举行，官方记录到场173,850人",
-      "story": "The decisive 1950 World Cup match between Brazil and Uruguay at the Maracanã drew an officially recorded crowd of 173,850 — an all-time high in paid attendance for a football match.",
+      "story": "In Rio de Janeiro, Brazil, the decisive 1950 World Cup match between Brazil and Uruguay at the Maracanã drew an officially recorded crowd of 173,850 — an all-time high in paid attendance for a football match.",
       "storyZh": "1950年世界杯巴西对乌拉圭的决定性一战在马拉卡纳体育场举行，官方记录观众173,850人，创足球比赛付费入场人数的历史之最。",
       "sources": [
         {
@@ -5356,7 +5356,7 @@
       "viewLat": 36.1385,
       "viewLng": -75.0258,
       "promptZh": "这座城市的布朗队为奥托·格拉汉姆退役了 14 号——他率队七夺 NFL 冠军。",
-      "story": "Otto Graham quarterbacked the Browns to seven league championships in their first 10 seasons, and the club retired his No. 14.",
+      "story": "In Cleveland, Ohio, otto Graham quarterbacked the Browns to seven league championships in their first 10 seasons, and the club retired his No. 14.",
       "storyZh": "奥托·格拉汉姆在布朗队前 10 个赛季中率队七夺联赛冠军，球队退役了他的 14 号球衣。",
       "sources": [
         {
@@ -5456,7 +5456,7 @@
       "viewLat": 37.4675,
       "viewLng": -88.2148,
       "promptZh": "这座城市是孟加拉虎队的所在地，该队四分卫肯·安德森在1980年代创下超级碗传球完成数纪录",
-      "story": "Bengals quarterback Ken Anderson completed 25 passes in Super Bowl XVI, a Super Bowl record at the time later broken by Tom Brady.",
+      "story": "In Cincinnati, Ohio, bengals quarterback Ken Anderson completed 25 passes in Super Bowl XVI, a Super Bowl record at the time later broken by Tom Brady.",
       "storyZh": "孟加拉虎队四分卫肯·安德森在第十六届超级碗完成25次传球，创下当时的超级碗纪录，后来被汤姆·布雷迪打破。",
       "sources": [
         {
@@ -5481,7 +5481,7 @@
       "viewLat": 38.3063,
       "viewLng": -75.88,
       "promptZh": "这座城市是乌鸦队主场，乌鸦队赢下的第 47 届超级碗因停电中断被称为“停电碗”。",
-      "story": "The Ravens beat the San Francisco 49ers 34–31 in Super Bowl XLVII on February 3, 2013; a partial power outage at the Superdome suspended play for 34 minutes, and Joe Flacco threw three touchdown passes to win MVP.",
+      "story": "In Baltimore, Maryland, the Ravens beat the San Francisco 49ers 34–31 in Super Bowl XLVII on February 3, 2013; a partial power outage at the Superdome suspended play for 34 minutes, and Joe Flacco threw three touchdown passes to win MVP.",
       "storyZh": "2013 年 2 月 3 日的第 47 届超级碗，乌鸦队 34-31 击败 49 人队；超级穹顶体育场部分停电导致比赛中断 34 分钟，乔·弗拉科传出 3 记达阵当选 MVP。",
       "sources": [
         {
@@ -5506,7 +5506,7 @@
       "viewLat": 43.2683,
       "viewLng": -129.7519,
       "promptZh": "这座城市是海鹰队主场，其球场以NFL最高音量闻名。",
-      "story": "The Seahawks won Super Bowl XLVIII in February 2014, beating the Denver Broncos 43–8 at MetLife Stadium.",
+      "story": "In Seattle, Washington, the Seahawks won Super Bowl XLVIII in February 2014, beating the Denver Broncos 43–8 at MetLife Stadium.",
       "storyZh": "海鹰队 2014 年 2 月在 MetLife 球场 43-8 击败丹佛野马，赢得第 48 届超级碗。",
       "sources": [
         {
@@ -5531,7 +5531,7 @@
       "viewLat": 38.8674,
       "viewLng": -87.656,
       "promptZh": "这座城市的球队赢得第41届超级碗，也以每年举行的500英里车赛闻名。",
-      "story": "The local professional football franchise joined the NFL under its current name in 1953 and relocated to Indiana in 1984.",
+      "story": "In Indianapolis, Indiana, the local professional football franchise joined the NFL under its current name in 1953 and relocated to Indiana in 1984.",
       "storyZh": "当地职业橄榄球队于1953年以现用队名加入NFL，并于1984年迁至印第安纳州。",
       "sources": [
         {
@@ -5561,7 +5561,7 @@
       "viewLat": 34.7392,
       "viewLng": -97.9903,
       "promptZh": "这座城市是野马队主场，其球场海拔整整一英里。",
-      "story": "The Broncos won Super Bowl 50 in February 2016, beating the Carolina Panthers 24–10 at Levi’s Stadium.",
+      "story": "In Denver, Colorado, the Broncos won Super Bowl 50 in February 2016, beating the Carolina Panthers 24–10 at Levi’s Stadium.",
       "storyZh": "野马队 2016 年 2 月在李维斯球场 24-10 击败卡罗莱纳黑豹，赢得第 50 届超级碗。",
       "sources": [
         {
@@ -5686,7 +5686,7 @@
       "viewLat": 28.9939,
       "viewLng": -97.2988,
       "promptZh": "这座城市是德州人队的主场，其体育场是NFL首个可开合屋顶场馆",
-      "story": "The Texans' stadium opened in 2002 as the first NFL venue with a retractable roof and hosted Super Bowl LI on February 5, 2017, when New England erased a 28–3 deficit to beat Atlanta 34–28 in overtime.",
+      "story": "In Houston, Texas, the Texans' stadium opened in 2002 as the first NFL venue with a retractable roof and hosted Super Bowl LI on February 5, 2017, when New England erased a 28–3 deficit to beat Atlanta 34–28 in overtime.",
       "storyZh": "德州人队的体育场于2002年启用，是NFL首个可开合屋顶场馆；2017年2月5日，这里承办了第51届超级碗，新英格兰爱国者队在落后28比3的情况下以34比28加时逆转亚特兰大猎鹰队。",
       "sources": [
         {
@@ -5764,7 +5764,7 @@
         "Titans"
       ],
       "promptZh": "这个州拥有泰坦队和志愿者队，后者的橄榄球项目声称六次全国冠军。",
-      "story": "The Volunteers claim six national titles, most recently in 1998, and play at 101,915-seat Neyland Stadium in Knoxville.",
+      "story": "In Tennessee, the Volunteers claim six national titles, most recently in 1998, and play at 101,915-seat Neyland Stadium in Knoxville.",
       "storyZh": "田纳西志愿者队声称六次全国冠军（最近一次 1998 年），主场是诺克斯维尔可容纳 101,915 人的尼兰体育场。",
       "sources": [
         {
@@ -5814,7 +5814,7 @@
       "viewLat": 36.5587,
       "viewLng": -118.0571,
       "promptZh": "这座球场由两支NFL球队共用，并举办了2022年第56届超级碗。",
-      "story": "Super Bowl LVI was played there on February 13, 2022, and the Rams defeated the Bengals 23–20.",
+      "story": "In Inglewood, California, super Bowl LVI was played there on February 13, 2022, and the Rams defeated the Bengals 23–20.",
       "storyZh": "2022年2月13日，第56届超级碗在该球场举行，洛杉矶公羊队以23比20击败辛辛那提猛虎队。",
       "sources": [
         {
@@ -5844,7 +5844,7 @@
       "viewLat": 37.5271,
       "viewLng": -75.6085,
       "promptZh": "这个宾夕法尼亚西部县城包含了1892年首位已知职业橄榄球球员上场的城市",
-      "story": "On November 5, 1892, Pudge Heffelfinger was paid to play for the Allegheny Athletic Association at Union Park in Pittsburgh — the first known professional American football game.",
+      "story": "In Allegheny County, Pennsylvania, on November 5, 1892, Pudge Heffelfinger was paid to play for the Allegheny Athletic Association at Union Park in Pittsburgh — the first known professional American football game.",
       "storyZh": "1892年11月5日，Pudge Heffelfinger 受雇在匹兹堡 Union Park 为 Allegheny 体育协会出赛——这是已知最早的职业美式橄榄球比赛。",
       "sources": [
         {
@@ -5949,7 +5949,7 @@
       "viewLat": 43.2314,
       "viewLng": -82.729,
       "promptZh": "这座密歇根州城市是狼队主场，球场是全球最大大学橄榄球场。",
-      "story": "Michigan Stadium opened in 1927, and a major expansion in 2003 raised its seating capacity to 107,601 spectators.",
+      "story": "In Ann Arbor, Michigan, michigan Stadium opened in 1927, and a major expansion in 2003 raised its seating capacity to 107,601 spectators.",
       "storyZh": "密歇根体育场于1927年启用，2003年的扩建工程将座位数提升至107,601个。",
       "sources": [
         {
@@ -5974,7 +5974,7 @@
       "viewLat": 40.0825,
       "viewLng": -74.4813,
       "promptZh": "这座宾夕法尼亚州小镇是尼塔尼雄狮队的主场。",
-      "story": "The Penn State Nittany Lions have played their home football games at Beaver Stadium since 1960, and its seating capacity of 106,572 makes it one of the largest stadiums in the world.",
+      "story": "In State College, Pennsylvania, the Penn State Nittany Lions have played their home football games at Beaver Stadium since 1960, and its seating capacity of 106,572 makes it one of the largest stadiums in the world.",
       "storyZh": "宾州州立大学尼塔尼雄狮队自1960年起在海狸体育场进行主场比赛，106,572个座位使其成为世界上最大的体育场之一。",
       "sources": [
         {
@@ -5999,7 +5999,7 @@
       "viewLat": 31.7508,
       "viewLng": -103.4011,
       "promptZh": "这座得克萨斯州城市是长角牛橄榄球队的主场。",
-      "story": "The Longhorns finished the 2005 season undefeated at 13-0 and claimed the national championship under head coach Mack Brown.",
+      "story": "In Austin, Texas, the Longhorns finished the 2005 season undefeated at 13-0 and claimed the national championship under head coach Mack Brown.",
       "storyZh": "长角牛队在2005赛季以13胜0负的不败战绩在主教练迈克·布朗带领下夺得全国冠军。",
       "sources": [
         {
@@ -6049,7 +6049,7 @@
       "viewLat": 35.0104,
       "viewLng": -96.7565,
       "promptZh": "这座城市的大学橄榄球队保持着 NCAA 一级联赛最长连胜纪录：47 连胜。",
-      "story": "The Oklahoma Sooners' 47-game winning streak is the longest in Division I college football history. They play at Gaylord Family Oklahoma Memorial Stadium, whose capacity is 80,126.",
+      "story": "In Norman, Oklahoma, the Oklahoma Sooners' 47-game winning streak is the longest in Division I college football history. They play at Gaylord Family Oklahoma Memorial Stadium, whose capacity is 80,126.",
       "storyZh": "俄克拉荷马捷足者队的 47 连胜是 NCAA 一级橄榄球史上最长连胜。球队主场是盖洛德家族俄克拉荷马纪念体育场，可容纳 80,126 人。",
       "sources": [
         {
@@ -6079,7 +6079,7 @@
       "viewLat": 34.8391,
       "viewLng": -83.915,
       "promptZh": "这座城市的乐队被称为“铜管乐队”，用队形拼出所在州缩写。",
-      "story": "The Ohio State University marching band, known as The Brass, was founded in 1906, and its Script Ohio tradition dates back to 1938.",
+      "story": "In Columbus, Ohio, the Ohio State University marching band, known as The Brass, was founded in 1906, and its Script Ohio tradition dates back to 1938.",
       "storyZh": "俄亥俄州立大学行进乐队被称为“铜管乐队”，成立于1906年，而其书写俄亥俄州缩写的传统可追溯至1938年。",
       "sources": [
         {
@@ -6154,7 +6154,7 @@
       "viewLat": 24.9511,
       "viewLng": -83.0715,
       "promptZh": "这座城市的杜兰大学绿浪队在1931年常规赛取得11胜0负，打进玫瑰碗",
-      "story": "The Tulane Green Wave completed an 11–0 regular season in 1931 before falling to USC in the 1932 Rose Bowl.",
+      "story": "In New Orleans, Louisiana, the Tulane Green Wave completed an 11–0 regular season in 1931 before falling to USC in the 1932 Rose Bowl.",
       "storyZh": "杜兰大学绿浪队在1931年常规赛取得11胜0负的不败战绩，随后在1932年玫瑰碗中负于南加州大学。",
       "sources": [
         {
@@ -6172,20 +6172,20 @@
     {
       "id": "nfl-philadelphia-pennsylvania-2",
       "prompt": "This city hosted the world premiere of the 1939 film \"The Wizard of Oz\".",
-      "answer": "Philadelphia, Pennsylvania",
-      "lat": 39.9526,
-      "lng": -75.1652,
+      "answer": "Green Bay, Wisconsin",
+      "lat": 44.5133,
+      "lng": -88.0133,
       "scope": "city",
       "sport": "american football",
       "tags": [
         "NFL",
         "Eagles"
       ],
-      "viewLat": 36.3757,
-      "viewLng": -76.3409,
+      "viewLat": 41,
+      "viewLng": -90,
       "promptZh": "1939年电影《绿野仙踪》的世界首映就在这座城市举办。",
-      "story": "The world premiere of The Wizard of Oz took place at the Cape May Theatre on December 12, 1939.",
-      "storyZh": "《绿野仙踪》的世界首映于1939年12月12日在卡普梅剧院举行。",
+      "story": "The Wizard of Oz premiered in Green Bay, Wisconsin, on August 10, 1939, before its general U.S. release on August 25.",
+      "storyZh": "《绿野仙踪》于1939年8月10日在威斯康星州绿湾举行首映，随后于8月25日在美国公映。",
       "sources": [
         {
           "title": "Wikipedia: The Wizard of Oz (1939 film)",
@@ -6234,7 +6234,7 @@
       "viewLat": 34.419,
       "viewLng": -102.2382,
       "promptZh": "这座城市是得州理工大学红突袭者橄榄球队的所在地。",
-      "story": "Texas Tech’s stadium opened in 1947 and now seats 60,229; long known as Jones Stadium, it was renamed Galaxy Stadium in July 2026.",
+      "story": "In Lubbock, Texas, texas Tech’s stadium opened in 1947 and now seats 60,229; long known as Jones Stadium, it was renamed Galaxy Stadium in July 2026.",
       "storyZh": "得州理工大学的球场 1947 年启用，现有座位 60,229 个；该球场长期名为琼斯体育场，2026 年 7 月更名为 Galaxy 体育场。",
       "sources": [
         {
@@ -6259,7 +6259,7 @@
       "viewLat": 45.0699,
       "viewLng": -127.6089,
       "promptZh": "俄勒冈鸭队美式橄榄球队所在地就是这座城市。",
-      "story": "Autzen Stadium opened in 1967 near the University of Oregon campus.",
+      "story": "In Eugene, Oregon, autzen Stadium opened in 1967 near the University of Oregon campus.",
       "storyZh": "奥岑体育场于1967年在俄勒冈大学校园附近建成。",
       "sources": [
         {
@@ -6307,7 +6307,7 @@
       "viewLat": 48.6411,
       "viewLng": -114.2546,
       "promptZh": "蒙大拿灰熊队美式橄榄球队所在地就是这座城市。",
-      "story": "Washington–Grizzly Stadium opened in 1986 on the University of Montana campus and seats 25,217, making it the largest stadium in Montana.",
+      "story": "In Missoula, Montana, washington–Grizzly Stadium opened in 1986 on the University of Montana campus and seats 25,217, making it the largest stadium in Montana.",
       "storyZh": "华盛顿-灰熊球场 1986 年在蒙大拿大学校园启用，可容纳 25,217 人，是蒙大拿州最大的体育场。",
       "sources": [
         {
@@ -6357,7 +6357,7 @@
       "viewLat": 38.5025,
       "viewLng": -75.0334,
       "promptZh": "“奇迹队”所在的这座城市曾赢得1969年世界大赛。",
-      "story": "The Miracle Mets won the 1969 World Series; the franchise played at Shea Stadium from 1964 through 2008 before moving to Citi Field.",
+      "story": "In New York City, New York, the Miracle Mets won the 1969 World Series; the franchise played at Shea Stadium from 1964 through 2008 before moving to Citi Field.",
       "storyZh": "“奇迹大都会”夺得1969年世界大赛冠军；球队1964至2008年在谢亚球场作战，之后迁入花旗球场。",
       "sources": [
         {
@@ -6382,7 +6382,7 @@
       "viewLat": 38.5025,
       "viewLng": -75.0334,
       "promptZh": "这座城市的球队共赢得27次世界大赛冠军。",
-      "story": "The Yankees' 27 World Series championships are the most in Major League Baseball; their most recent title came in 2009.",
+      "story": "In New York City, New York, the Yankees' 27 World Series championships are the most in Major League Baseball; their most recent title came in 2009.",
       "storyZh": "洋基队27次夺得世界大赛冠军，为MLB史上最多；最近一次夺冠是2009年。",
       "sources": [
         {
@@ -6407,7 +6407,7 @@
       "viewLat": 42.0063,
       "viewLng": -81.7332,
       "promptZh": "这座城市结束108年等待后，赢得2016年世界大赛。",
-      "story": "The Cubs won the 2016 World Series — their first title since 1908 — ending the longest championship drought in North American sports.",
+      "story": "In Chicago, Illinois, the Cubs won the 2016 World Series — their first title since 1908 — ending the longest championship drought in North American sports.",
       "storyZh": "小熊队 2016 年夺得世界大赛冠军，终结自 1908 年以来、北美职业体育史上最长的冠军荒。",
       "sources": [
         {
@@ -6432,7 +6432,7 @@
       "viewLat": 28.9939,
       "viewLng": -97.2988,
       "promptZh": "这座德州城市的太空人队在2017年世界大赛中七战击败洛杉矶道奇，赢得队史首个冠军",
-      "story": "The Astros' 2017 championship was the first World Series title in franchise history and the first for any Texas team; the club won a second title in 2022.",
+      "story": "In Houston, Texas, the Astros' 2017 championship was the first World Series title in franchise history and the first for any Texas team; the club won a second title in 2022.",
       "storyZh": "太空人队2017年首夺世界大赛冠军，这也是得克萨斯州球队的首冠；2022年球队再添一冠。",
       "sources": [
         {
@@ -6457,7 +6457,7 @@
       "viewLat": 36.3757,
       "viewLng": -76.3409,
       "promptZh": "这座城市的球队曾赢得2008年世界大赛冠军。",
-      "story": "The Phillies won World Series titles in 1980 and 2008, their only two championships.",
+      "story": "In Philadelphia, Pennsylvania, the Phillies won World Series titles in 1980 and 2008, their only two championships.",
       "storyZh": "费城人队1980年和2008年两夺世界大赛冠军，这是队史仅有的两次夺冠。",
       "sources": [
         {
@@ -6557,7 +6557,7 @@
       "viewLat": 36.613,
       "viewLng": -89.0853,
       "promptZh": "这座城市的球队曾赢得1967、1968年世界大赛冠军。",
-      "story": "The Cardinals won consecutive World Series championships in 1967 and 1968.",
+      "story": "In St. Louis, Missouri, the Cardinals won consecutive World Series championships in 1967 and 1968.",
       "storyZh": "该队在1967年和1968年连续两届夺得世界大赛冠军。",
       "sources": [
         {
@@ -6582,7 +6582,7 @@
       "viewLat": 35.3092,
       "viewLng": -109.9625,
       "promptZh": "这座城市的球队有一位名人堂击球手，1994年打出0.394的打击率。",
-      "story": "Tony Gwynn batted .394 during the strike-shortened 1994 season and finished his career with a .354 average.",
+      "story": "In San Diego, California, tony Gwynn batted .394 during the strike-shortened 1994 season and finished his career with a .354 average.",
       "storyZh": "托尼· Gwynn在1994年的缩短赛季中打出.394的打击率，职业生涯平均打击率为.354。",
       "sources": [
         {
@@ -6707,7 +6707,7 @@
       "viewLat": 26.2729,
       "viewLng": -79.0768,
       "promptZh": "这座城市的马林鱼队在1997年和2003年最初的两次季后赛之旅中都赢得了世界大赛冠军",
-      "story": "The Marlins won the World Series in their first two playoff runs, in 1997 and 2003, becoming the first wild-card team to win the championship.",
+      "story": "In Miami, Florida, the Marlins won the World Series in their first two playoff runs, in 1997 and 2003, becoming the first wild-card team to win the championship.",
       "storyZh": "马林鱼队在1997年和2003年最初的两次季后赛中都夺得世界大赛冠军，并成为首支以外卡身份夺冠的球队。",
       "sources": [
         {
@@ -6841,7 +6841,7 @@
         "Mexican League"
       ],
       "promptZh": "该国棒球顶级联赛史上夺冠次数最多的红魔队在这座首都比赛",
-      "story": "The Diablos Rojos del Mexico were founded in 1940 and have won a league-leading 18 Liga Mexicana de Beisbol championships.",
+      "story": "In Mexico City, Mexico, the Diablos Rojos del Mexico were founded in 1940 and have won a league-leading 18 Liga Mexicana de Beisbol championships.",
       "storyZh": "墨西哥城红魔队成立于1940年，18次夺得墨西哥棒球联赛冠军，为联赛史上最多。",
       "sources": [
         {
@@ -7073,7 +7073,7 @@
       "viewLat": 34.9212,
       "viewLng": -115.4818,
       "promptZh": "这座城市是湖人队主场，1980年代有魔术约翰逊和贾巴尔。",
-      "story": "The Lakers won five NBA championships during the 1980s, with Magic Johnson and Kareem Abdul-Jabbar leading the franchise.",
+      "story": "In Los Angeles, California, the Lakers won five NBA championships during the 1980s, with Magic Johnson and Kareem Abdul-Jabbar leading the franchise.",
       "storyZh": "湖人队在1980年代赢得五次NBA总冠军，魔术约翰逊和贾巴尔是球队的核心。",
       "sources": [
         {
@@ -7098,7 +7098,7 @@
       "viewLat": 42.0063,
       "viewLng": -81.7332,
       "promptZh": "这座城市是公牛队主场，乔丹时代赢下六个总冠军。",
-      "story": "The Bulls captured six NBA championships in the 1990s, winning three consecutive titles from 1991 through 1993.",
+      "story": "In Chicago, Illinois, the Bulls captured six NBA championships in the 1990s, winning three consecutive titles from 1991 through 1993.",
       "storyZh": "公牛队在1990年代赢得六次NBA总冠军，并在1991年至1993年连续三次夺冠。",
       "sources": [
         {
@@ -7123,7 +7123,7 @@
       "viewLat": 40.1202,
       "viewLng": -69.0567,
       "promptZh": "这座城市是凯尔特人队主场，拥有NBA历史最多的18次总冠军。",
-      "story": "The Celtics earned their record-extending 18th NBA championship in 2024, surpassing the league's previous mark.",
+      "story": "In Boston, Massachusetts, the Celtics earned their record-extending 18th NBA championship in 2024, surpassing the league's previous mark.",
       "storyZh": "凯尔特人队在2024年获得队史第18个NBA总冠军，超越了联盟此前的纪录。",
       "sources": [
         {
@@ -7273,7 +7273,7 @@
       "viewLat": 36.505,
       "viewLng": -113.0443,
       "promptZh": "这座城市的球馆屋顶是沙漠建筑地标，主场球队是太阳队。",
-      "story": "The Suns have played in their downtown arena since 1992, a copper-clad building whose retractable roof was designed by Ellerbe Becket.",
+      "story": "In Phoenix, Arizona, the Suns have played in their downtown arena since 1992, a copper-clad building whose retractable roof was designed by Ellerbe Becket.",
       "storyZh": "太阳队自1992年起在这座城市市中心的一座球馆主场作战，该建筑由埃勒比·贝克特设计，铜色可开合屋顶很有名。",
       "sources": [
         {
@@ -7298,7 +7298,7 @@
       "viewLat": 45.0541,
       "viewLng": -122.0885,
       "promptZh": "这座城市的球迷被称为Rip City，主场是开拓者队。",
-      "story": "Broadcaster Bill Schonely coined 'Rip City' during a Trail Blazers–Lakers game on February 18, 1971, and the nickname has been tied to the team ever since.",
+      "story": "In Portland, Oregon, broadcaster Bill Schonely coined 'Rip City' during a Trail Blazers–Lakers game on February 18, 1971, and the nickname has been tied to the team ever since.",
       "storyZh": "1971 年 2 月 18 日开拓者对阵湖人的比赛中，解说员比尔·肖内利喊出“Rip City”，此后这一绰号一直与球队相伴。",
       "sources": [
         {
@@ -7398,7 +7398,7 @@
       "viewLat": 38.5025,
       "viewLng": -75.0334,
       "promptZh": "这座城市的 NBA 球队主场是联盟最老的球馆，1968 年启用。",
-      "story": "The New York Knicks have played at Madison Square Garden since it opened in February 1968; it is the oldest arena in the NBA.",
+      "story": "In New York City, New York, the New York Knicks have played at Madison Square Garden since it opened in February 1968; it is the oldest arena in the NBA.",
       "storyZh": "纽约尼克斯自 1968 年 2 月麦迪逊广场花园启用以来一直在此作战；它是 NBA 最老的球馆。",
       "sources": [
         {
@@ -7573,7 +7573,7 @@
       "viewLat": 38.8674,
       "viewLng": -87.656,
       "promptZh": "这座城市的步行者队在2000年闯入了NBA总决赛。",
-      "story": "The Indiana Pacers reached the 2000 NBA Finals and finished one victory short of the championship.",
+      "story": "In Indianapolis, Indiana, the Indiana Pacers reached the 2000 NBA Finals and finished one victory short of the championship.",
       "storyZh": "印第安纳步行者队闯入2000年NBA总决赛，距离总冠军仅差一场胜利。",
       "sources": [
         {
@@ -7598,7 +7598,7 @@
       "viewLat": 44.5037,
       "viewLng": -77.07,
       "promptZh": "这座城市的活塞队坏小子时期连续三次闯入NBA总决赛。",
-      "story": "The Bad Boys Pistons reached three consecutive NBA Finals from 1988 through 1990.",
+      "story": "In Detroit, Michigan, the Bad Boys Pistons reached three consecutive NBA Finals from 1988 through 1990.",
       "storyZh": "坏小子活塞队在1988年至1990年间连续三次打进NBA总决赛。",
       "sources": [
         {
@@ -7615,7 +7615,7 @@
     },
     {
       "id": "nba-orlando-florida",
-      "prompt": "This city's NBA franchise, the Magic, came three years after the Virginia Beach Squires folded.",
+      "prompt": "This Florida city has been home to the NBA's Magic since their inaugural 1989–90 season.",
       "answer": "Orlando, Florida",
       "lat": 28.5383,
       "lng": -81.3792,
@@ -7627,9 +7627,9 @@
       ],
       "viewLat": 23.8649,
       "viewLng": -87.8011,
-      "promptZh": "该城的NBA魔术队比弗吉尼亚海滩雄鹿队解散时晚三年创立。",
-      "story": "The Orlando Magic began NBA play in 1989–90 and have played at the Kia Center since 2010.",
-      "storyZh": "奥兰多魔术队在1989至1990赛季开始参加NBA，自2010年以来一直在基亚中心主场比赛。",
+      "promptZh": "佛罗里达州这座城市自1989—90赛季起便是 NBA 魔术队的主场。",
+      "story": "The Orlando Magic began NBA play in the 1989–90 season and have represented Orlando, Florida, ever since. The team has played at the Kia Center since 2010.",
+      "storyZh": "奥兰多魔术队于1989—90赛季开始参加 NBA，此后一直代表佛罗里达州奥兰多市。球队自2010年以来以基亚中心为主场。",
       "sources": [
         {
           "title": "Wikipedia: Orlando Magic",
@@ -7958,7 +7958,7 @@
       "viewLat": 49.4444,
       "viewLng": -70.8361,
       "promptZh": "这座城市的NFL队曾陷17年季后赛荒，2018年重返季后赛。",
-      "story": "The Bills finished the 2018 regular season with a 10-6 record, ending the NFL's longest active playoff drought, and then won a wild-card game in January 2019.",
+      "story": "In Buffalo, New York, the Bills finished the 2018 regular season with a 10-6 record, ending the NFL's longest active playoff drought, and then won a wild-card game in January 2019.",
       "storyZh": "比尔队在2018赛季取得10胜6负，结束了联盟当时持续时间最长的季后赛荒，并于次年一月份赢下一场外卡赛。",
       "sources": [
         {
@@ -8058,7 +8058,7 @@
       "viewLat": 34.1188,
       "viewLng": -88.2435,
       "promptZh": "这座城市的孟加拉虎队四分卫在1995年常规赛中打出过满分传球评分",
-      "story": "On October 19, 1995, Bengals quarterback Jeff Blake threw a perfect 158.3 passer rating in a 27–9 win over Pittsburgh, the only such game in franchise history.",
+      "story": "In Cincinnati, Ohio, on October 19, 1995, Bengals quarterback Jeff Blake threw a perfect 158.3 passer rating in a 27–9 win over Pittsburgh, the only such game in franchise history.",
       "storyZh": "1995年10月19日，孟加拉虎队四分卫杰夫·布莱克在27比9击败钢人队的比赛中打出158.3的满分传球评分，这是队史唯一一次。",
       "sources": [
         {
@@ -8083,7 +8083,7 @@
       "viewLat": 42.6535,
       "viewLng": -93.0973,
       "promptZh": "这座城市的小马队赢得第41届超级碗，并承办五月500英里赛。",
-      "story": "The Colts defeated the Chicago Bears 29-17 in Super Bowl XLI on February 4, 2007.",
+      "story": "In Indianapolis, Indiana, the Colts defeated the Chicago Bears 29-17 in Super Bowl XLI on February 4, 2007.",
       "storyZh": "2007年2月4日，小马队在第41届超级碗中以29比17击败芝加哥熊队。",
       "sources": [
         {
@@ -8113,7 +8113,7 @@
       "viewLat": 36.4587,
       "viewLng": -68.9939,
       "promptZh": "这座城市的乌鸦队赢得第 47 届超级碗，比赛因停电中断。",
-      "story": "The Ravens beat the 49ers 34–31 in Super Bowl XLVII on February 3, 2013; a partial power outage suspended play for 34 minutes.",
+      "story": "In Baltimore, Maryland, the Ravens beat the 49ers 34–31 in Super Bowl XLVII on February 3, 2013; a partial power outage suspended play for 34 minutes.",
       "storyZh": "2013 年 2 月 3 日第 47 届超级碗，乌鸦队 34-31 击败 49 人队；部分停电导致比赛中断 34 分钟。",
       "sources": [
         {
@@ -8138,7 +8138,7 @@
       "viewLat": 44.3591,
       "viewLng": -127.498,
       "promptZh": "这座城市NFL球队的球迷在2013和2014年两次创下吉尼斯最响亮的观众呐喊纪录",
-      "story": "Seahawks fans at Lumen Field set the Guinness World Record for loudest crowd roar at an outdoor stadium in 2013 and again in 2014.",
+      "story": "In Seattle, Washington, seahawks fans at Lumen Field set the Guinness World Record for loudest crowd roar at an outdoor stadium in 2013 and again in 2014.",
       "storyZh": "海鹰队球迷在卢门球场两次创下吉尼斯室外体育场最响观众呐喊纪录，分别在2013和2014年。",
       "sources": [
         {
@@ -8252,7 +8252,7 @@
         "EuroLeague"
       ],
       "promptZh": "这座城市的帕纳辛奈科斯队在 2002 年欧冠决赛击败东道主博洛尼亚夺冠。",
-      "story": "Panathinaikos won the 2002 EuroLeague at the Final Four in Bologna, where Dejan Bodiroga was named MVP.",
+      "story": "In Athens, Greece, panathinaikos won the 2002 EuroLeague at the Final Four in Bologna, where Dejan Bodiroga was named MVP.",
       "storyZh": "帕纳辛奈科斯在博洛尼亚举行的 2002 年欧冠四强赛中夺冠，德扬·博迪罗加当选 MVP。",
       "sources": [
         {
@@ -8398,7 +8398,7 @@
       "viewLat": 38.6742,
       "viewLng": -84.2348,
       "promptZh": "这座城市的主队原名圣帕特里克队，后来以枫叶队闻名。",
-      "story": "The team adopted the Maple Leafs name in 1927 and has won 13 Stanley Cups.",
+      "story": "In Toronto, Ontario, the team adopted the Maple Leafs name in 1927 and has won 13 Stanley Cups.",
       "storyZh": "该队在1927年改名为枫叶队，此后共赢得13次斯坦利杯。",
       "sources": [
         {
@@ -8423,7 +8423,7 @@
       "viewLat": 45.3276,
       "viewLng": -79.1159,
       "promptZh": "这座城市是流浪者队主场，其球馆俯瞰市内著名公共广场。",
-      "story": "The Rangers have occupied Madison Square Garden since 1995 and hosted outdoor NHL games there in 1998, 2000, 2003, and 2012.",
+      "story": "In New York City, New York, the Rangers have occupied Madison Square Garden since 1995 and hosted outdoor NHL games there in 1998, 2000, 2003, and 2012.",
       "storyZh": "流浪者队自1995年起使用麦迪逊广场花园，并曾于1998年、2000年、2003年和2012年在那里举办户外冰球赛。",
       "sources": [
         {
@@ -8448,7 +8448,7 @@
       "viewLat": 45.4248,
       "viewLng": -80.1754,
       "promptZh": "这座城市的黑鹰队结束49年等待，夺得2010年斯坦利杯。",
-      "story": "The Blackhawks won the 2010 Stanley Cup — their first title since 1961 — and added more in 2013 and 2015.",
+      "story": "In Chicago, Illinois, the Blackhawks won the 2010 Stanley Cup — their first title since 1961 — and added more in 2013 and 2015.",
       "storyZh": "黑鹰队 2010 年夺得斯坦利杯，终结自 1961 年以来的等待，并在 2013、2015 年再夺冠。",
       "sources": [
         {
@@ -8460,7 +8460,7 @@
     },
     {
       "id": "nhl-boston-massachusetts",
-      "prompt": "The Bruins won the 2011 Stanley Cup in this city during the league's 100th season.",
+      "prompt": "The Bruins won the 2011 Stanley Cup in this city.",
       "answer": "Boston, Massachusetts",
       "lat": 42.3601,
       "lng": -71.0589,
@@ -8472,13 +8472,13 @@
       ],
       "viewLat": 37.7643,
       "viewLng": -67.2557,
-      "promptZh": "百周年赛季，棕熊队在这座城市夺得2011年斯坦利杯。",
-      "story": "Boston has hosted the NHL All-Star Game three times, in 1974, 1990, and 1996.",
-      "storyZh": "波士顿分别于1974年、1990年和1996年三次举办NHL全明星赛。",
+      "promptZh": "棕熊队于2011年在这座城市赢得斯坦利杯。",
+      "story": "The Boston Bruins defeated the Vancouver Canucks in seven games to win the 2011 Stanley Cup Final, earning the franchise's first championship since 1972.",
+      "storyZh": "波士顿棕熊队在七场系列赛中击败温哥华加人队，赢得2011年斯坦利杯，这是球队自1972年以来首次夺冠。",
       "sources": [
         {
-          "title": "Wikipedia: Boston Bruins",
-          "url": "https://en.wikipedia.org/wiki/Boston_Bruins",
+          "title": "Wikipedia: 2011 Stanley Cup Finals",
+          "url": "https://en.wikipedia.org/wiki/2011_Stanley_Cup_Finals",
           "status": "verified"
         }
       ]
@@ -8648,7 +8648,7 @@
       "viewLat": 43.0516,
       "viewLng": -78.5469,
       "promptZh": "这座城市的前 NHL 球队北部人队于 1995 年迁往丹佛，成为雪崩队",
-      "story": "The Quebec Nordiques played in the NHL from 1979 to 1995 before relocating to Denver, where they became the Colorado Avalanche. Wayne Gretzky won the 1983 Hart Trophy.",
+      "story": "In Quebec City, Quebec, the Quebec Nordiques played in the NHL from 1979 to 1995 before relocating to Denver, where they became the Colorado Avalanche. Wayne Gretzky won the 1983 Hart Trophy.",
       "storyZh": "魁北克北部人队1979年至1995年征战NHL，后迁往丹佛成为科罗拉多雪崩队；韦恩·格雷茨基获得了1983年哈特奖。",
       "sources": [
         {
@@ -8735,7 +8735,7 @@
     },
     {
       "id": "nhl-anaheim-california",
-      "prompt": "This city became home to the NHL's 2007 Stanley Cup champions, who are known as the Ducks.",
+      "prompt": "The Ducks defeated the Ottawa Senators to win the 2007 Stanley Cup in this city.",
       "answer": "Anaheim, California",
       "lat": 33.8366,
       "lng": -117.9143,
@@ -8747,13 +8747,13 @@
       ],
       "viewLat": 40.612,
       "viewLng": -111.5851,
-      "promptZh": "这座城市是2007年斯坦利杯冠军“鸭队”的主场。",
-      "story": "Anaheim's Honda Center opened in 1993 and has a seating capacity of about 17,500.",
-      "storyZh": "阿纳海姆的本田中心球馆于1993年开放，座位容量约为17500个。",
+      "promptZh": "鸭队于2007年在这座城市赢得斯坦利杯。",
+      "story": "The Anaheim Ducks defeated the Ottawa Senators in five games to win the 2007 Stanley Cup, the first championship in franchise history.",
+      "storyZh": "阿纳海姆鸭队在五场系列赛中击败渥太华参议员队，赢得2007年斯坦利杯，这是球队历史上的首个冠军。",
       "sources": [
         {
-          "title": "Wikipedia: Anaheim Ducks",
-          "url": "https://en.wikipedia.org/wiki/Anaheim_Ducks",
+          "title": "Wikipedia: 2007 Stanley Cup Finals",
+          "url": "https://en.wikipedia.org/wiki/2007_Stanley_Cup_Finals",
           "status": "verified"
         }
       ]
@@ -8996,7 +8996,7 @@
         "AHL"
       ],
       "promptZh": "这座城市的美国冰球联盟球队灰熊队曾赢得卡尔德杯。",
-      "story": "The Griffins won Calder Cups in 2013 and 2017 and play at Van Andel Arena, their home since the franchise began in 1996.",
+      "story": "In Grand Rapids, Michigan, the Griffins won Calder Cups in 2013 and 2017 and play at Van Andel Arena, their home since the franchise began in 1996.",
       "storyZh": "格里芬队 2013、2017 年两夺 Calder 杯，主场是球队 1996 年成立以来的 Van Andel 球馆。",
       "sources": [
         {
@@ -9062,7 +9062,7 @@
         "NHL"
       ],
       "promptZh": "在这个国家，冰球是冬季国家运动，1892年捐出的斯坦利杯是这项运动的最高荣誉",
-      "story": "The Stanley Cup was donated by Governor General Lord Stanley of Preston in 1892 and was first won by the Montreal Hockey Club in 1893.",
+      "story": "In Canada, the Stanley Cup was donated by Governor General Lord Stanley of Preston in 1892 and was first won by the Montreal Hockey Club in 1893.",
       "storyZh": "斯坦利杯由总督Lord Stanley of Preston于1892年捐赠，1893年由蒙特利尔冰球俱乐部首次捧起。",
       "sources": [
         {
@@ -9338,7 +9338,7 @@
       "viewLat": -26.9665,
       "viewLng": -39.1882,
       "promptZh": "这座城市承办了 1950 年世界杯的决胜之战（东道主失利），并拥有一家红黑配色的豪门俱乐部。",
-      "story": "Rio’s Maracanã hosted the decisive 1950 World Cup match, where Uruguay beat Brazil 2–1; the city is home to Flamengo, founded as a rowing club in 1895.",
+      "story": "In Rio de Janeiro, Brazil, rio’s Maracanã hosted the decisive 1950 World Cup match, where Uruguay beat Brazil 2–1; the city is home to Flamengo, founded as a rowing club in 1895.",
       "storyZh": "里约马拉卡纳球场承办了 1950 年世界杯决胜战，乌拉圭 2-1 击败巴西；这座城市也是 1895 年以赛艇俱乐部起家的弗拉门戈所在地。",
       "sources": [
         {
@@ -9478,7 +9478,7 @@
       "viewLat": 12.2098,
       "viewLng": -13.321,
       "promptZh": "这座西非首都的国家队在 2022 年夺得该国首个非洲国家杯冠军。",
-      "story": "Senegal won its first Africa Cup of Nations championship in February 2022, beating Egypt on penalties after a 0–0 draw in the final of the 2021 tournament.",
+      "story": "In Dakar, Senegal, senegal won its first Africa Cup of Nations championship in February 2022, beating Egypt on penalties after a 0–0 draw in the final of the 2021 tournament.",
       "storyZh": "2022 年 2 月，塞内加尔队在 2021 年非洲国家杯决赛中点球击败埃及队，为该国夺得首个非洲国家杯冠军。",
       "sources": [
         {
@@ -9763,7 +9763,7 @@
       "viewLat": 30.8766,
       "viewLng": -14.0742,
       "promptZh": "这座城市是欧联杯七冠得主的主场。",
-      "story": "Sevilla have won a record seven UEFA Cup/Europa League titles, most recently in 2023.",
+      "story": "In Seville, Spain, sevilla have won a record seven UEFA Cup/Europa League titles, most recently in 2023.",
       "storyZh": "塞维利亚创纪录地七次夺得欧洲联盟杯／欧联杯冠军，最近一次是2023年。",
       "sources": [
         {
@@ -10148,7 +10148,7 @@
         "World Cup"
       ],
       "promptZh": "这座城市举办了1930年首届世界杯决赛。",
-      "story": "Estadio Centenario staged the 1930 final, where Uruguay beat Argentina 4–2.",
+      "story": "In Montevideo, Uruguay, estadio Centenario staged the 1930 final, where Uruguay beat Argentina 4–2.",
       "storyZh": "1930年世界杯决赛在世纪球场举行，乌拉圭以4比2战胜阿根廷。",
       "sources": [
         {
@@ -10215,7 +10215,7 @@
         "Europe"
       ],
       "promptZh": "这座城市的红星与游击队之间的永恒德比，早于国家独立。",
-      "story": "Red Star and Partizan first met in the eternal derby in 1947, and their rivalry has continued through multiple national names and political systems.",
+      "story": "In Belgrade, Serbia, red Star and Partizan first met in the eternal derby in 1947, and their rivalry has continued through multiple national names and political systems.",
       "storyZh": "红星与游击队于1947年首次在永恒德比中交锋，此后经历多个国名与政治体制仍延续。",
       "sources": [
         {
@@ -10419,7 +10419,7 @@
         "Africa"
       ],
       "promptZh": "这座城市是一个中非国家的首都，该国的 TP 马赞比队在 2010 年成为首支打进世俱杯决赛的非洲球队。",
-      "story": "TP Mazembe, from Lubumbashi in the DR Congo, reached the 2010 FIFA Club World Cup final — the first African club to get that far — losing 3–0 to Inter Milan.",
+      "story": "In Kinshasa, DR Congo, tP Mazembe, from Lubumbashi in the DR Congo, reached the 2010 FIFA Club World Cup final — the first African club to get that far — losing 3–0 to Inter Milan.",
       "storyZh": "来自刚果（金）卢本巴希的 TP 马赞比队，在 2010 年世俱杯成为首支打进决赛的非洲球队，最终 0-3 负于国际米兰。",
       "sources": [
         {
@@ -10442,7 +10442,7 @@
         "Africa"
       ],
       "promptZh": "这座西非首都是打进三届世界杯的成年国家队的主场城市",
-      "story": "Ghana's senior national team qualified for the FIFA World Cup in 2006, 2010 and 2022, and won the Africa Cup of Nations four times.",
+      "story": "In Accra, Ghana, ghana's senior national team qualified for the FIFA World Cup in 2006, 2010 and 2022, and won the Africa Cup of Nations four times.",
       "storyZh": "加纳成年国家队三次打进世界杯（2006、2010、2022），并四度夺得非洲国家杯冠军。",
       "sources": [
         {
@@ -10631,7 +10631,7 @@
         "Asia"
       ],
       "promptZh": "这座城市是印度尼西亚首都，俱乐部曾两次闯入亚冠联赛决赛。",
-      "story": "Persija reached the 1994 Asian Club Championship final, while Pelita Jaya contested the 1983 final after winning the 1982 title.",
+      "story": "In Jakarta, Indonesia, persija reached the 1994 Asian Club Championship final, while Pelita Jaya contested the 1983 final after winning the 1982 title.",
       "storyZh": "佩尔吉亚进入1994年亚洲俱乐部锦标赛决赛，佩利塔再也曾夺得1982年冠军并闯入1983年决赛。",
       "sources": [
         {
@@ -10699,7 +10699,7 @@
         "WWC"
       ],
       "promptZh": "这座城市的都会区在玫瑰碗球场举办了 1999 年女足世界杯决赛，美国队点球击败中国队。",
-      "story": "The 1999 Women’s World Cup final at the Rose Bowl drew 90,185 fans — a record for a women’s sporting event — and the USA beat China 5–4 on penalties after a 0–0 draw.",
+      "story": "In Los Angeles, California, the 1999 Women’s World Cup final at the Rose Bowl drew 90,185 fans — a record for a women’s sporting event — and the USA beat China 5–4 on penalties after a 0–0 draw.",
       "storyZh": "1999 年女足世界杯决赛在玫瑰碗球场吸引 90,185 名观众，创下女子体育赛事纪录；美国队 0-0 战平后点球 5-4 击败中国队。",
       "sources": [
         {
@@ -10744,7 +10744,7 @@
         "World Cup"
       ],
       "promptZh": "这座城市曾举办1998年世界杯决赛，法国3比0击败巴西。",
-      "story": "France beat Brazil 3–0 in the 1998 World Cup final at the Stade de France, with two Zinédine Zidane headers; the match followed a pre-match scare over Ronaldo’s fitness.",
+      "story": "In Saint-Denis, France, france beat Brazil 3–0 in the 1998 World Cup final at the Stade de France, with two Zinédine Zidane headers; the match followed a pre-match scare over Ronaldo’s fitness.",
       "storyZh": "1998 年世界杯决赛在法兰西体育场举行，法国队 3-0 击败巴西队，齐达内两次头球破门；赛前罗纳尔多的身体状况一度引发风波。",
       "sources": [
         {
@@ -10813,7 +10813,7 @@
         "Europe"
       ],
       "promptZh": "这座俄罗斯城市是泽尼特队的所在地，该队夺得了2008年欧洲联盟杯和欧洲超级杯",
-      "story": "Zenit St Petersburg won the 2008 UEFA Cup and went on to claim the 2008 UEFA Super Cup, the first Russian club to lift either trophy.",
+      "story": "In Saint Petersburg, Russia, zenit St Petersburg won the 2008 UEFA Cup and went on to claim the 2008 UEFA Super Cup, the first Russian club to lift either trophy.",
       "storyZh": "圣彼得堡泽尼特队2008年夺得欧洲联盟杯，随后又赢得欧洲超级杯，是首支捧起这两座奖杯的俄罗斯俱乐部。",
       "sources": [
         {
@@ -10863,7 +10863,7 @@
       "viewLat": 49.8234,
       "viewLng": -7.836,
       "promptZh": "这座小镇拥有老球场，是英国公开赛的精神家园",
-      "story": "The Old Course at St Andrews is the most storied venue in golf and has hosted The Open Championship since 1873. The university town is widely regarded as the home of the sport.",
+      "story": "In St. Andrews, Scotland, the Old Course at St Andrews is the most storied venue in golf and has hosted The Open Championship since 1873. The university town is widely regarded as the home of the sport.",
       "storyZh": "圣安德鲁斯老球场是高尔夫史上最具传奇色彩的场地，自 1873 年起承办英国公开赛。这座大学城被普遍视为高尔夫运动的发源地。",
       "sources": [
         {
@@ -11452,8 +11452,8 @@
       "storyZh": "位于杜恩贝格的特朗普国际高尔夫球场及酒店于2007年开业，林克斯球场由特朗普的高尔夫公司设计。",
       "sources": [
         {
-          "title": "Britannica: U.S. Open (golf)",
-          "url": "https://www.britannica.com/sports/US-Open-golf",
+          "title": "Wikipedia: Trump International Golf Links and Hotel Ireland",
+          "url": "https://en.wikipedia.org/wiki/Trump_International_Golf_Links_and_Hotel_Ireland",
           "status": "verified"
         }
       ]
@@ -11471,7 +11471,7 @@
         "PGA"
       ],
       "promptZh": "老虎·伍兹每年十二月在这座巴哈马首都附近的度假区主办英雄世界挑战赛。",
-      "story": "The Hero World Challenge, hosted by Tiger Woods, has been played at the Albany development in the Bahamas each December since 2015.",
+      "story": "In Nassau, Bahamas, the Hero World Challenge, hosted by Tiger Woods, has been played at the Albany development in the Bahamas each December since 2015.",
       "storyZh": "英雄世界挑战赛由老虎·伍兹主办，2015 年起每年十二月在巴哈马的奥尔巴尼度假区举行。",
       "sources": [
         {
@@ -11705,7 +11705,7 @@
       "viewLat": 45.5853,
       "viewLng": 6.4156,
       "promptZh": "这座城市的大满贯自1877年起一直在草地上进行。",
-      "story": "The women's singles championship was first contested in 1884.",
+      "story": "In Wimbledon, England, the women's singles championship was first contested in 1884.",
       "storyZh": "女子单打锦标赛于1884年首次开赛。",
       "sources": [
         {
@@ -11755,7 +11755,7 @@
       "viewLat": 45.3276,
       "viewLng": -79.1159,
       "promptZh": "这座城市举办每年最后一项网球大满贯赛事。",
-      "story": "The US Open moved to its current home at Flushing Meadows in 1978.",
+      "story": "In New York City, New York, the US Open moved to its current home at Flushing Meadows in 1978.",
       "storyZh": "美国网球公开赛于1978年迁至今日的法拉盛赛场。",
       "sources": [
         {
@@ -11805,7 +11805,7 @@
       "viewLat": 48.7276,
       "viewLng": 9.4681,
       "promptZh": "这座城市在国家网球中心举办红土场1000分大师赛。",
-      "story": "The tournament has been held at the Foro Italico since 2009.",
+      "story": "In Rome, Italy, the tournament has been held at the Foro Italico since 2009.",
       "storyZh": "该赛事自2009年起一直在福尔意大利科举行。",
       "sources": [
         {
@@ -12134,7 +12134,7 @@
       "viewLat": 42.2727,
       "viewLng": 144.2941,
       "promptZh": "这座城市分别在1964与2020年举办夏季奥运会。",
-      "story": "The 2020 Games were postponed by one year because of COVID-19, but retained their original name.",
+      "story": "In Tokyo, Japan, the 2020 Games were postponed by one year because of COVID-19, but retained their original name.",
       "storyZh": "2020年奥运会因新冠疫情推迟一年举行，但保留了原赛事名称。",
       "sources": [
         {
