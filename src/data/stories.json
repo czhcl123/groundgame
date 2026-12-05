@@ -222,8 +222,8 @@
   },
   {
    "id": "us-ncaa-notre-dame-1",
-   "story": "South Bend’s Notre Dame capped an 11-1 season by defeating Texas 38-10 in the 1979 Fiesta Bowl, securing the national championship associated with Joe Montana’s college career before his 1979 NFL debut.",
-   "storyZh": "南本德圣母大学在1979年-Fiesta Bowl中以38比10击败得克萨斯大学，以11胜1负结束赛季并夺得与乔·蒙塔纳大学时期相关的全国冠军，随后蒙塔纳在1979年进入NFL。"
+   "story": "South Bend’s Notre Dame finished the 1977 season 11–1 after defeating top-ranked Texas 38–10 in the Cotton Bowl on January 2, 1978, securing the national championship. Joe Montana was the Irish quarterback.",
+   "storyZh": "圣母大学在1978年1月2日的棉花碗赛中以38比10击败排名第一的德州大学，以11胜1负结束1977赛季并夺得全国冠军。乔·蒙塔纳当时担任圣母大学四分卫。"
   },
   {
    "id": "us-nfl-boston-1",
@@ -247,8 +247,8 @@
   },
   {
    "id": "nfl-dallas-3",
-   "story": "Texas A&M’s 12th Man tradition is said to date to October 27, 1917, when students were called on to lead the school’s famous yell during a football game.",
-   "storyZh": "得克萨斯农工大学的“第12人”传统可追溯至1917年10月27日，据说当场比赛中，学生被召集起来带领全校呐喊助威。"
+   "story": "In College Station, Texas A&M’s 12th Man tradition dates to the 1922 Dixie Classic in Dallas, when student E. King Gill stood ready as a substitute. The school’s Yell Leaders, rather than Gill, lead the organized yells.",
+   "storyZh": "德州农工大学“第12人”传统始于1922年在达拉斯举行的Dixie Classic，当时学生E. King Gill站在场边待命，准备替补上场。学校的呐喊队长负责带领集体口号；Gill并非领唱者。"
   },
   {
    "id": "nfl-detroit-4",
@@ -297,8 +297,8 @@
   },
   {
    "id": "mlb-dominican-1",
-   "story": "David Ortiz was born in Santo Domingo on November 15, 1974, and won three World Series titles with the Boston Red Sox.",
-   "storyZh": "大卫·奥蒂斯于1974年11月15日出生在圣多明各，后来随波士顿红袜赢得了3次世界大赛冠军。"
+   "story": "David Ortiz was born in Santo Domingo on November 18, 1975, and won three World Series titles with the Boston Red Sox in 2004, 2007, and 2013.",
+   "storyZh": "大卫·奥蒂斯于1975年11月18日出生在圣多明各，后来随波士顿红袜队赢得2004、2007和2013年三次世界大赛冠军。"
   },
   {
    "id": "mlb-iowa-1",
@@ -357,8 +357,8 @@
   },
   {
    "id": "nba-miami-2",
-   "story": "On October 13, 1988, a hobbled Kirk Gibson delivered a pinch-hit walk-off homer in the World Series opener at Dodger Stadium in Los Angeles.",
-   "storyZh": "1988年10月13日，带伤行动的柯克·吉布森在洛杉矶道奇体育场举行的世界大赛揭幕战中，替补上场击出再见本垒打。"
+   "story": "On October 15, 1988, an injured Kirk Gibson hit a pinch-hit, two-run walk-off homer to give the Dodgers a 5–4 win over Oakland in Game 1 of the World Series at Dodger Stadium in Los Angeles.",
+   "storyZh": "1988年10月15日，受伤的柯克·吉布森在洛杉矶道奇体育场举行的世界大赛第一场中代打轰出两分再见本垒打，帮助道奇队以5比4击败奥克兰队。"
   },
   {
    "id": "nba-miami-3",
@@ -522,8 +522,8 @@
   },
   {
    "id": "nba-illinois-1",
-   "story": "At a June 6, 2002 Philadelphia press conference, Allen Iverson famously declared that “practice is not a game,” a defining moment in his time with the 76ers.",
-   "storyZh": "2002年6月6日，艾伦·艾弗森在费城的一场新闻发布会上说出了“训练不是比赛”的名言，这成为他效力76人队时期最著名的瞬间之一。"
+   "story": "On May 7, 2002, Allen Iverson addressed reporters in Philadelphia after the 76ers’ playoff exit. His repeated refrain, “We’re talking about practice,” became one of the NBA’s most famous press-conference moments.",
+   "storyZh": "2002年5月7日，76人队季后赛出局后，艾伦·艾弗森在费城面对记者发言。他反复强调“我们谈的是训练”，成为NBA最著名的新闻发布会片段之一。"
   },
   {
    "id": "nba-iowa-1",
@@ -582,8 +582,8 @@
   },
   {
    "id": "nba-oklahoma-1",
-   "story": "Shai Gilgeous-Alexander was raised in Ancaster, just outside Hamilton, and won consecutive NBA MVP awards in 2023 and 2024.",
-   "storyZh": "谢伊·吉尔杰斯-亚历山大于汉密尔顿郊外的小镇安卡斯泰尔长大，并在2023年和2024年连续获得NBA常规赛最有价值球员称号。"
+   "story": "Shai Gilgeous-Alexander was born in Toronto and grew up in Hamilton, Ontario. He won the NBA Most Valuable Player award for the 2024–25 season.",
+   "storyZh": "谢伊·吉尔杰斯-亚历山大出生于多伦多，在安大略省汉密尔顿长大，并获得2024–25赛季NBA最有价值球员奖。"
   },
   {
    "id": "nba-philadelphia-1",
@@ -667,13 +667,13 @@
   },
   {
    "id": "nfl-miami-1",
-   "story": "On December 23, 2010, LeBron James told ESPN viewers in Cleveland that he was taking his talents to South Beach, and The Decision instantly reshaped the NBA.",
-   "storyZh": "2010年12月23日，勒布朗·詹姆斯在克利夫兰通过ESPN向全世界宣布自己将加盟迈阿密热火，这段被称为The Decision的宣言瞬间重塑了NBA格局。"
+   "story": "On July 8, 2010, LeBron James announced on ESPN’s The Decision that he would join the Miami Heat. The live special was broadcast from the Boys & Girls Club of Greenwich, Connecticut.",
+   "storyZh": "2010年7月8日，勒布朗·詹姆斯在ESPN特别节目《The Decision》中宣布加盟迈阿密热火。节目从康涅狄格州格林威治的男孩女孩俱乐部现场直播。"
   },
   {
    "id": "nfl-sf-1",
-   "story": "Jerry West was a five-time All-American at West Virginia from 1953 to 1959, and his dribbling silhouette became the NBA's official logo from 1969 until 1978.",
-   "storyZh": "杰里·韦斯特在1953年至1959年间为西弗吉尼亚大学效力并五次入选全美最佳阵容，他运球的剪影从1969年到1978年一直被用作NBA官方标志。"
+   "story": "Jerry West played at West Virginia University in Morgantown and was a two-time consensus first-team All-American, in 1959 and 1960.",
+   "storyZh": "杰里·韦斯特曾在摩根敦的西弗吉尼亚大学打球，并于1959年和1960年两次入选全美共识一队。"
   },
   {
    "id": "olympics-phoenix-1",
@@ -693,12 +693,12 @@
   {
    "id": "boxing-dr Congo-1",
    "story": "On October 30, 1974, Muhammad Ali defeated George Foreman in Kinshasa’s famous Rumble in the Jungle, knocking Foreman down in the eighth round.",
-   "storyZh": "1974年10月30日，穆罕默德·阿里在金沙哈的“丛林之战”中击败乔治·福尔曼，并在第八回合将对手击倒。"
+   "storyZh": "1974年10月30日，穆罕默德·阿里在金沙萨举行的“丛林之战”中击败乔治·福尔曼，并在第八回合将对手击倒。"
   },
   {
    "id": "boxing-europe-1",
-   "story": "Saint Petersburg, known as Leningrad from 1924 to 1991, supplies the bleak Soviet atmosphere that heightens Ivan Drago’s formidable presence in Rocky IV.",
-   "storyZh": "圣彼得堡在1924年至1991年间以列宁格勒之名存在，其阴冷的苏联氛围强化了《洛奇四世》中伊万·德拉戈令人畏惧的形象。"
+   "story": "Ivan Drago is a fictional character in Rocky IV. The climactic bout between Drago and Rocky Balboa takes place in Moscow.",
+   "storyZh": "伊万·德拉戈是《洛奇4》中的虚构角色。影片高潮部分，德拉戈与洛奇·巴尔博亚在莫斯科交锋。"
   },
   {
    "id": "boxing-mexico-1",
@@ -757,13 +757,13 @@
   },
   {
    "id": "mlb-arizona-1",
-   "story": "Tempe is home to Arizona State University’s Sun Devils, whose program was founded in 1885 and became a major force in college sports.",
-   "storyZh": "坦佩是亚利桑那州立大学太阳 Devil 队的所在地，这支球队创立于1885年，后来成为大学体育的重要力量。"
+   "story": "The Florida Panthers and Dallas Stars played two NHL Global Series games at Nokia Arena in Tampere on November 1 and 2, 2024. Florida won both games, 6–4 and 4–2.",
+   "storyZh": "佛罗里达美洲豹队与达拉斯星队于2024年11月1日和2日在坦佩雷的诺基亚竞技场进行两场NHL全球系列赛。佛罗里达队分别以6比4和4比2获胜。"
   },
   {
    "id": "nfl-michigan-1",
-   "story": "The Hartford Whalers played in Connecticut from 1979 through 1997 before moving to North Carolina and becoming the Carolina Hurricanes in 1997.",
-   "storyZh": "哈特福德鲸鱼队从1979年到1997年在康涅狄格州效力，随后迁往北卡罗来纳州，并于1997年改名为卡罗来纳飓风队。"
+   "story": "The Hartford Whalers played in Hartford for 18 NHL seasons, from 1979–80 through 1996–97, before relocating to North Carolina and becoming the Hurricanes.",
+   "storyZh": "哈特福德捕鲸者隊在哈特福德参加了18个NHL赛季（1979–80至1996–97），随后迁往北卡罗来纳州并成为飓风队。"
   },
   {
    "id": "nhl-boston-1",
@@ -807,8 +807,8 @@
   },
   {
    "id": "nhl-losangeles-2",
-   "story": "Vancouver’s composure broke after the Canucks lost Game 7 of the 2011 Stanley Cup Final, prompting fans to set cars ablaze and loot downtown streets.",
-   "storyZh": "2011年斯坦利杯总决赛抢七战中，温哥华Canucks队败北，看台上的愤怒随后蔓延到市中心，部分球迷焚烧汽车并实施洗劫。"
+   "story": "After the Vancouver Canucks lost Game 7 of the 2011 Stanley Cup Final on June 15, a riot broke out in downtown Vancouver. Vehicles were burned or overturned and stores were looted.",
+   "storyZh": "2011年6月15日，温哥华加人队输掉斯坦利杯总决赛第七场后，温哥华市中心爆发骚乱。车辆被焚烧或掀翻，商店遭到洗劫。"
   },
   {
    "id": "nhl-nashville-1",
@@ -842,13 +842,13 @@
   },
   {
    "id": "nhl-whitehorse-1",
-   "story": "Whitehorse is Gavin McKenna’s hometown; the Yukon-born winger was widely projected to be the No. 1 pick in the 2026 NHL Draft.",
-   "storyZh": "加文·麦肯纳出生于白马市，这位育空省出生的边锋被广泛预测将成为2026年NHL选秀大会状元。"
+   "story": "Gavin McKenna was born in Whitehorse, Yukon, and was selected first overall by the Toronto Maple Leafs in the 2026 NHL Draft.",
+   "storyZh": "加文·麦肯纳出生于育空地区的白马市，并在2026年NHL选秀中被多伦多枫叶队以状元签选中。"
   },
   {
    "id": "olympics-nashville-1",
-   "story": "On January 1, 2020, 85,592 fans watched the Dallas Stars defeat the Nashville Predators 4-3 in an outdoor NHL game at Nissan Stadium.",
-   "storyZh": "2020年1月1日，共有85,592名球迷在尼桑体育场观看达拉斯星队以4比3击败纳什维尔-predators的户外NHL比赛。"
+   "story": "On January 1, 2020, 85,630 fans watched the Dallas Stars defeat the Nashville Predators 4–2 at the Cotton Bowl in Dallas during the NHL Winter Classic.",
+   "storyZh": "2020年1月1日，85,630名球迷在达拉斯棉花碗球场观看NHL冬季经典赛，达拉斯星队以4比2击败纳什维尔掠夺者队。"
   },
   {
    "id": "olympics-saltlake-2",
@@ -887,7 +887,7 @@
   },
   {
    "id": "f1-monaco-1",
-   "story": "Charles Leclerc finally won his hometown Grand Prix on May 26, 2024, ending years of near misses on Monaco’s streets.",
+   "story": "Charles Leclerc finally won his hometown Grand Prix in Monte Carlo on May 26, 2024, ending years of near misses on Monaco’s streets.",
    "storyZh": "夏尔·勒克莱尔终于在2024年5月26日的家乡大奖赛中夺冠，结束了多年来在摩纳哥街道上的遗憾。"
   },
   {
@@ -1107,8 +1107,8 @@
   },
   {
    "id": "mlb-oranjestad-curacao-1",
-   "story": "Oranjestad, the capital of Curaçao, was the birthplace of Xander Bogaerts, the MLB center fielder who won 10 Gold Glove Awards.",
-   "storyZh": "库拉索首都奥拉涅斯塔德是 MLB 中外野手 Xander Bogaerts 的出生地，他曾获得 10 次金手套奖。"
+   "story": "Xander Bogaerts was born in San Nicolaas, Aruba, and has won five Silver Slugger Awards. He is a shortstop, not a center fielder, and has not won 10 Gold Gloves.",
+   "storyZh": "Xander Bogaerts出生于阿鲁巴的圣尼古拉斯，曾五次获得银棒奖。他是一名游击手，并非中外野手，也没有获得过10次金手套奖。"
   }
  ]
 }

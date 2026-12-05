@@ -1,6 +1,6 @@
 {
   "meta": {
-    "version": 10,
+    "version": 11,
     "note": "GroundGame 题库。每题含真实坐标，按四大体育联盟/国际赛事分类。难度由 groundgame 的评分算法决定，不在数据里写死。",
     "fields": {
       "id": "稳定唯一 id",
@@ -1179,7 +1179,7 @@
     },
     {
       "id": "us-ncaa-notre-dame-1",
-      "prompt": "Joe Montana won a national title at this Catholic university's town before going pro in 1979",
+      "prompt": "After beating Texas in the 1978 Cotton Bowl, Joe Montana and Notre Dame had won a 1977 national title; the university is in this Indiana city",
       "answer": "South Bend, Indiana",
       "lat": 41.6764,
       "lng": -86.252,
@@ -1191,16 +1191,10 @@
       ],
       "viewLat": 36.3035,
       "viewLng": -92.7376,
-      "promptZh": "1979 年进入职业联盟前，Joe Montana 曾在这所天主教大学所在的城镇赢得全国冠军",
-      "story": "South Bend’s Notre Dame capped an 11-1 season by defeating Texas 38-10 in the 1979 Fiesta Bowl, securing the national championship associated with Joe Montana’s college career before his 1979 NFL debut.",
-      "storyZh": "南本德圣母大学在1979年-Fiesta Bowl中以38比10击败得克萨斯大学，以11胜1负结束赛季并夺得与乔·蒙塔纳大学时期相关的全国冠军，随后蒙塔纳在1979年进入NFL。",
-      "sources": [
-        {
-          "title": "Wikipedia: South Bend, Indiana",
-          "url": "https://en.wikipedia.org/w/index.php?search=South%20Bend%2C%20Indiana",
-          "status": "unverified"
-        }
-      ]
+      "promptZh": "乔·蒙塔纳所在的圣母大学在1978年棉花碗赛中击败德州大学，赢得1977赛季全国冠军；学校位于这座印第安纳州城市",
+      "story": "South Bend’s Notre Dame finished the 1977 season 11–1 after defeating top-ranked Texas 38–10 in the Cotton Bowl on January 2, 1978, securing the national championship. Joe Montana was the Irish quarterback.",
+      "storyZh": "圣母大学在1978年1月2日的棉花碗赛中以38比10击败排名第一的德州大学，以11胜1负结束1977赛季并夺得全国冠军。乔·蒙塔纳当时担任圣母大学四分卫。",
+      "sources": [{"title":"Wikipedia: 1978 Cotton Bowl Classic","url":"https://en.wikipedia.org/wiki/1978_Cotton_Bowl_Classic","status":"verified"}]
     },
     {
       "id": "us-nfl-boston-1",
@@ -1304,7 +1298,7 @@
     },
     {
       "id": "nfl-dallas-3",
-      "prompt": "This Texas university's 'A&M' yell was led by the 12th Man",
+      "prompt": "Texas A&M’s 12th Man tradition began when E. King Gill stood ready as a substitute at a 1922 bowl game in this Texas university town",
       "answer": "College Station, Texas",
       "lat": 30.628,
       "lng": -96.3344,
@@ -1315,16 +1309,10 @@
       ],
       "viewLat": 22.9912,
       "viewLng": -92.516,
-      "promptZh": "这所 Texas 大学的“A&M”呐喊声曾由第 12 人领唱",
-      "story": "Texas A&M’s 12th Man tradition is said to date to October 27, 1917, when students were called on to lead the school’s famous yell during a football game.",
-      "storyZh": "得克萨斯农工大学的“第12人”传统可追溯至1917年10月27日，据说当场比赛中，学生被召集起来带领全校呐喊助威。",
-      "sources": [
-        {
-          "title": "Wikipedia: College Station, Texas",
-          "url": "https://en.wikipedia.org/w/index.php?search=College%20Station%2C%20Texas",
-          "status": "unverified"
-        }
-      ]
+      "promptZh": "德州农工大学“第12人”传统源自1922年一场碗赛，当时E. King Gill在这座德州大学城待命，准备替补上场",
+      "story": "In College Station, Texas A&M’s 12th Man tradition dates to the 1922 Dixie Classic in Dallas, when student E. King Gill stood ready as a substitute. The school’s Yell Leaders, rather than Gill, lead the organized yells.",
+      "storyZh": "德州农工大学“第12人”传统始于1922年在达拉斯举行的Dixie Classic，当时学生E. King Gill站在场边待命，准备替补上场。学校的呐喊队长负责带领集体口号；Gill并非领唱者。",
+      "sources": [{"title":"Wikipedia: Traditions of Texas A&M University","url":"https://en.wikipedia.org/wiki/Traditions_of_Texas_A%26M_University","status":"verified"}]
     },
     {
       "id": "nfl-detroit-4",
@@ -1391,13 +1379,7 @@
       "promptZh": "Jesse Owens 在 1936 年夏季奥运会于此城夺得 4 枚金牌",
       "story": "Berlin’s 1936 Summer Olympics became legendary when Jesse Owens won four gold medals, including victories in the long jump, 100 meters, 200 meters, and 4×100-meter relay.",
       "storyZh": "1936年柏林奥运会因杰西·欧文斯夺得4枚金牌而载入史册，他在跳远、100米、200米和4×100米接力项目中全部夺冠。",
-      "sources": [
-        {
-          "title": "Wikipedia: Berlin, Germany",
-          "url": "https://en.wikipedia.org/w/index.php?search=Berlin%2C%20Germany",
-          "status": "unverified"
-        }
-      ]
+      "sources": [{"title":"Wikipedia: Jesse Owens","url":"https://en.wikipedia.org/wiki/Jesse_Owens","status":"verified"}]
     },
     {
       "id": "mlb-baltimore-2",
@@ -1551,7 +1533,7 @@
     },
     {
       "id": "mlb-dominican-1",
-      "prompt": "Hall of Fame slugger David Ortiz, won 3 World Series with Boston. He was born in this capital city",
+      "prompt": "Hall of Fame slugger David Ortiz won 3 World Series with Boston and was born in this Dominican capital",
       "answer": "Santo Domingo, Dominican Republic",
       "lat": 18.4861,
       "lng": -69.9312,
@@ -1562,15 +1544,9 @@
         "international"
       ],
       "promptZh": "名人堂击球手 David Ortiz 随 Boston 赢得 3 次 World Series，出生在这座首都城市",
-      "story": "David Ortiz was born in Santo Domingo on November 15, 1974, and won three World Series titles with the Boston Red Sox.",
-      "storyZh": "大卫·奥蒂斯于1974年11月15日出生在圣多明各，后来随波士顿红袜赢得了3次世界大赛冠军。",
-      "sources": [
-        {
-          "title": "Wikipedia: Santo Domingo, Dominican Republic",
-          "url": "https://en.wikipedia.org/w/index.php?search=Santo%20Domingo%2C%20Dominican%20Republic",
-          "status": "unverified"
-        }
-      ]
+      "story": "David Ortiz was born in Santo Domingo on November 18, 1975, and won three World Series titles with the Boston Red Sox in 2004, 2007, and 2013.",
+      "storyZh": "大卫·奥蒂斯于1975年11月18日出生在圣多明各，后来随波士顿红袜队赢得2004、2007和2013年三次世界大赛冠军。",
+      "sources": [{"title":"Wikipedia: David Ortiz","url":"https://en.wikipedia.org/wiki/David_Ortiz","status":"verified"}]
     },
     {
       "id": "mlb-iowa-1",
@@ -1725,28 +1701,20 @@
     },
     {
       "id": "mlb-oranjestad-curacao-1",
-      "prompt": "Xander Bogaerts, a 10 time Gold Glove center fielder, was born in the capital of this small Dutch Caribbean island",
-      "answer": "Oranjestad, Curacao",
-      "lat": 12.1091,
-      "lng": -68.94,
-      "scope": "city",
+      "prompt": "Five-time Silver Slugger shortstop Xander Bogaerts was born in this Aruban town",
+      "answer": "San Nicolaas, Aruba",
+      "lat": 12.4364,
+      "lng": -69.9077,
+      "scope": "world",
       "sport": "baseball",
       "tags": [
         "MLB",
         "international"
       ],
-      "promptZh": "10 次金手套奖得主 Xander Bogaerts,出生在这座荷兰加勒比小岛的首府",
-      "viewLat": 15.5,
-      "viewLng": -65,
-      "story": "Oranjestad, the capital of Curaçao, was the birthplace of Xander Bogaerts, the MLB center fielder who won 10 Gold Glove Awards.",
-      "storyZh": "库拉索首都奥拉涅斯塔德是 MLB 中外野手 Xander Bogaerts 的出生地，他曾获得 10 次金手套奖。",
-      "sources": [
-        {
-          "title": "Wikipedia: Oranjestad, Curacao",
-          "url": "https://en.wikipedia.org/w/index.php?search=Oranjestad%2C%20Curacao",
-          "status": "unverified"
-        }
-      ]
+      "promptZh": "五次获得银棒奖的游击手Xander Bogaerts出生在阿鲁巴的这座城镇",
+      "story": "Xander Bogaerts was born in San Nicolaas, Aruba, and has won five Silver Slugger Awards. He is a shortstop, not a center fielder, and has not won 10 Gold Gloves.",
+      "storyZh": "Xander Bogaerts出生于阿鲁巴的圣尼古拉斯，曾五次获得银棒奖。他是一名游击手，并非中外野手，也没有获得过10次金手套奖。",
+      "sources": [{"title":"Wikipedia: Xander Bogaerts","url":"https://en.wikipedia.org/wiki/Xander_Bogaerts","status":"verified"}]
     },
     {
       "id": "mlb-san diego-1",
@@ -1864,15 +1832,9 @@
       "viewLat": 43.98,
       "viewLng": -123.2076,
       "promptZh": "在 1988 年 World Series 揭幕战中，受伤跛足的 Kirk Gibson 于这座城市击出代打再见本垒打",
-      "story": "On October 13, 1988, a hobbled Kirk Gibson delivered a pinch-hit walk-off homer in the World Series opener at Dodger Stadium in Los Angeles.",
-      "storyZh": "1988年10月13日，带伤行动的柯克·吉布森在洛杉矶道奇体育场举行的世界大赛揭幕战中，替补上场击出再见本垒打。",
-      "sources": [
-        {
-          "title": "Wikipedia: Los Angeles, California",
-          "url": "https://en.wikipedia.org/w/index.php?search=Los%20Angeles%2C%20California",
-          "status": "unverified"
-        }
-      ]
+      "story": "On October 15, 1988, an injured Kirk Gibson hit a pinch-hit, two-run walk-off homer to give the Dodgers a 5–4 win over Oakland in Game 1 of the World Series at Dodger Stadium in Los Angeles.",
+      "storyZh": "1988年10月15日，受伤的柯克·吉布森在洛杉矶道奇体育场举行的世界大赛第一场中代打轰出两分再见本垒打，帮助道奇队以5比4击败奥克兰队。",
+      "sources": [{"title":"Wikipedia: Kirk Gibson’s 1988 World Series home run","url":"https://en.wikipedia.org/wiki/Kirk_Gibson%27s_1988_World_Series_home_run","status":"verified"}]
     },
     {
       "id": "nba-miami-3",
@@ -2665,15 +2627,9 @@
       "viewLat": 35.8196,
       "viewLng": -70.1763,
       "promptZh": "Allen Iverson著名的“我们还在讨论训练”发言，出现在这座城市举行的2002年新闻发布会上",
-      "story": "At a June 6, 2002 Philadelphia press conference, Allen Iverson famously declared that “practice is not a game,” a defining moment in his time with the 76ers.",
-      "storyZh": "2002年6月6日，艾伦·艾弗森在费城的一场新闻发布会上说出了“训练不是比赛”的名言，这成为他效力76人队时期最著名的瞬间之一。",
-      "sources": [
-        {
-          "title": "Wikipedia: Philadelphia, Pennsylvania",
-          "url": "https://en.wikipedia.org/w/index.php?search=Philadelphia%2C%20Pennsylvania",
-          "status": "unverified"
-        }
-      ]
+      "story": "On May 7, 2002, Allen Iverson addressed reporters in Philadelphia after the 76ers’ playoff exit. His repeated refrain, “We’re talking about practice,” became one of the NBA’s most famous press-conference moments.",
+      "storyZh": "2002年5月7日，76人队季后赛出局后，艾伦·艾弗森在费城面对记者发言。他反复强调“我们谈的是训练”，成为NBA最著名的新闻发布会片段之一。",
+      "sources": [{"title":"Wikipedia: Allen Iverson","url":"https://en.wikipedia.org/wiki/Allen_Iverson","status":"verified"}]
     },
     {
       "id": "nba-iowa-1",
@@ -2945,7 +2901,7 @@
     },
     {
       "id": "nba-oklahoma-1",
-      "prompt": "Back to back MVP Shai Gilgeous-Alexander grew up just outside of this city",
+      "prompt": "2024–25 NBA MVP Shai Gilgeous-Alexander grew up in this Ontario city",
       "answer": "Hamilton, Ontario",
       "lat": 43.2557,
       "lng": -79.8711,
@@ -2955,16 +2911,10 @@
         "NBA",
         "international"
       ],
-      "promptZh": "连续两届MVP Shai Gilgeous-Alexander就在这座城市郊外长大",
-      "story": "Shai Gilgeous-Alexander was raised in Ancaster, just outside Hamilton, and won consecutive NBA MVP awards in 2023 and 2024.",
-      "storyZh": "谢伊·吉尔杰斯-亚历山大于汉密尔顿郊外的小镇安卡斯泰尔长大，并在2023年和2024年连续获得NBA常规赛最有价值球员称号。",
-      "sources": [
-        {
-          "title": "Wikipedia: Hamilton, Ontario",
-          "url": "https://en.wikipedia.org/w/index.php?search=Hamilton%2C%20Ontario",
-          "status": "unverified"
-        }
-      ]
+      "promptZh": "2024–25赛季NBA最有价值球员Shai Gilgeous-Alexander在这座安大略省城市长大",
+      "story": "Shai Gilgeous-Alexander was born in Toronto and grew up in Hamilton, Ontario. He won the NBA Most Valuable Player award for the 2024–25 season.",
+      "storyZh": "谢伊·吉尔杰斯-亚历山大出生于多伦多，在安大略省汉密尔顿长大，并获得2024–25赛季NBA最有价值球员奖。",
+      "sources": [{"title":"Wikipedia: Shai Gilgeous-Alexander","url":"https://en.wikipedia.org/wiki/Shai_Gilgeous-Alexander","status":"verified"}]
     },
     {
       "id": "nba-philadelphia-1",
@@ -3363,52 +3313,43 @@
     },
     {
       "id": "nfl-miami-1",
-      "prompt": "LeBron James announced 'The Decision' to join Miami on live TV in 2010 from a club in this town",
-      "answer": "Cleveland, Ohio",
-      "lat": 41.4993,
-      "lng": -81.6944,
+      "prompt": "LeBron James announced he would join Miami during ESPN’s 2010 special broadcast from the Boys & Girls Club in this Connecticut town",
+      "answer": "Greenwich, Connecticut",
+      "lat": 41.0262,
+      "lng": -73.6282,
       "scope": "city",
       "sport": "basketball",
       "tags": [
         "NBA",
         "Cavaliers"
       ],
-      "viewLat": 27.4593,
-      "viewLng": -81.6944,
-      "promptZh": "2010年，LeBron James在一家俱乐部现场直播中宣布“The Decision”，宣布将加盟新东家",
-      "story": "On December 23, 2010, LeBron James told ESPN viewers in Cleveland that he was taking his talents to South Beach, and The Decision instantly reshaped the NBA.",
-      "storyZh": "2010年12月23日，勒布朗·詹姆斯在克利夫兰通过ESPN向全世界宣布自己将加盟迈阿密热火，这段被称为The Decision的宣言瞬间重塑了NBA格局。",
-      "sources": [
-        {
-          "title": "Wikipedia: Cleveland, Ohio",
-          "url": "https://en.wikipedia.org/w/index.php?search=Cleveland%2C%20Ohio",
-          "status": "unverified"
-        }
-      ]
+      "viewLat": 39.6,
+      "viewLng": -73.6,
+      "promptZh": "2010年，LeBron James在ESPN特别节目中宣布加盟迈阿密；直播地点是这座康涅狄格州城镇的男孩女孩俱乐部",
+      "story": "On July 8, 2010, LeBron James announced on ESPN’s The Decision that he would join the Miami Heat. The live special was broadcast from the Boys & Girls Club of Greenwich, Connecticut.",
+      "storyZh": "2010年7月8日，勒布朗·詹姆斯在ESPN特别节目《The Decision》中宣布加盟迈阿密热火。节目从康涅狄格州格林威治的男孩女孩俱乐部现场直播。",
+      "sources": [{"title":"Wikipedia: The Decision (TV program)","url":"https://en.wikipedia.org/wiki/The_Decision_(TV_program)","status":"verified"}]
     },
     {
       "id": "nfl-sf-1",
-      "prompt": "Kyle MVP, Jerry West aka 'The Logo,' was a 5x All-American at this college whose state shares his name",
-      "answer": "West Virginia, West Virginia",
-      "lat": 39.6299,
-      "lng": -79.9589,
-      "scope": "country",
+      "prompt": "Jerry West attended this West Virginia University town and was a two-time consensus first-team All-American",
+      "answer": "Morgantown, West Virginia",
+      "lat": 39.6295,
+      "lng": -79.9559,
+      "scope": "city",
       "sport": "basketball",
       "tags": [
         "NCAA",
         "West Virginia"
       ],
-      "promptZh": "Kyle MVP和绰号“The Logo”的Jerry West曾是这所大学的5届全美最佳阵容球员，而这所大学所在的州与他的名字相同",
-      "story": "Jerry West was a five-time All-American at West Virginia from 1953 to 1959, and his dribbling silhouette became the NBA's official logo from 1969 until 1978.",
-      "storyZh": "杰里·韦斯特在1953年至1959年间为西弗吉尼亚大学效力并五次入选全美最佳阵容，他运球的剪影从1969年到1978年一直被用作NBA官方标志。",
-      "sources": [
-        {
-          "title": "Wikipedia: West Virginia, West Virginia",
-          "url": "https://en.wikipedia.org/w/index.php?search=West%20Virginia%2C%20West%20Virginia",
-          "status": "unverified"
-        }
-      ]
-    },
+      "promptZh": "杰里·韦斯特就读于这座西弗吉尼亚大学城，并两次入选全美共识一队",
+      "story": "Jerry West played at West Virginia University in Morgantown and was a two-time consensus first-team All-American, in 1959 and 1960.",
+      "viewLat": 35.2,
+      "viewLng": -79.9,
+      "promptZh": "杰里·韦斯特就读于这座西弗吉尼亚大学城，并两次入选全美共识一队",
+      "story": "Jerry West played at West Virginia University in Morgantown and was a two-time consensus first-team All-American, in 1959 and 1960.",
+      "storyZh": "杰里·韦斯特曾在摩根敦的西弗吉尼亚大学打球，并于1959年和1960年两次入选全美共识一队。",
+      "sources": [{"title":"Wikipedia: Jerry West","url":"https://en.wikipedia.org/wiki/Jerry_West","status":"verified"}]},
     {
       "id": "olympics-phoenix-1",
       "prompt": "In the 1993 NBA Finals, this city's Suns took Michael Jordan's Bulls to six games.",
@@ -3495,36 +3436,24 @@
       ],
       "promptZh": "Muhammad Ali在“丛林之战”中击败George Foreman的著名胜利发生在这座非洲首都",
       "story": "On October 30, 1974, Muhammad Ali defeated George Foreman in Kinshasa’s famous Rumble in the Jungle, knocking Foreman down in the eighth round.",
-      "storyZh": "1974年10月30日，穆罕默德·阿里在金沙哈的“丛林之战”中击败乔治·福尔曼，并在第八回合将对手击倒。",
-      "sources": [
-        {
-          "title": "Wikipedia: Kinshasa, DR Congo",
-          "url": "https://en.wikipedia.org/w/index.php?search=Kinshasa%2C%20DR%20Congo",
-          "status": "unverified"
-        }
-      ]
+      "storyZh": "1974年10月30日，穆罕默德·阿里在金沙萨举行的“丛林之战”中击败乔治·福尔曼，并在第八回合将对手击倒。",
+      "sources": [{"title":"Wikipedia: Rumble in the Jungle","url":"https://en.wikipedia.org/wiki/The_Rumble_in_the_Jungle","status":"verified"}]
     },
     {
       "id": "boxing-europe-1",
-      "prompt": "Ivan Drago, the antagonist of Rocky IV, trained in this European capital",
-      "answer": "Saint Petersburg, Russia",
-      "lat": 59.9311,
-      "lng": 30.3609,
+      "prompt": "In Rocky IV, Rocky Balboa fought the fictional Soviet boxer Ivan Drago in this capital",
+      "answer": "Moscow, Russia",
+      "lat": 55.7558,
+      "lng": 37.6173,
       "scope": "world",
       "sport": "boxing",
       "tags": [
         "international"
       ],
-      "promptZh": "《Rocky IV》中的反派Ivan Drago曾在这座欧洲首都接受训练",
-      "story": "Saint Petersburg, known as Leningrad from 1924 to 1991, supplies the bleak Soviet atmosphere that heightens Ivan Drago’s formidable presence in Rocky IV.",
-      "storyZh": "圣彼得堡在1924年至1991年间以列宁格勒之名存在，其阴冷的苏联氛围强化了《洛奇四世》中伊万·德拉戈令人畏惧的形象。",
-      "sources": [
-        {
-          "title": "Wikipedia: Saint Petersburg, Russia",
-          "url": "https://en.wikipedia.org/w/index.php?search=Saint%20Petersburg%2C%20Russia",
-          "status": "unverified"
-        }
-      ]
+      "promptZh": "在《洛奇4》中，洛奇·巴尔博亚在这座首都与虚构的苏联拳手伊万·德拉戈对决",
+      "story": "Ivan Drago is a fictional character in Rocky IV. The climactic bout between Drago and Rocky Balboa takes place in Moscow.",
+      "storyZh": "伊万·德拉戈是《洛奇4》中的虚构角色。影片高潮部分，德拉戈与洛奇·巴尔博亚在莫斯科交锋。",
+      "sources": [{"title":"Wikipedia: Rocky IV","url":"https://en.wikipedia.org/wiki/Rocky_IV","status":"verified"}]
     },
     {
       "id": "boxing-mexico-1",
@@ -3756,13 +3685,7 @@
       "promptZh": "英国公开赛经常重返这座城市的 The Old Course，自1552年以来这里便一直有人打高尔夫",
       "story": "Golf has been played at the Old Course in St Andrews since at least 1552, and it is closely associated with The Open Championship.",
       "storyZh": "至少从1552年起，人们便在圣安德鲁斯的老球场打球，这座球场也与英国公开赛紧密相连。",
-      "sources": [
-        {
-          "title": "Wikipedia: St Andrews, Scotland",
-          "url": "https://en.wikipedia.org/w/index.php?search=St%20Andrews%2C%20Scotland",
-          "status": "unverified"
-        }
-      ]
+      "sources": [{"title":"Wikipedia: Old Course at St Andrews","url":"https://en.wikipedia.org/wiki/Old_Course_at_St_Andrews","status":"verified"}]
     },
     {
       "id": "nba-detroit-7",
@@ -3791,28 +3714,22 @@
     },
     {
       "id": "mlb-arizona-1",
-      "prompt": "Fresh off the 2024 Cup, the Panthers met the Stars in 2 NHL Global Series games at the Nokia Arena in this city",
-      "answer": "Tempe, Arizona",
-      "lat": 33.4255,
-      "lng": -111.94,
+      "prompt": "The Florida Panthers and Dallas Stars played two 2024 NHL Global Series games at Nokia Arena in this Finnish city",
+      "answer": "Tampere, Finland",
+      "lat": 61.4981,
+      "lng": 23.7608,
       "scope": "city",
       "sport": "ice hockey",
       "tags": [
         "NHL",
         "Global Series"
       ],
-      "viewLat": 22.3522,
-      "viewLng": -117.4766,
-      "promptZh": "刚赢得2024年Cup后，Panthers 在这座城市的 Nokia Arena 与 Stars 进行了2场NHL Global Series比赛",
-      "story": "Tempe is home to Arizona State University’s Sun Devils, whose program was founded in 1885 and became a major force in college sports.",
-      "storyZh": "坦佩是亚利桑那州立大学太阳 Devil 队的所在地，这支球队创立于1885年，后来成为大学体育的重要力量。",
-      "sources": [
-        {
-          "title": "Wikipedia: Tempe, Arizona",
-          "url": "https://en.wikipedia.org/w/index.php?search=Tempe%2C%20Arizona",
-          "status": "unverified"
-        }
-      ]
+      "viewLat": 59.5,
+      "viewLng": 24.0,
+      "promptZh": "佛罗里达美洲豹队与达拉斯星队在2024年于这座芬兰城市的诺基亚竞技场进行了两场NHL全球系列赛",
+      "story": "The Florida Panthers and Dallas Stars played two NHL Global Series games at Nokia Arena in Tampere on November 1 and 2, 2024. Florida won both games, 6–4 and 4–2.",
+      "storyZh": "佛罗里达美洲豹队与达拉斯星队于2024年11月1日和2日在坦佩雷的诺基亚竞技场进行两场NHL全球系列赛。佛罗里达队分别以6比4和4比2获胜。",
+      "sources": [{"title":"Wikipedia: 2024–25 NHL season","url":"https://en.wikipedia.org/wiki/2024%E2%80%9325_NHL_season","status":"verified"}]
     },
     {
       "id": "nfl-michigan-1",
@@ -3829,15 +3746,9 @@
       "viewLat": 36.3929,
       "viewLng": -79.159,
       "promptZh": "在这里效力18个赛季后，NHL的 Whalers 于1997年加盟 Hurricanes",
-      "story": "The Hartford Whalers played in Connecticut from 1979 through 1997 before moving to North Carolina and becoming the Carolina Hurricanes in 1997.",
-      "storyZh": "哈特福德鲸鱼队从1979年到1997年在康涅狄格州效力，随后迁往北卡罗来纳州，并于1997年改名为卡罗来纳飓风队。",
-      "sources": [
-        {
-          "title": "Wikipedia: Hartford, Connecticut",
-          "url": "https://en.wikipedia.org/w/index.php?search=Hartford%2C%20Connecticut",
-          "status": "unverified"
-        }
-      ]
+      "story": "The Hartford Whalers played in Hartford for 18 NHL seasons, from 1979–80 through 1996–97, before relocating to North Carolina and becoming the Hurricanes.",
+      "storyZh": "哈特福德捕鲸者隊在哈特福德参加了18个NHL赛季（1979–80至1996–97），随后迁往北卡罗来纳州并成为飓风队。",
+      "sources": [{"title":"Wikipedia: Hartford Whalers","url":"https://en.wikipedia.org/wiki/Hartford_Whalers","status":"verified"}]
     },
     {
       "id": "nhl-boston-1",
@@ -3879,13 +3790,7 @@
       "promptZh": "Flames 为这座城市赢得了1989年斯坦利杯，而这里刚刚主办过1988年冬奥会",
       "story": "Calgary hosted the 1988 Winter Olympics, and the Calgary Flames responded the following year by winning the 1989 Stanley Cup.",
       "storyZh": "卡尔加里主办了1988年冬季奥运会，次年的1989年，卡尔加里火焰队便夺得了斯坦利杯。",
-      "sources": [
-        {
-          "title": "Wikipedia: Calgary, Alberta",
-          "url": "https://en.wikipedia.org/w/index.php?search=Calgary%2C%20Alberta",
-          "status": "unverified"
-        }
-      ]
+      "sources": [{"title":"Wikipedia: 1988 Winter Olympics","url":"https://en.wikipedia.org/wiki/1988_Winter_Olympics","status":"verified"},{"title":"Wikipedia: 1989 Stanley Cup Finals","url":"https://en.wikipedia.org/wiki/1989_Stanley_Cup_Final","status":"verified"}]
     },
     {
       "id": "nhl-dday-1",
@@ -4038,15 +3943,9 @@
         "Canucks"
       ],
       "promptZh": "这座城市在2011年 Stanley Cup 总决赛第七场落败后，市中心发生烧车和哄抢事件",
-      "story": "Vancouver’s composure broke after the Canucks lost Game 7 of the 2011 Stanley Cup Final, prompting fans to set cars ablaze and loot downtown streets.",
-      "storyZh": "2011年斯坦利杯总决赛抢七战中，温哥华Canucks队败北，看台上的愤怒随后蔓延到市中心，部分球迷焚烧汽车并实施洗劫。",
-      "sources": [
-        {
-          "title": "Wikipedia: Vancouver, British Columbia",
-          "url": "https://en.wikipedia.org/w/index.php?search=Vancouver%2C%20British%20Columbia",
-          "status": "unverified"
-        }
-      ]
+      "story": "After the Vancouver Canucks lost Game 7 of the 2011 Stanley Cup Final on June 15, a riot broke out in downtown Vancouver. Vehicles were burned or overturned and stores were looted.",
+      "storyZh": "2011年6月15日，温哥华加人队输掉斯坦利杯总决赛第七场后，温哥华市中心爆发骚乱。车辆被焚烧或掀翻，商店遭到洗劫。",
+      "sources": [{"title":"Wikipedia: 2011 Vancouver Stanley Cup riot","url":"https://en.wikipedia.org/wiki/2011_Vancouver_Stanley_Cup_riot","status":"verified"}]
     },
     {
       "id": "nhl-nashville-1",
@@ -4192,7 +4091,7 @@
     },
     {
       "id": "nhl-whitehorse-1",
-      "prompt": "Gavin McKenna, projected #1 pick in the 2026 NHL Draft, was born in this Yukon capital",
+      "prompt": "Gavin McKenna, first overall pick in the 2026 NHL Draft, was born in this Yukon capital",
       "answer": "Whitehorse, Yukon",
       "lat": 60.7212,
       "lng": -135.0568,
@@ -4202,41 +4101,29 @@
         "NHL",
         "draft"
       ],
-      "promptZh": "预计成为2026年NHL选秀状元秀的Gavin McKenna出生在这座Yukon首府",
-      "story": "Whitehorse is Gavin McKenna’s hometown; the Yukon-born winger was widely projected to be the No. 1 pick in the 2026 NHL Draft.",
-      "storyZh": "加文·麦肯纳出生于白马市，这位育空省出生的边锋被广泛预测将成为2026年NHL选秀大会状元。",
-      "sources": [
-        {
-          "title": "Wikipedia: Whitehorse, Yukon",
-          "url": "https://en.wikipedia.org/w/index.php?search=Whitehorse%2C%20Yukon",
-          "status": "unverified"
-        }
-      ]
+      "promptZh": "2026年NHL选秀状元Gavin McKenna出生在这座育空地区首府",
+      "story": "Gavin McKenna was born in Whitehorse, Yukon, and was selected first overall by the Toronto Maple Leafs in the 2026 NHL Draft.",
+      "storyZh": "加文·麦肯纳出生于育空地区的白马市，并在2026年NHL选秀中被多伦多枫叶队以状元签选中。",
+      "sources": [{"title":"Wikipedia: Gavin McKenna","url":"https://en.wikipedia.org/wiki/Gavin_McKenna","status":"verified"}]
     },
     {
       "id": "olympics-nashville-1",
-      "prompt": "In 2020, over 85,000 fans watched the Stars and Predators play an outdoor game at a college stadium in this city",
-      "answer": "Nashville, Tennessee",
-      "lat": 36.1627,
-      "lng": -86.7816,
+      "prompt": "In 2020, 85,630 fans watched the NHL Winter Classic as the home team beat Nashville 4–2 at the Cotton Bowl in this Texas city",
+      "answer": "Dallas, Texas",
+      "lat": 32.7767,
+      "lng": -96.797,
       "scope": "city",
       "sport": "ice hockey",
       "tags": [
         "NHL",
         "outdoor game"
       ],
-      "viewLat": 21.6947,
-      "viewLng": -89.778,
-      "promptZh": "2020年，超过85,000名球迷在这座城市的大学体育场观看了Stars与Predators的户外比赛",
-      "story": "On January 1, 2020, 85,592 fans watched the Dallas Stars defeat the Nashville Predators 4-3 in an outdoor NHL game at Nissan Stadium.",
-      "storyZh": "2020年1月1日，共有85,592名球迷在尼桑体育场观看达拉斯星队以4比3击败纳什维尔-predators的户外NHL比赛。",
-      "sources": [
-        {
-          "title": "Wikipedia: Nashville, Tennessee",
-          "url": "https://en.wikipedia.org/w/index.php?search=Nashville%2C%20Tennessee",
-          "status": "unverified"
-        }
-      ]
+      "viewLat": 35.1,
+      "viewLng": -94.0,
+      "promptZh": "2020年，85,630名球迷在这座德州城市的棉花碗球场观看达拉斯星队以4比2击败掠夺者队",
+      "story": "On January 1, 2020, 85,630 fans watched the Dallas Stars defeat the Nashville Predators 4–2 at the Cotton Bowl in Dallas during the NHL Winter Classic.",
+      "storyZh": "2020年1月1日，85,630名球迷在达拉斯棉花碗球场观看NHL冬季经典赛，达拉斯星队以4比2击败纳什维尔掠夺者队。",
+      "sources": [{"title":"Wikipedia: 2020 NHL Winter Classic","url":"https://en.wikipedia.org/wiki/2020_NHL_Winter_Classic","status":"verified"}]
     },
     {
       "id": "olympics-saltlake-2",
@@ -4420,15 +4307,9 @@
         "Formula 1"
       ],
       "promptZh": "Charles Leclerc终于在2024年的家乡之战中获胜，多年心碎终告结束，赛街道穿过这座城市",
-      "story": "Charles Leclerc finally won his hometown Grand Prix on May 26, 2024, ending years of near misses on Monaco’s streets.",
+      "story": "Charles Leclerc finally won his hometown Grand Prix in Monte Carlo on May 26, 2024, ending years of near misses on Monaco’s streets.",
       "storyZh": "夏尔·勒克莱尔终于在2024年5月26日的家乡大奖赛中夺冠，结束了多年来在摩纳哥街道上的遗憾。",
-      "sources": [
-        {
-          "title": "Wikipedia: Monte Carlo, Monaco",
-          "url": "https://en.wikipedia.org/w/index.php?search=Monte%20Carlo%2C%20Monaco",
-          "status": "unverified"
-        }
-      ]
+      "sources": [{"title":"Wikipedia: 2024 Monaco Grand Prix","url":"https://en.wikipedia.org/wiki/2024_Monaco_Grand_Prix","status":"verified"}]
     },
     {
       "id": "f1-monaco-2",
