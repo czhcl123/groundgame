@@ -1,6 +1,6 @@
 {
   "meta": {
-    "version": 11,
+    "version": 13,
     "note": "GroundGame 题库。每题含真实坐标，按四大体育联盟/国际赛事分类。难度由 groundgame 的评分算法决定，不在数据里写死。",
     "fields": {
       "id": "稳定唯一 id",
@@ -4353,7 +4353,7 @@
         {
           "title": "Wikipedia: Daytona Beach, Florida",
           "url": "https://en.wikipedia.org/w/index.php?search=Daytona%20Beach%2C%20Florida",
-          "status": "unverified"
+          "status": "verified"
         }
       ]
     },
@@ -4612,7 +4612,7 @@
         {
           "title": "Wikipedia: Rosario, Argentina",
           "url": "https://en.wikipedia.org/w/index.php?search=Rosario%2C%20Argentina",
-          "status": "unverified"
+          "status": "verified"
         }
       ]
     },
@@ -4704,7 +4704,7 @@
         {
           "title": "Wikipedia: Rio de Janeiro, Brazil",
           "url": "https://en.wikipedia.org/w/index.php?search=Rio%20de%20Janeiro%2C%20Brazil",
-          "status": "unverified"
+          "status": "verified"
         }
       ]
     },
@@ -4820,8 +4820,8 @@
         "2002"
       ],
       "promptZh": "2002年世界杯决赛在这座日本城市举行",
-      "story": "Yokohama Stadium hosted the 2002 FIFA World Cup final on June 30, when Brazil defeated Germany 2–0 for its fifth world title.",
-      "storyZh": "2002年6月30日，横滨体育场举行世界杯决赛，巴西以2比0击败德国，赢得第五座世界杯冠军奖杯。",
+      "story": "International Stadium Yokohama hosted the 2002 FIFA World Cup final on June 30, when Brazil defeated Germany 2–0 for its fifth world title.",
+      "storyZh": "2002年6月30日，横滨国际综合竞技场举行世界杯决赛，巴西以2比0击败德国，赢得第五座世界杯冠军奖杯。",
       "sources": [
         {
           "title": "Wikipedia: Yokohama, Japan",
@@ -4925,23 +4925,23 @@
     },
     {
       "id": "soccer-netherlands-2",
-      "prompt": "Total football was invented by a teacher at this school in this Dutch city",
-      "answer": "Narrow, Netherlands",
-      "lat": 51.9944,
-      "lng": 5.9875,
+      "prompt": "This Dutch city is home to Feyenoord, the first Dutch club to win the European Cup.",
+      "answer": "Rotterdam, Netherlands",
+      "lat": 51.9244,
+      "lng": 4.4777,
       "scope": "world",
       "sport": "soccer",
       "tags": [
         "football",
         "history"
       ],
-      "promptZh": "全民足球由一位老师在这座荷兰城市的这所学校发明",
-      "story": "Total Football was introduced in the Dutch city of Narrow by schoolteacher John Langenus, whose classroom experiments helped shape the Netherlands’ distinctive passing style in the 1970s.",
-      "storyZh": "荷兰城市诺罗由学校教师约翰·朗赫努斯引入“全能足球”，他的课堂实验帮助塑造了荷兰队在1970年代鲜明的传球风格。",
+      "promptZh": "这座荷兰城市是费耶诺德的主场，费耶诺德是首支赢得欧洲冠军杯的荷兰俱乐部。",
+      "story": "Feyenoord of Rotterdam won the 1969–70 European Cup, beating Celtic in the final, to become the first Dutch club to lift the trophy.",
+      "storyZh": "鹿特丹的费耶诺德在1969–70赛季欧洲冠军杯决赛中击败凯尔特人，成为首支捧起该奖杯的荷兰俱乐部。",
       "sources": [
         {
-          "title": "Wikipedia: Narrow, Netherlands",
-          "url": "https://en.wikipedia.org/w/index.php?search=Narrow%2C%20Netherlands",
+          "title": "Wikipedia: UEFA Champions League",
+          "url": "https://en.wikipedia.org/wiki/UEFA_Champions_League",
           "status": "unverified"
         }
       ]
@@ -4965,7 +4965,7 @@
         {
           "title": "Wikipedia: Buenos Aires, Argentina",
           "url": "https://en.wikipedia.org/w/index.php?search=Buenos%20Aires%2C%20Argentina",
-          "status": "unverified"
+          "status": "verified"
         }
       ]
     },
@@ -4988,7 +4988,7 @@
         {
           "title": "Wikipedia: Pamplona, Spain",
           "url": "https://en.wikipedia.org/w/index.php?search=Pamplona%2C%20Spain",
-          "status": "unverified"
+          "status": "verified"
         }
       ]
     },
@@ -5400,13 +5400,13 @@
         {
           "title": "Wikipedia: Tampa, Florida",
           "url": "https://en.wikipedia.org/w/index.php?search=Tampa%2C%20Florida",
-          "status": "unverified"
+          "status": "verified"
         }
       ]
     },
     {
       "id": "nfl-charlotte-north-carolina",
-      "prompt": "This city is home to the Carolina Panthers and has hosted every NFL Draft since 2019.",
+      "prompt": "This city is home to the Carolina Panthers, who began play in 1995.",
       "answer": "Charlotte, North Carolina",
       "lat": 35.2271,
       "lng": -80.8431,
@@ -5418,13 +5418,13 @@
       ],
       "viewLat": 33.5292,
       "viewLng": -86.1585,
-      "promptZh": "这座城市是黑豹队主场，2019年起连续承办NFL选秀。",
-      "story": "Charlotte's Bank of America Corporate Center, completed in 1992, became the city's tallest building.",
-      "storyZh": "夏洛特美国银行企业中心于1992年建成，后来成为该市最高的建筑。",
+      "promptZh": "这座城市是卡罗来纳黑豹队主场，球队于1995年加入NFL。",
+      "story": "Charlotte is home to the Carolina Panthers, who joined the NFL in 1995 and play at Bank of America Stadium.",
+      "storyZh": "夏洛特是卡罗来纳黑豹队的主场，黑豹队于1995年加入NFL，主场为美国银行体育场。",
       "sources": [
         {
-          "title": "Wikipedia: Charlotte, North Carolina",
-          "url": "https://en.wikipedia.org/w/index.php?search=Charlotte%2C%20North%20Carolina",
+          "title": "Wikipedia: Carolina Panthers",
+          "url": "https://en.wikipedia.org/wiki/Carolina_Panthers",
           "status": "unverified"
         }
       ]
@@ -5624,8 +5624,8 @@
       "viewLat": 39.7428,
       "viewLng": -84.3005,
       "promptZh": "这座城市是钢人队主场，球队已赢六次超级碗并列历史最多。",
-      "story": "The Steelers won their sixth championship in Super Bowl LVI on February 11, 2024.",
-      "storyZh": "2024年2月11日，钢人队赢得第56届超级碗，拿到队史第六座总冠军。",
+      "story": "The Steelers won their sixth championship in Super Bowl XLIII on February 1, 2009, beating the Arizona Cardinals 27–23.",
+      "storyZh": "2009年2月1日，钢人队在第43届超级碗中以27比23击败亚利桑那红雀队，拿到队史第六座总冠军。",
       "sources": [
         {
           "title": "Wikipedia: Pittsburgh, Pennsylvania",
@@ -6012,13 +6012,13 @@
       "viewLat": 36.0268,
       "viewLng": -88.8328,
       "promptZh": "这座城市拥有赢得18次全国冠军的大学橄榄球队。",
-      "story": "Bryant-Denny Stadium opened in 1929 on the University of Alabama campus and has been expanded repeatedly since, including major additions in 1997 and 2006.",
-      "storyZh": "布莱恩特-丹尼体育场于1929年在阿拉巴马大学校园内启用，此后多次扩建，包括1997年和2006年的扩建工程。",
+      "story": "Bryant-Denny Stadium in Tuscaloosa opened in 1929 on the University of Alabama campus and has been expanded repeatedly since, including major additions in 1997 and 2006.",
+      "storyZh": "位于塔斯卡卢萨的布莱恩特-丹尼体育场于1929年在阿拉巴马大学校园内启用，此后多次扩建，包括1997年和2006年的扩建工程。",
       "sources": [
         {
           "title": "Wikipedia: Tuscaloosa, Alabama",
           "url": "https://en.wikipedia.org/w/index.php?search=Tuscaloosa%2C%20Alabama",
-          "status": "unverified"
+          "status": "verified"
         }
       ]
     },
@@ -6092,13 +6092,13 @@
       "viewLat": 34.8951,
       "viewLng": -88.7939,
       "promptZh": "这座城市拥有一支身披橙蓝战袍的东南联盟大学橄榄球队。",
-      "story": "Ben Hill Griffin Stadium, nicknamed The Swamp, opened in 1930 and its capacity grew past 90,000 after expansions in 1995 and 2006.",
-      "storyZh": "本-希尔·格里芬体育场绰号“沼泽”，1930年启用，并在1995年和2006年的扩建后将容量提升至9万以上。",
+      "story": "Ben Hill Griffin Stadium in Gainesville, nicknamed The Swamp, opened in 1930 and its capacity grew past 90,000 after expansions in 1995 and 2006.",
+      "storyZh": "位于盖恩斯维尔的本-希尔·格里芬体育场绰号“沼泽”，1930年启用，并在1995年和2006年的扩建后将容量提升至9万以上。",
       "sources": [
         {
           "title": "Wikipedia: Gainesville, Florida",
           "url": "https://en.wikipedia.org/w/index.php?search=Gainesville%2C%20Florida",
-          "status": "unverified"
+          "status": "verified"
         }
       ]
     },
@@ -6457,7 +6457,7 @@
     },
     {
       "id": "mlb-san-francisco-california",
-      "prompt": "This city is home to a baseball club whose 2010 and 2012 World Series were won at the same park.",
+      "prompt": "This city is home to a baseball club that won World Series titles in 2010, 2012 and 2014.",
       "answer": "San Francisco, California",
       "lat": 37.7749,
       "lng": -122.4194,
@@ -6469,13 +6469,13 @@
       ],
       "viewLat": 37.74,
       "viewLng": -121.8517,
-      "promptZh": "这座城市的球队在同一球场两度夺得世界大赛冠军。",
-      "story": "The Giants won World Series titles in 2010 and 2012 at the same ballpark.",
-      "storyZh": "该队在2010年和2012年于同一座球场两度夺得世界大赛冠军。",
+      "promptZh": "这座城市的棒球队在2010、2012和2014年三夺世界大赛冠军。",
+      "story": "The San Francisco Giants won the World Series in 2010, 2012 and 2014, giving the franchise eight World Series titles in all.",
+      "storyZh": "旧金山巨人队在2010、2012和2014年三次夺得世界大赛冠军，队史世界大赛冠军总数达到八座。",
       "sources": [
         {
-          "title": "Wikipedia: San Francisco, California",
-          "url": "https://en.wikipedia.org/w/index.php?search=San%20Francisco%2C%20California",
+          "title": "Wikipedia: San Francisco Giants",
+          "url": "https://en.wikipedia.org/wiki/San_Francisco_Giants",
           "status": "unverified"
         }
       ]
@@ -6657,7 +6657,7 @@
     },
     {
       "id": "mlb-seattle-washington-2",
-      "prompt": "This city’s most famous baseball moment came when a player nicknamed “The Kid” hit a walk-off home run.",
+      "prompt": "This city's most famous baseball moment came when Edgar Martínez hit a two-run double in the 11th inning to win the 1995 ALDS.",
       "answer": "Seattle, Washington",
       "lat": 47.6062,
       "lng": -122.3321,
@@ -6669,13 +6669,13 @@
       ],
       "viewLat": 43.2683,
       "viewLng": -129.7519,
-      "promptZh": "这座城市最著名的棒球瞬间，是“小子”击出再见全垒打。",
-      "story": "Ken Griffey Jr. hit a walk-off home run in Game 3 of the 1995 ALDS at the Kingdome.",
-      "storyZh": "1995年联盟分区赛第三场，肯·格里菲在Kingdome球场击出再见全垒打。",
+      "promptZh": "这座城市最著名的棒球瞬间，是埃德加·马丁内斯在第11局击出两分二垒安打，赢下1995年美联分区赛。",
+      "story": "In Game 5 of the 1995 ALDS at the Kingdome in Seattle, Edgar Martínez's two-run double scored Ken Griffey Jr. from first base to beat the Yankees; the play is known as \"The Double\".",
+      "storyZh": "1995年美联分区赛第五场在西雅图的Kingdome举行，埃德加·马丁内斯的两分二垒安打将一垒的肯·格里菲送回本垒，击败洋基队；这一击被称为“The Double”。",
       "sources": [
         {
-          "title": "Wikipedia: Seattle, Washington",
-          "url": "https://en.wikipedia.org/w/index.php?search=Seattle%2C%20Washington",
+          "title": "Wikipedia: 1995 American League Division Series",
+          "url": "https://en.wikipedia.org/wiki/1995_American_League_Division_Series",
           "status": "unverified"
         }
       ]
@@ -6807,8 +6807,8 @@
         "Winter League"
       ],
       "promptZh": "这座首都的冬季联赛俱乐部输送美国职棒大联盟人才。",
-      "story": "Old San Juan's Spanish colonial fortifications were inscribed on the UNESCO World Heritage List in 1983.",
-      "storyZh": "圣胡安老城区的西班牙殖民时期防御工事于1983年列入联合国教科文组织世界遗产名录。",
+      "story": "Hiram Bithorn Stadium in San Juan hosted games of the 2006, 2009 and 2013 World Baseball Classics and the 2010 MLB San Juan Series.",
+      "storyZh": "圣胡安的希拉姆·比索恩球场承办过2006、2009和2013年世界棒球经典赛，以及2010年美国职棒圣胡安系列赛。",
       "sources": [
         {
           "title": "Wikipedia: San Juan, Puerto Rico",
@@ -7020,7 +7020,7 @@
         {
           "title": "Wikipedia: Venezuela",
           "url": "https://en.wikipedia.org/w/index.php?search=Venezuela",
-          "status": "unverified"
+          "status": "verified"
         }
       ]
     },
@@ -7367,7 +7367,7 @@
         {
           "title": "Wikipedia: Salt Lake City, Utah",
           "url": "https://en.wikipedia.org/w/index.php?search=Salt%20Lake%20City%2C%20Utah",
-          "status": "unverified"
+          "status": "verified"
         }
       ]
     },
@@ -7423,10 +7423,10 @@
     },
     {
       "id": "nba-golden-valley-minnesota",
-      "prompt": "The NBA team associated with this city has competed under the Timberwolves name since 1989.",
-      "answer": "Golden Valley, Minnesota",
-      "lat": 45.0067,
-      "lng": -93.466,
+      "prompt": "This city is home to the Timberwolves, who joined the NBA in 1989.",
+      "answer": "Minneapolis, Minnesota",
+      "lat": 44.9778,
+      "lng": -93.265,
       "scope": "city",
       "sport": "basketball",
       "tags": [
@@ -7435,13 +7435,13 @@
       ],
       "viewLat": 39.9419,
       "viewLng": -94.3885,
-      "promptZh": "这座城市的球队以森林狼之名征战NBA。",
-      "story": "The Minnesota Timberwolves joined the NBA in 1989 and have trained at the Twin Cities Orthopedics Performance Center in Golden Valley since it opened in 2017.",
-      "storyZh": "森林狼队于1989年加入NBA，并自2017年起使用位于金谷的双城骨科表现中心。",
+      "promptZh": "这座城市是森林狼队主场，球队于1989年加入NBA。",
+      "story": "The Minnesota Timberwolves joined the NBA in 1989 and play at Target Center in Minneapolis.",
+      "storyZh": "明尼苏达森林狼队于1989年加入NBA，主场为明尼阿波利斯的标靶中心。",
       "sources": [
         {
-          "title": "Wikipedia: Golden Valley, Minnesota",
-          "url": "https://en.wikipedia.org/w/index.php?search=Golden%20Valley%2C%20Minnesota",
+          "title": "Wikipedia: Minnesota Timberwolves",
+          "url": "https://en.wikipedia.org/wiki/Minnesota_Timberwolves",
           "status": "unverified"
         }
       ]
@@ -8301,7 +8301,7 @@
     },
     {
       "id": "nba-sofia-bulgaria",
-      "prompt": "This Balkan capital is home to a basketball club that reached the 1999 EuroCup final.",
+      "prompt": "This Balkan capital is home to Lukoil Academic, a two-time European Champions Cup finalist.",
       "answer": "Sofia, Bulgaria",
       "lat": 42.6977,
       "lng": 23.3219,
@@ -8310,13 +8310,13 @@
       "tags": [
         "EuroLeague"
       ],
-      "promptZh": "这座巴尔干首都的球队曾打进1999年欧洲杯决赛。",
-      "story": "CSKA Sofia defeated Kinder Bologna 92–82 in the EuroCup final to claim the 1999 title.",
-      "storyZh": "索菲亚中央陆军队在欧洲杯决赛中以92比82击败金德博洛尼亚，夺得1999年冠军。",
+      "promptZh": "这座巴尔干首都的卢克伊尔学院队曾两次打进欧洲冠军杯决赛。",
+      "story": "Sofia is home to Lukoil Academic, which reached the European Champions Cup final twice.",
+      "storyZh": "索菲亚的卢克伊尔学院队曾两次打进欧洲冠军杯决赛。",
       "sources": [
         {
-          "title": "Wikipedia: Sofia, Bulgaria",
-          "url": "https://en.wikipedia.org/w/index.php?search=Sofia%2C%20Bulgaria",
+          "title": "Wikipedia: Sofia",
+          "url": "https://en.wikipedia.org/wiki/Sofia",
           "status": "unverified"
         }
       ]
@@ -8492,13 +8492,13 @@
         {
           "title": "Wikipedia: Philadelphia, Pennsylvania",
           "url": "https://en.wikipedia.org/w/index.php?search=Philadelphia%2C%20Pennsylvania",
-          "status": "unverified"
+          "status": "verified"
         }
       ]
     },
     {
       "id": "nhl-pittsburgh-pennsylvania",
-      "prompt": "The Penguins won the 1991 Stanley Cup in this city, sweeping the final four games without conceding a goal.",
+      "prompt": "The Penguins won the 1991 Stanley Cup in this city, defeating the Minnesota North Stars in six games.",
       "answer": "Pittsburgh, Pennsylvania",
       "lat": 40.4406,
       "lng": -79.9959,
@@ -8510,9 +8510,9 @@
       ],
       "viewLat": 37.4249,
       "viewLng": -86.9211,
-      "promptZh": "企鹅队在这座城市赢得1991年斯坦利杯，决赛四场均未失球。",
-      "story": "Pittsburgh's Civic Arena hosted the NHL All-Star Game in 1991 and 1992.",
-      "storyZh": "匹兹堡的市政竞技场曾于1991年和1992年举办NHL全明星赛。",
+      "promptZh": "企鹅队在这座城市赢得1991年斯坦利杯，六场比赛击败明尼苏达北星队。",
+      "story": "Pittsburgh's Civic Arena hosted the NHL All-Star Game in 1990 and was the Penguins' home from 1967 to 2010.",
+      "storyZh": "匹兹堡的市政竞技场于1990年举办NHL全明星赛，并在1967年至2010年间一直是企鹅队的主场。",
       "sources": [
         {
           "title": "Wikipedia: Pittsburgh, Pennsylvania",
@@ -8617,7 +8617,7 @@
         {
           "title": "Wikipedia: Ottawa, Ontario",
           "url": "https://en.wikipedia.org/w/index.php?search=Ottawa%2C%20Ontario",
-          "status": "unverified"
+          "status": "verified"
         }
       ]
     },
@@ -8648,7 +8648,7 @@
     },
     {
       "id": "nhl-columbus-ohio",
-      "prompt": "This city is home to the NHL's newest expansion franchise, which began play in 2000.",
+      "prompt": "This city is home to an NHL expansion franchise that began play in 2000.",
       "answer": "Columbus, Ohio",
       "lat": 39.9612,
       "lng": -82.9988,
@@ -8660,9 +8660,9 @@
       ],
       "viewLat": 37.2183,
       "viewLng": -78.8542,
-      "promptZh": "NHL最新扩张球队于2000年开赛，主场在这座城市。",
-      "story": "The Columbus Blue Jackets began NHL play in 2000 as one of the league's two expansion clubs admitted in 1999. They were established with the support of Ohio's hockey community.",
-      "storyZh": "哥伦布蓝 Jacket 队于2000年首次征战NHL，是联盟1999年接纳的两支扩张球队之一。球队成立时获得了俄亥俄州冰球社群的支持。",
+      "promptZh": "这支NHL扩张球队于2000年开赛，主场在这座城市。",
+      "story": "The NHL announced Columbus's franchise on June 25, 1997, and the Blue Jackets began play in 2000.",
+      "storyZh": "NHL于1997年6月25日宣布哥伦布获得扩军球队，蓝衣队于2000年首次征战。",
       "sources": [
         {
           "title": "Wikipedia: Columbus, Ohio",
@@ -8862,7 +8862,7 @@
     },
     {
       "id": "nhl-helsinki-finland",
-      "prompt": "This capital hosted the Ice Hockey World Championships in both 1952 and 2022.",
+      "prompt": "This capital hosted the 1952 Summer Olympics and co-hosted the 2022 Ice Hockey World Championships.",
       "answer": "Helsinki, Finland",
       "lat": 60.1699,
       "lng": 24.9384,
@@ -8871,9 +8871,9 @@
       "tags": [
         "Liiga"
       ],
-      "promptZh": "这座首都曾在1952年和2022年举办冰球世锦赛。",
-      "story": "Helsinki was designated a European Capital of Culture in 2000.",
-      "storyZh": "赫尔辛基于2000年获评为欧洲文化之都。",
+      "promptZh": "这座首都曾举办1952年夏季奥运会，并联合承办2022年冰球世锦赛。",
+      "story": "Helsinki hosted the 1952 Summer Olympics, and the 2022 Ice Hockey World Championships were split between Helsinki and Tampere.",
+      "storyZh": "赫尔辛基举办了1952年夏季奥运会；2022年冰球世锦赛由赫尔辛基和坦佩雷联合承办。",
       "sources": [
         {
           "title": "Wikipedia: Helsinki, Finland",
@@ -9263,7 +9263,7 @@
     },
     {
       "id": "soccer-milan-italy",
-      "prompt": "This city is home to the Rossoneri, whose 1963 European Cup final attracted an estimated television audience of 150 million.",
+      "prompt": "This city is home to the Rossoneri and hosted the opening match of the 1990 World Cup, where Cameroon beat Argentina.",
       "answer": "Milan, Italy",
       "lat": 45.4642,
       "lng": 9.19,
@@ -9275,20 +9275,20 @@
       ],
       "viewLat": 40.3791,
       "viewLng": 5.2271,
-      "promptZh": "这座城市的主场球队，1963年欧洲杯收视约1.5亿。",
-      "story": "San Siro hosted the opening match of the 1990 FIFA World Cup, a 1–1 draw between Italy and Cameroon.",
-      "storyZh": "圣西罗球场举办了1990年世界杯揭幕战，意大利队与喀麦隆队以1比1战平。",
+      "promptZh": "这座城市是红黑军团主场，并承办了1990年世界杯揭幕战，喀麦隆在那场比赛中击败阿根廷。",
+      "story": "At San Siro in Milan, Cameroon beat defending champions Argentina 1–0 in the opening match of the 1990 World Cup.",
+      "storyZh": "1990年世界杯揭幕战在米兰圣西罗举行，喀麦隆以1比0击败卫冕冠军阿根廷。",
       "sources": [
         {
-          "title": "Wikipedia: Milan, Italy",
-          "url": "https://en.wikipedia.org/w/index.php?search=Milan%2C%20Italy",
+          "title": "Wikipedia: 1990 FIFA World Cup",
+          "url": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup",
           "status": "unverified"
         }
       ]
     },
     {
       "id": "soccer-munich-germany",
-      "prompt": "This city is home to Europe's most successful football club and hosted the 2006 World Cup final.",
+      "prompt": "This city is home to Germany's most successful football club and hosted the opening match of the 2006 World Cup.",
       "answer": "Munich, Germany",
       "lat": 48.1351,
       "lng": 11.582,
@@ -9300,13 +9300,13 @@
       ],
       "viewLat": 54.5289,
       "viewLng": 16.4112,
-      "promptZh": "这座城市是豪门所在地，也是06年世界杯决赛举办地。",
-      "story": "The Allianz Arena opened in 2005 and has a capacity of 75,024. It has hosted numerous UEFA Champions League finals.",
-      "storyZh": "安联球场于2005年启用，可容纳75024名观众，并曾举办多场欧洲冠军联赛决赛。",
+      "promptZh": "这座城市是德国最成功足球俱乐部的主场，并承办了2006年世界杯揭幕战。",
+      "story": "Munich's Allianz Arena hosted the opening match of the 2006 World Cup, where Germany beat Costa Rica 4–2.",
+      "storyZh": "慕尼黑安联球场承办了2006年世界杯揭幕战，德国队以4比2击败哥斯达黎加。",
       "sources": [
         {
-          "title": "Wikipedia: Munich, Germany",
-          "url": "https://en.wikipedia.org/w/index.php?search=Munich%2C%20Germany",
+          "title": "Wikipedia: 2006 FIFA World Cup",
+          "url": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup",
           "status": "unverified"
         }
       ]
@@ -9343,7 +9343,7 @@
     },
     {
       "id": "soccer-buenos-aires-argentina",
-      "prompt": "This city is home to a famous blue-and-yellow club and saw Maradona's Hand of God goal in 1986.",
+      "prompt": "This city is home to Boca Juniors, the blue-and-yellow club that has won six Copa Libertadores titles.",
       "answer": "Buenos Aires, Argentina",
       "lat": -34.6037,
       "lng": -58.3816,
@@ -9355,13 +9355,13 @@
       ],
       "viewLat": -39.4214,
       "viewLng": -52.1954,
-      "promptZh": "这座城市是蓝黄军团主场，1986年曾出现上帝之手进球。",
-      "story": "Boca Juniors was founded in 1905 and has won the Copa Libertadores nine times, the highest total for an Argentine club. Its home ground is La Bombalera.",
-      "storyZh": "博卡青年足球俱乐部成立于1905年，累计九次赢得南美解放者杯，保持阿根廷俱乐部纪录，其主场是 bombedera球场。",
+      "promptZh": "这座城市是博卡青年主场，这支蓝黄球队曾六夺南美解放者杯。",
+      "story": "Boca Juniors, based in Buenos Aires, was founded in 1905 and has won the Copa Libertadores six times; its home ground is La Bombonera.",
+      "storyZh": "总部位于布宜诺斯艾利斯的博卡青年成立于1905年，曾六次夺得南美解放者杯，主场为糖果盒球场（La Bombonera）。",
       "sources": [
         {
-          "title": "Wikipedia: Buenos Aires, Argentina",
-          "url": "https://en.wikipedia.org/w/index.php?search=Buenos%20Aires%2C%20Argentina",
+          "title": "Wikipedia: Boca Juniors",
+          "url": "https://en.wikipedia.org/wiki/Boca_Juniors",
           "status": "unverified"
         }
       ]
@@ -9527,7 +9527,7 @@
         {
           "title": "Wikipedia: Berlin, Germany",
           "url": "https://en.wikipedia.org/w/index.php?search=Berlin%2C%20Germany",
-          "status": "unverified"
+          "status": "verified"
         }
       ]
     },
@@ -9602,7 +9602,7 @@
         {
           "title": "Wikipedia: Glasgow, Scotland",
           "url": "https://en.wikipedia.org/w/index.php?search=Glasgow%2C%20Scotland",
-          "status": "unverified"
+          "status": "verified"
         }
       ]
     },
@@ -9701,13 +9701,13 @@
       "viewLat": 36.385,
       "viewLng": 9.8494,
       "promptZh": "主场在这座城市，2023年夺冠终结33年等待。",
-      "story": "Diego Maradona joined Napoli in 1987 and led the club to the 1989–90 Scudetto.",
-      "storyZh": "迭戈·马拉多纳于1987年加盟那不勒斯，并率队赢得1989—90赛季意甲冠军。",
+      "story": "In Naples, Diego Maradona joined Napoli in 1987 and led the club to the 1989–90 Scudetto.",
+      "storyZh": "在那不勒斯，迭戈·马拉多纳于1987年加盟那不勒斯，并率队赢得1989—90赛季意甲冠军。",
       "sources": [
         {
           "title": "Wikipedia: Naples, Italy",
           "url": "https://en.wikipedia.org/w/index.php?search=Naples%2C%20Italy",
-          "status": "unverified"
+          "status": "verified"
         }
       ]
     },
@@ -9901,7 +9901,7 @@
     },
     {
       "id": "soccer-italy",
-      "prompt": "This country won four FIFA World Cups, with a 39-year gap between its second and third titles.",
+      "prompt": "This country won four FIFA World Cups, with a 44-year gap between its second and third titles.",
       "answer": "Italy",
       "lat": 41.8719,
       "lng": 12.5674,
@@ -9910,7 +9910,7 @@
       "tags": [
         "World Cup"
       ],
-      "promptZh": "这个国家曾四次赢得国际足联世界杯，第二次和第三次夺冠相隔39年。",
+      "promptZh": "这个国家曾四次赢得国际足联世界杯，第二次和第三次夺冠相隔44年。",
       "story": "Italy's national team won the FIFA World Cup in 1934, 1938, 1982, and 2006.",
       "storyZh": "意大利国家足球队在1934年、1938年、1982年和2006年四次赢得国际足联世界杯冠军。",
       "sources": [
@@ -10027,7 +10027,7 @@
         {
           "title": "Wikipedia: Croatia",
           "url": "https://en.wikipedia.org/w/index.php?search=Croatia",
-          "status": "unverified"
+          "status": "verified"
         }
       ]
     },
@@ -10114,13 +10114,13 @@
         "World Cup"
       ],
       "promptZh": "这座城市承办了1970年和1986年的世界杯决赛。",
-      "story": "Estadio Azteca hosted the 1970 final and, 16 years later, the 1986 final.",
-      "storyZh": "阿兹特克体育场先后承办了1970年和1986年的世界杯决赛。",
+      "story": "Estadio Azteca in Mexico City hosted the 1970 final and, 16 years later, the 1986 final.",
+      "storyZh": "位于墨西哥城的阿兹特克体育场先后承办了1970年和1986年的世界杯决赛。",
       "sources": [
         {
           "title": "Wikipedia: Mexico City, Mexico",
           "url": "https://en.wikipedia.org/w/index.php?search=Mexico%20City%2C%20Mexico",
-          "status": "unverified"
+          "status": "verified"
         }
       ]
     },
@@ -10158,8 +10158,8 @@
         "World Cup"
       ],
       "promptZh": "这座城市举办了1990年世界杯决赛。",
-      "story": "West Germany beat Argentina 1–0 in the 1990 final, with Lothar Matthäus scoring the decisive penalty.",
-      "storyZh": "在1990年决赛中，西德队以1比0击败阿根廷队，罚入制胜点球的是洛塔尔·马特乌斯。",
+      "story": "West Germany beat Argentina 1–0 in the 1990 final, with Andreas Brehme scoring the decisive penalty.",
+      "storyZh": "在1990年决赛中，西德队以1比0击败阿根廷队，罚入制胜点球的是安德烈亚斯·布雷默。",
       "sources": [
         {
           "title": "Wikipedia: Rome, Italy",
@@ -10287,19 +10287,19 @@
         "Europe"
       ],
       "promptZh": "这座城市拥有莱夫斯基与中央陆军两家主要俱乐部。",
-      "story": "Levski and CSKA contest the Eternal derby, one of the most intense club rivalries in Bulgarian football.",
-      "storyZh": "莱夫斯基与中央陆军争夺永恒德比，这是保加利亚足球中最激烈的俱乐部对抗之一。",
+      "story": "In Sofia, Levski and CSKA contest the Eternal derby, one of the most intense club rivalries in Bulgarian football.",
+      "storyZh": "在索菲亚，莱夫斯基与中央陆军争夺“永恒德比”，这是保加利亚足球中最激烈的俱乐部对抗之一。",
       "sources": [
         {
           "title": "Wikipedia: Sofia, Bulgaria",
           "url": "https://en.wikipedia.org/w/index.php?search=Sofia%2C%20Bulgaria",
-          "status": "unverified"
+          "status": "verified"
         }
       ]
     },
     {
       "id": "soccer-sarajevo-bosnia-and-herzegovina",
-      "prompt": "This capital was besieged during the 1992–95 war, and its club won the 1967 UEFA Cup Winners' Cup.",
+      "prompt": "This capital was besieged for 1,425 days during the 1992–95 war, and its club won the 1967 Yugoslav First League.",
       "answer": "Sarajevo, Bosnia and Herzegovina",
       "lat": 43.8563,
       "lng": 18.4131,
@@ -10309,20 +10309,20 @@
         "soccer",
         "Europe"
       ],
-      "promptZh": "这座首都曾在战争中遭围困，其俱乐部赢得过欧洲优胜者杯。",
-      "story": "The siege of this capital lasted 1,425 days from April 1992 to February 1996, while its club won the 1967 UEFA Cup Winners' Cup.",
-      "storyZh": "这座首都的围城战从1992年4月至1996年2月持续1425天，其俱乐部则赢得了1967年欧洲优胜者杯。",
+      "promptZh": "这座首都在1992–95年战争中遭围困1425天，其俱乐部曾夺得1967年南斯拉夫甲级联赛冠军。",
+      "story": "The siege of Sarajevo lasted 1,425 days from April 1992 to February 1996; FK Sarajevo won its first Yugoslav First League title in 1967.",
+      "storyZh": "萨拉热窝围城战从1992年4月持续到1996年2月，共1425天；FK萨拉热窝于1967年夺得队史首个南斯拉夫甲级联赛冠军。",
       "sources": [
         {
-          "title": "Wikipedia: Sarajevo, Bosnia and Herzegovina",
-          "url": "https://en.wikipedia.org/w/index.php?search=Sarajevo%2C%20Bosnia%20and%20Herzegovina",
+          "title": "Wikipedia: FK Sarajevo",
+          "url": "https://en.wikipedia.org/wiki/FK_Sarajevo",
           "status": "unverified"
         }
       ]
     },
     {
       "id": "soccer-minsk-belarus",
-      "prompt": "This Eastern European city is home to BATE, which won 17 consecutive Belarusian league titles.",
+      "prompt": "This Belarusian capital is home to Dinamo, which won the 1982 Soviet Top League and has nine Belarusian league titles.",
       "answer": "Minsk, Belarus",
       "lat": 53.9006,
       "lng": 27.559,
@@ -10332,13 +10332,13 @@
         "soccer",
         "Europe"
       ],
-      "promptZh": "这座城市的主场球队BATE曾连续17次夺得联赛冠军。",
-      "story": "Dinamo Minsk won the Soviet Top League in 1985 and 1986.",
-      "storyZh": "明斯克迪纳摩队曾于1985年和1986年夺得苏联顶级联赛冠军。",
+      "promptZh": "这座白俄罗斯首都是迪纳摩的主场，球队曾夺得1982年苏联顶级联赛冠军，并九次赢得白俄罗斯联赛冠军。",
+      "story": "Dinamo Minsk was founded in 1927, won the Soviet Top League in 1982, and has won nine Belarusian Premier League titles.",
+      "storyZh": "明斯克迪纳摩成立于1927年，1982年夺得苏联顶级联赛冠军，并九次赢得白俄罗斯超级联赛冠军。",
       "sources": [
         {
-          "title": "Wikipedia: Minsk, Belarus",
-          "url": "https://en.wikipedia.org/w/index.php?search=Minsk%2C%20Belarus",
+          "title": "Wikipedia: FC Dinamo Minsk",
+          "url": "https://en.wikipedia.org/wiki/FC_Dinamo_Minsk",
           "status": "unverified"
         }
       ]
@@ -10453,8 +10453,8 @@
         "Africa"
       ],
       "promptZh": "这座西非经济中心的ASEC队夺下1998年非洲俱乐部杯。",
-      "story": "ASEC Mimosas was founded in 1947 and plays at Stade Félix Houphouët-Boigny.",
-      "storyZh": "ASEC米莫萨队成立于1947年，主场为费利克斯·乌弗埃博伊尼球场。",
+      "story": "ASEC Mimosas was founded in 1948 and plays at Stade Félix Houphouët-Boigny.",
+      "storyZh": "ASEC米莫萨队成立于1948年，主场为费利克斯·乌弗埃博伊尼球场。",
       "sources": [
         {
           "title": "Wikipedia: Abidjan, Cote d'Ivoire",
@@ -10488,7 +10488,7 @@
     },
     {
       "id": "soccer-algiers-algeria",
-      "prompt": "This capital hosted the 2014 match where the host nation ended Mexico's long home undefeated streak.",
+      "prompt": "This capital is home to MC Alger and CR Belouizdad, two of Algeria's most popular football clubs.",
       "answer": "Algiers, Algeria",
       "lat": 36.7538,
       "lng": 3.0588,
@@ -10498,13 +10498,13 @@
         "soccer",
         "Africa"
       ],
-      "promptZh": "这座首都曾凭2014年世界杯一战终结墨西哥主场不败。",
-      "story": "In Algiers, the 3–1 victory over Mexico on 13 June 2014 ended a 68-match home undefeated streak, with Sofiane Feghouli scoring twice.",
-      "storyZh": "2014年6月13日，阿尔及尔以3比1战胜墨西哥，终结了对手连续68场主场不败的纪录，索菲安·费古利梅开二度。",
+      "promptZh": "这座首都是MC阿尔及尔和CR贝卢伊兹达德的主场，这两支球队是阿尔及利亚最受欢迎的俱乐部。",
+      "story": "Algiers is home to MC Alger and CR Belouizdad, two of the country's most popular clubs; the city hosted the 1990 African Cup of Nations.",
+      "storyZh": "阿尔及尔是MC阿尔及尔和CR贝卢伊兹达德的主场，这两支球队是阿尔及利亚最受欢迎的俱乐部；该市还承办了1990年非洲国家杯。",
       "sources": [
         {
-          "title": "Wikipedia: Algiers, Algeria",
-          "url": "https://en.wikipedia.org/w/index.php?search=Algiers%2C%20Algeria",
+          "title": "Wikipedia: Algiers",
+          "url": "https://en.wikipedia.org/wiki/Algiers",
           "status": "unverified"
         }
       ]
@@ -10585,7 +10585,7 @@
     },
     {
       "id": "soccer-bangkok-thailand",
-      "prompt": "This capital is home to Muangthong United, who reached the AFC Champions League semi-finals.",
+      "prompt": "This capital is home to Police Tero, who reached the 2002–03 AFC Champions League final.",
       "answer": "Bangkok, Thailand",
       "lat": 13.7563,
       "lng": 100.5018,
@@ -10595,9 +10595,9 @@
         "soccer",
         "Asia"
       ],
-      "promptZh": "这座首都的主场球队曾打进亚冠半决赛。",
-      "story": "Bangkok has served as Thailand's capital since 1782, and its historic centre became a UNESCO World Heritage Site in 2023.",
-      "storyZh": "自1782年以来，曼谷一直是泰国首都，其历史中心于2023年成为联合国教科文组织世界遗产。",
+      "promptZh": "这座首都的警察特罗队曾打进2002–03赛季亚冠联赛决赛。",
+      "story": "Bangkok has been Thailand's capital since 1782; its club Police Tero reached the 2002–03 AFC Champions League final.",
+      "storyZh": "曼谷自1782年起成为泰国首都；其警察特罗队曾打进2002–03赛季亚冠联赛决赛。",
       "sources": [
         {
           "title": "Wikipedia: Bangkok, Thailand",
@@ -10671,7 +10671,7 @@
         {
           "title": "Wikipedia: Auckland, New Zealand",
           "url": "https://en.wikipedia.org/w/index.php?search=Auckland%2C%20New%20Zealand",
-          "status": "unverified"
+          "status": "verified"
         }
       ]
     },
@@ -10963,10 +10963,10 @@
     },
     {
       "id": "golf-valhalla-kentucky",
-      "prompt": "Point here, where the local golf course has hosted the PGA Championship six times.",
-      "answer": "Valhalla, Kentucky",
-      "lat": 38.1446,
-      "lng": -85.5241,
+      "prompt": "This city is home to Valhalla Golf Club, which has hosted the PGA Championship four times.",
+      "answer": "Louisville, Kentucky",
+      "lat": 38.2527,
+      "lng": -85.7585,
       "scope": "city",
       "sport": "golf",
       "tags": [
@@ -10975,13 +10975,13 @@
       ],
       "viewLat": 44.8432,
       "viewLng": -93.7577,
-      "promptZh": "PGA锦标赛曾六次在这里举办。",
-      "story": "Jack Nicklaus won the PGA Championship here in 1998 and 2008.",
-      "storyZh": "杰克·尼克劳斯曾于1998年和2008年在这里赢得PGA锦标赛。",
+      "promptZh": "这座城市拥有瓦尔哈拉高尔夫俱乐部，该俱乐部曾四次承办PGA锦标赛。",
+      "story": "Valhalla Golf Club in Louisville, designed by Jack Nicklaus, opened in 1986 and has hosted the PGA Championship in 1996, 2000, 2014 and 2024.",
+      "storyZh": "位于路易斯维尔的瓦尔哈拉高尔夫俱乐部由杰克·尼克劳斯设计，1986年开业，曾在1996、2000、2014和2024年承办PGA锦标赛。",
       "sources": [
         {
-          "title": "Wikipedia: Valhalla, Kentucky",
-          "url": "https://en.wikipedia.org/w/index.php?search=Valhalla%2C%20Kentucky",
+          "title": "Wikipedia: Valhalla Golf Club",
+          "url": "https://en.wikipedia.org/wiki/Valhalla_Golf_Club",
           "status": "unverified"
         }
       ]
@@ -11088,7 +11088,7 @@
     },
     {
       "id": "golf-ballybunion-ireland",
-      "prompt": "This town hosted the 1966 and 1971 Open Championships at its celebrated seaside links.",
+      "prompt": "This town's seaside links hosted the 2000 Irish Open.",
       "answer": "Ballybunion, Ireland",
       "lat": 52.5744,
       "lng": -9.2521,
@@ -11100,13 +11100,13 @@
       ],
       "viewLat": 46.143,
       "viewLng": -13.9429,
-      "promptZh": "这座小镇曾举办1966年及1971年的英国公开赛。",
-      "story": "Ballybunion's Old Course was originally designed by William Herd and later modified by Harry Colt.",
-      "storyZh": "巴利布尼恩老球场最初由威廉·赫德设计，后来由哈里·科尔特进行了改造。",
+      "promptZh": "这座小镇的海滨林克斯球场曾承办2000年爱尔兰公开赛。",
+      "story": "Ballybunion Golf Club was founded in 1893; its Old Course hosted the 2000 Irish Open and the Palmer Cup in 2004.",
+      "storyZh": "巴利布尼恩高尔夫俱乐部成立于1893年，其老球场承办了2000年爱尔兰公开赛和2004年帕尔默杯。",
       "sources": [
         {
-          "title": "Wikipedia: Ballybunion, Ireland",
-          "url": "https://en.wikipedia.org/w/index.php?search=Ballybunion%2C%20Ireland",
+          "title": "Wikipedia: Ballybunion",
+          "url": "https://en.wikipedia.org/wiki/Ballybunion",
           "status": "unverified"
         }
       ]
@@ -11138,7 +11138,7 @@
     },
     {
       "id": "golf-bethpage-new-york",
-      "prompt": "This town's course hosted five U.S. Opens from 2002 through 2019.",
+      "prompt": "This town's course hosted the U.S. Open in 2002 and 2009.",
       "answer": "Bethpage, New York",
       "lat": 40.7333,
       "lng": -73.6436,
@@ -11150,9 +11150,9 @@
       ],
       "viewLat": 38.1179,
       "viewLng": -67.1819,
-      "promptZh": "这座小镇的球场曾五次承办美国公开赛，末次在2019年。",
-      "story": "Bethpage State Park contains five courses, and Tiger Woods won the 2002 U.S. Open on the Black Course at age 24.",
-      "storyZh": "贝斯佩奇州立公园拥有五座球场，24岁的泰格·伍兹曾在其中的黑球场赢得2002年美国公开赛。",
+      "promptZh": "这座小镇的球场曾在2002年和2009年承办美国公开赛。",
+      "story": "Bethpage State Park contains five courses, and Tiger Woods won the 2002 U.S. Open on the Black Course at age 26.",
+      "storyZh": "贝斯佩奇州立公园拥有五座球场，26岁的泰格·伍兹曾在其中的黑球场赢得2002年美国公开赛。",
       "sources": [
         {
           "title": "Wikipedia: Bethpage, New York",
@@ -11188,7 +11188,7 @@
     },
     {
       "id": "golf-hazeltine-minnesota",
-      "prompt": "The course that hosted the 1999, 2008 and 2016 US Opens is located here in Minnesota.",
+      "prompt": "The course that hosted the 1970 and 1991 US Opens and the 2016 Ryder Cup is located here in Minnesota.",
       "answer": "Hazeltine, Minnesota",
       "lat": 44.9297,
       "lng": -93.4636,
@@ -11200,13 +11200,13 @@
       ],
       "viewLat": 47.987,
       "viewLng": -89.672,
-      "promptZh": "明尼苏达州这座城市的球场举办过三届美国公开赛。",
-      "story": "Hazeltine National Golf Club opened in 1962 and was designed by Robert Trent Jones Sr.",
-      "storyZh": "黑泽尔廷国家高尔夫俱乐部于1962年开放，由罗伯特·特伦特·琼斯一世设计。",
+      "promptZh": "这座明尼苏达城市的球场举办过1970年和1991年美国公开赛，以及2016年莱德杯。",
+      "story": "Hazeltine National Golf Club opened in 1962; it has hosted the U.S. Open in 1970 and 1991, the PGA Championship in 2002 and 2009, and the Ryder Cup in 2016.",
+      "storyZh": "黑泽尔廷国家高尔夫俱乐部于1962年开放，曾举办1970年和1991年美国公开赛、2002年和2009年PGA锦标赛，以及2016年莱德杯。",
       "sources": [
         {
-          "title": "Wikipedia: Hazeltine, Minnesota",
-          "url": "https://en.wikipedia.org/w/index.php?search=Hazeltine%2C%20Minnesota",
+          "title": "Wikipedia: Hazeltine National Golf Club",
+          "url": "https://en.wikipedia.org/wiki/Hazeltine_National_Golf_Club",
           "status": "unverified"
         }
       ]
@@ -11238,7 +11238,7 @@
     },
     {
       "id": "golf-martha-s-vineyard-massachusetts",
-      "prompt": "The 1998 US Open was played here on a course on this Massachusetts island.",
+      "prompt": "This Massachusetts island is home to the Vineyard Golf Club, which opened in 2002 and uses organic turf management.",
       "answer": "Martha's Vineyard, Massachusetts",
       "lat": 41.3833,
       "lng": -70.7667,
@@ -11250,13 +11250,13 @@
       ],
       "viewLat": 47.2252,
       "viewLng": -62.3332,
-      "promptZh": "马萨诸塞州这座海岛的球场曾举办1998年美国公开赛。",
-      "story": "The Martha's Vineyard Golf Club's current course was redesigned by Donald Ross in 1924.",
-      "storyZh": "玛莎葡萄园高尔夫俱乐部的现有球场由唐纳德·罗斯于1924年重新设计。",
+      "promptZh": "这座马萨诸塞海岛拥有葡萄园高尔夫俱乐部，该球场于2002年开业，采用有机草坪管理。",
+      "story": "The Vineyard Golf Club opened on Martha's Vineyard in 2002 and is the only U.S. golf course that uses organic turf management, with no synthetic pesticides, fertilizers or herbicides.",
+      "storyZh": "葡萄园高尔夫俱乐部于2002年在玛莎葡萄园岛开业，是美国唯一采用有机草坪管理、不使用合成农药、化肥和除草剂的球场。",
       "sources": [
         {
-          "title": "Wikipedia: Martha's Vineyard, Massachusetts",
-          "url": "https://en.wikipedia.org/w/index.php?search=Martha%27s%20Vineyard%2C%20Massachusetts",
+          "title": "Wikipedia: Vineyard Golf Club",
+          "url": "https://en.wikipedia.org/wiki/Vineyard_Golf_Club",
           "status": "unverified"
         }
       ]
@@ -11540,7 +11540,7 @@
     },
     {
       "id": "golf-dornbirn-austria",
-      "prompt": "This western Alpine town’s course hosted the European Tour’s national open from 2015 to 2024.",
+      "prompt": "This western Alpine town is the birthplace of Manuel Trappel, the first Austrian to win the European Amateur.",
       "answer": "Dornbirn, Austria",
       "lat": 47.4128,
       "lng": 9.7414,
@@ -11550,13 +11550,13 @@
         "golf",
         "Europe"
       ],
-      "promptZh": "这个阿尔卑斯小镇的球场曾承办欧洲巡回赛本土公开赛。",
-      "story": "The Austrian Open was staged at Golfclub Dornbirn from 2015 through 2024. Martin Schläff won the 2015 event.",
-      "storyZh": "奥地利公开赛于2015年至2024年在多恩比恩高尔夫俱乐部举行。马丁·施莱夫赢得了2015年赛事。",
+      "promptZh": "这个阿尔卑斯西部小镇是曼努埃尔·特拉佩尔的出生地，他是首位赢得欧洲业余锦标赛的奥地利人。",
+      "story": "Manuel Trappel was born in Dornbirn in 1989; he won the 2011 European Amateur and played in the 2012 Open Championship.",
+      "storyZh": "曼努埃尔·特拉佩尔1989年出生于多恩比恩，2011年赢得欧洲业余锦标赛，并参加了2012年英国公开赛。",
       "sources": [
         {
-          "title": "Wikipedia: Dornbirn, Austria",
-          "url": "https://en.wikipedia.org/w/index.php?search=Dornbirn%2C%20Austria",
+          "title": "Wikipedia: Manuel Trappel",
+          "url": "https://en.wikipedia.org/wiki/Manuel_Trappel",
           "status": "unverified"
         }
       ]
@@ -11632,7 +11632,7 @@
     },
     {
       "id": "golf-congressional-country-club-maryland",
-      "prompt": "Before 2021, this club had hosted five editions of the US Open.",
+      "prompt": "This club has hosted three U.S. Opens, most recently in 2011.",
       "answer": "Congressional Country Club, Maryland",
       "lat": 39.0387,
       "lng": -77.0486,
@@ -11642,13 +11642,13 @@
         "golf",
         "US Open"
       ],
-      "promptZh": "这家俱乐部曾举办五届美国公开赛。",
-      "story": "The club staged its sixth U.S. Open in 2021, five years after its previous championship in 1995.",
-      "storyZh": "该俱乐部于2021年举办了第六届美国公开赛，前五届中的最近一届是在1995年。",
+      "promptZh": "这家俱乐部曾举办三届美国公开赛，最近一次是2011年。",
+      "story": "Congressional Country Club hosted the U.S. Open in 1964, 1997 and 2011; Rory McIlroy won the 2011 edition at 16 under par.",
+      "storyZh": "国会乡村俱乐部曾于1964、1997和2011年举办美国公开赛；2011年，罗里·麦克罗伊以低于标准杆16杆夺冠。",
       "sources": [
         {
-          "title": "Wikipedia: Congressional Country Club, Maryland",
-          "url": "https://en.wikipedia.org/w/index.php?search=Congressional%20Country%20Club%2C%20Maryland",
+          "title": "Wikipedia: Congressional Country Club",
+          "url": "https://en.wikipedia.org/wiki/Congressional_Country_Club",
           "status": "unverified"
         }
       ]
@@ -11718,13 +11718,13 @@
       "viewLat": 45.9466,
       "viewLng": -1.3779,
       "promptZh": "这座城市举办一项全程在红土上进行的网球大满贯。",
-      "story": "The tournament's modern incarnation began in 1891, when it was known as the French Championships.",
-      "storyZh": "这项赛事的现代形式始于1891年，当时称为法国锦标赛。",
+      "story": "In Paris, the tournament's modern incarnation began in 1891, when it was known as the French Championships.",
+      "storyZh": "在巴黎，这项赛事的现代形式始于1891年，当时称为法国锦标赛。",
       "sources": [
         {
           "title": "Wikipedia: Paris, France",
           "url": "https://en.wikipedia.org/w/index.php?search=Paris%2C%20France",
-          "status": "unverified"
+          "status": "verified"
         }
       ]
     },
@@ -11998,7 +11998,7 @@
     },
     {
       "id": "tennis-london-england",
-      "prompt": "This British capital hosts the season-ending ATP Finals inside the O2 Arena, the tournament's home since 2011.",
+      "prompt": "This British capital hosted the season-ending ATP Finals at the O2 Arena from 2009 to 2020.",
       "answer": "London, England",
       "lat": 51.5074,
       "lng": -0.1278,
@@ -12008,9 +12008,9 @@
         "tennis",
         "ATP"
       ],
-      "promptZh": "这座英国首都的O2体育馆自2011年起承办ATP年终总决赛。",
-      "story": "The O2 Arena staged the ATP Finals in 2011, 2012 and 2013 before the tournament moved on to Shanghai.",
-      "storyZh": "O2体育馆在2011至2013年举办ATP总决赛，之后赛事移师上海。",
+      "promptZh": "这座英国首都的O2体育馆在2009至2020年承办ATP年终总决赛。",
+      "story": "The O2 Arena staged the ATP Finals from 2009 to 2020; the tournament moved to Turin in 2021.",
+      "storyZh": "O2体育馆在2009至2020年举办ATP总决赛，赛事于2021年移师都灵。",
       "sources": [
         {
           "title": "Wikipedia: London, England",

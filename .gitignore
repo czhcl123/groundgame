@@ -26,3 +26,11 @@ zh-rewrite.json
 
 # generated fact-check queue (regenerate with scripts/screen-facts.cjs)
 scripts/fact-screen-queue.md
+
+# generated Wikipedia evidence cache and cards (regenerate with scripts/fetch-evidence.cjs)
+scripts/evidence/cache/
+scripts/evidence/cards.md
+scripts/evidence/cards.json
+scripts/evidence/index.json
+scripts/evidence/query-plan.md
+scripts/evidence/query-plan.json

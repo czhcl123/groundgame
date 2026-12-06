@@ -24,3 +24,28 @@
 - **确定性出题**：`date + gameId` → SHA-256 → 种子 → 从题库确定性抽取当日 5 题
 - **本地题库**：`src/data/questions/*.json`，每题带 `lat/lng` + 难度 + 范围
 - 纯静态导出（`output: 'export'`），部署零成本
+
+## 题库核对
+
+```powershell
+npm.cmd run factcheck:plan   # 只生成检索计划，不联网
+npm.cmd run factcheck        # 抓取维基百科证据 + 生成核对卡片
+```
+
+如果 Wikipedia 无法直连（超时 / 连接重置），先诊断：
+
+```powershell
+node scripts\fetch-evidence.cjs --diagnose
+```
+
+再设置代理重跑（端口按你的 Clash / V2Ray 实际配置）：
+
+```powershell
+$env:WIKI_PROXY="http://127.0.0.1:7890"
+npm.cmd run factcheck
+```
+
+- 证据缓存：`scripts/evidence/cache/`（wikitext + revid，已 gitignore）
+- 核对卡片：`scripts/evidence/cards.md`（按风险排序，人工判定）
+- 脚本不会自动改 `questions.json`；确认后手动把 `sources[].status` 改为 `verified` / `disputed`
+- 复核时直接重跑，缓存命中就不发请求；文章有改动时用 `--refresh` 重新抓取

@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "factcheck:plan": "node scripts/fetch-evidence.cjs --dry-run",
+    "factcheck": "node scripts/fetch-evidence.cjs && node scripts/build-evidence-cards.cjs"
   },
   "dependencies": {
     "next": "16.2.9",
