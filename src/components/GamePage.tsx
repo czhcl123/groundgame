@@ -2,8 +2,10 @@ import GameBoard from '@/components/GameBoard'
 import { dailyRound } from '@/lib/game'
 import type { Question } from '@/lib/game'
 import raw from '@/data/questions.json'
+import AnswerReading, { sourceFor } from '@/components/AnswerReading'
 
 const ALL = raw.questions as Question[]
+export const PILOT_DATES = ['2026-11-24']
 // 种子绑定题库版本：改题库必须升 meta.version，归档页抽题才会跟着重排而非悄悄漂移
 export const GAME_ID = `groundgame-v${(raw.meta as { version: number }).version}`
 
@@ -16,6 +18,8 @@ interface Props {
 
 export default function GamePage({ dateKey, lang, hero = true }: Props) {
   const questions = dailyRound(ALL, dateKey, GAME_ID)
+  const readable = !hero && PILOT_DATES.includes(dateKey)
+  const readableQuestions = readable ? questions.map(q => ({ question: q, date: dateKey, prompt: lang === 'zh' ? q.promptZh || q.prompt : q.prompt, answer: q.answer, story: lang === 'zh' ? q.storyZh || '' : q.story || '' })) : []
   const isToday = dateKey === new Date().toISOString().slice(0, 10)
   // 归档页要保留日期：/d/2026-01-01 <-> /zh/d/2026-01-01
   const enHref = hero ? '/' : `/d/${dateKey}`
@@ -95,6 +99,16 @@ export default function GamePage({ dateKey, lang, hero = true }: Props) {
           lang={lang}
           isToday={isToday}
         />
+
+        {readable && (
+          <section className="gg-section" id="answers" aria-labelledby="round-answers">
+            <span className="gg-tagline">{dateKey}</span>
+            <h2 id="round-answers">
+              {lang === 'zh' ? `${dateKey} 的五道题与答案` : `${dateKey}: all five questions and answers`}
+            </h2>
+            <AnswerReading lang={lang} entries={readableQuestions} />
+          </section>
+        )}
 
         <section className="gg-section" id="how">
           <h2>{lang === 'zh' ? '玩法说明' : 'How scoring works'}</h2>

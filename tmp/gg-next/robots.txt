@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://groundquiz.com
+Sitemap: https://groundquiz.com/sitemap.xml

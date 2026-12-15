@@ -673,3 +673,42 @@ a {
     aspect-ratio: 4 / 3;
   }
 }
+
+/* ---------- static question guides ---------- */
+.gg-answer-text {
+  border: 1px solid var(--gg-border);
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin: 16px 0 10px;
+  color: var(--gg-muted);
+}
+
+.gg-answer-text summary {
+  cursor: pointer;
+  color: var(--gg-text);
+  font-weight: 600;
+}
+
+.gg-answer-entry {
+  padding: 10px 0;
+}
+
+.gg-answer-entry h3 {
+  font-size: clamp(20px, 4vw, 28px);
+  margin: 0 0 8px;
+}
+
+.gg-answer-entry p {
+  margin: 8px 0;
+  line-height: 1.7;
+}
+
+.gg-answer-prompt {
+  color: var(--gg-text);
+  font-weight: 600;
+}
+
+.gg-answer-link,
+.gg-answer-source {
+  font-size: 14px;
+}
